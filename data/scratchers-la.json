@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-06T11:08:31.180Z",
-  "resultsAsOf": "2026-12-05",
+  "generatedAt": "2026-12-07T11:09:26.682Z",
+  "resultsAsOf": "2026-12-06",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Chicago",
   "excluded": [
+    {
+      "gameId": "1702",
+      "name": "Carnival Loot",
+      "reason": "Conflicting ticket-count anchors require source review"
+    },
     {
       "gameId": "1698",
       "name": "Gumbo Holiday Bucks",
@@ -40,33 +45,8 @@
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
-      "gameId": "1625",
-      "name": "Color Me Happy",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1670",
-      "name": "Cool Cat",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1661",
-      "name": "Blackjack",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1658",
-      "name": "Crawfish Ca$Hout",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1654",
-      "name": "50 Frenzy",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1645",
-      "name": "Fun 5'S",
+      "gameId": "1703",
+      "name": "Cash Castle",
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
@@ -105,26 +85,6 @@
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
-      "gameId": "1666",
-      "name": "Say It Louisiana",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1659",
-      "name": "Winner Winner Chicken Dinner",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1655",
-      "name": "100 Frenzy",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1650",
-      "name": "Parish Payout",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
       "gameId": "1700",
       "name": "Ka-Pow! Bingo",
       "reason": "Conflicting ticket-count anchors require source review"
@@ -140,8 +100,8 @@
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
-      "gameId": "1667",
-      "name": "Taste Of La",
+      "gameId": "1704",
+      "name": "Cash Castle",
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
@@ -175,21 +135,6 @@
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
-      "gameId": "1656",
-      "name": "500 Frenzy",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1652",
-      "name": "Fleur De 3'S",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1648",
-      "name": "One-Eyed Jack",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
       "gameId": "1693",
       "name": "Jumbo Bucks",
       "reason": "Conflicting ticket-count anchors require source review"
@@ -211,98 +156,98 @@
     }
   ],
   "coverage": {
-    "sourceRecordCount": 45,
-    "validatedCount": 4,
-    "excludedCount": 41,
+    "sourceRecordCount": 33,
+    "validatedCount": 3,
+    "excludedCount": 30,
     "validation": "partial"
   },
   "observation": {
-    "contentHash": "ac207781d3fcb051cf9068c751b90c3f9df74eb41794b54c15598aee14deece4",
+    "contentHash": "129605c331a537ba868ac5c9227862997a95b23ea2cbf56138aa09ef383d52c3",
     "unchangedRuns": 0,
-    "contentObservedSince": "2026-12-06T11:08:31.180Z"
+    "contentObservedSince": "2026-12-07T11:09:26.682Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "la",
   "source": "https://louisianalottery.com/scratch-offs/",
-  "gameCount": 4,
+  "gameCount": 3,
   "games": [
     {
       "state": "la",
-      "gameId": "1640",
-      "name": "100x The Cash",
+      "gameId": "1705",
+      "name": "Money Money Money",
       "price": 20,
-      "url": "https://louisianalottery.com/game/1640-100x-the-cash/",
+      "url": "https://louisianalottery.com/game/1705-money-money-money/",
       "tiers": [
         {
           "amount": 500000,
-          "odds": 240650,
-          "originalCount": 6,
-          "remaining": 1
-        },
-        {
-          "amount": 10000,
-          "odds": 90243.75,
-          "originalCount": 16,
-          "remaining": 0
-        },
-        {
-          "amount": 1000,
-          "odds": 20627.14,
-          "originalCount": 70,
-          "remaining": 1
-        },
-        {
-          "amount": 500,
-          "odds": 3923.64,
-          "originalCount": 368,
+          "odds": 287355,
+          "originalCount": 5,
           "remaining": 5
         },
         {
+          "amount": 10000,
+          "odds": 57471,
+          "originalCount": 25,
+          "remaining": 25
+        },
+        {
+          "amount": 1000,
+          "odds": 8979.84,
+          "originalCount": 160,
+          "remaining": 160
+        },
+        {
+          "amount": 500,
+          "odds": 1178.65,
+          "originalCount": 1219,
+          "remaining": 1219
+        },
+        {
           "amount": 200,
-          "odds": 246.61,
-          "originalCount": 5855,
-          "remaining": 96
+          "odds": 288.62,
+          "originalCount": 4978,
+          "remaining": 4978
         },
         {
           "amount": 100,
-          "odds": 44.92,
-          "originalCount": 32146,
-          "remaining": 447
+          "odds": 59.75,
+          "originalCount": 24045,
+          "remaining": 24045
         },
         {
           "amount": 50,
           "odds": 25,
-          "originalCount": 57756,
-          "remaining": 1189
+          "originalCount": 57471,
+          "remaining": 57471
         },
         {
           "amount": 40,
           "odds": 12.5,
-          "originalCount": 115512,
-          "remaining": 2529
+          "originalCount": 114919,
+          "remaining": 114919
         },
         {
           "amount": 30,
-          "odds": 10,
-          "originalCount": 144425,
-          "remaining": 4184
+          "odds": 8.33,
+          "originalCount": 172436,
+          "remaining": 172436
         },
         {
           "amount": 20,
-          "odds": 16.67,
-          "originalCount": 86599,
-          "remaining": 4101
+          "odds": 16.66,
+          "originalCount": 86229,
+          "remaining": 86229
         }
       ],
-      "overallOdds": 3.26,
+      "overallOdds": 3.11,
       "computed": {
-        "originalTickets": 1443900,
-        "fractionRemaining": 0.0284,
-        "ticketsRemaining": 40938,
-        "remainingPrizeValue": 935550,
-        "evPerTicket": 22.8529,
-        "roi": 1.1426,
-        "topPrizesRemaining": 1,
+        "originalTickets": 1436750,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 1436750,
+        "remainingPrizeValue": 21287570,
+        "evPerTicket": 14.8165,
+        "roi": 0.7408,
+        "topPrizesRemaining": 5,
         "topPrizeAmount": 500000
       }
     },
@@ -341,87 +286,49 @@
           "amount": 200,
           "odds": 227.38,
           "originalCount": 6415,
-          "remaining": 3433
+          "remaining": 3411
         },
         {
           "amount": 100,
           "odds": 60.05,
           "originalCount": 24291,
-          "remaining": 13010
+          "remaining": 12927
         },
         {
           "amount": 50,
           "odds": 19.99,
           "originalCount": 72977,
-          "remaining": 39233
+          "remaining": 39022
         },
         {
           "amount": 40,
           "odds": 12.5,
           "originalCount": 116692,
-          "remaining": 62654
+          "remaining": 62314
         },
         {
           "amount": 30,
           "odds": 10,
           "originalCount": 145819,
-          "remaining": 79118
+          "remaining": 78675
         },
         {
           "amount": 20,
           "odds": 16.67,
           "originalCount": 87522,
-          "remaining": 48435
+          "remaining": 48175
         }
       ],
       "overallOdds": 3.2,
       "computed": {
         "originalTickets": 1458650,
-        "fractionRemaining": 0.5419,
-        "ticketsRemaining": 790472,
-        "remainingPrizeValue": 11359650,
-        "evPerTicket": 14.3707,
-        "roi": 0.7185,
+        "fractionRemaining": 0.5389,
+        "ticketsRemaining": 786118,
+        "remainingPrizeValue": 11304310,
+        "evPerTicket": 14.3799,
+        "roi": 0.719,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 500000
-      }
-    },
-    {
-      "state": "la",
-      "gameId": "1653",
-      "name": "Cash!",
-      "price": 10,
-      "url": "https://louisianalottery.com/game/1653-cash/",
-      "tiers": [
-        {
-          "amount": 500,
-          "odds": 401.8,
-          "originalCount": 4531,
-          "remaining": 72
-        },
-        {
-          "amount": 100,
-          "odds": 53.98,
-          "originalCount": 33724,
-          "remaining": 490
-        },
-        {
-          "amount": 50,
-          "odds": 12.5,
-          "originalCount": 145646,
-          "remaining": 2281
-        }
-      ],
-      "overallOdds": 9.9,
-      "computed": {
-        "originalTickets": 1820565,
-        "fractionRemaining": 0.0155,
-        "ticketsRemaining": 28145,
-        "remainingPrizeValue": 199050,
-        "evPerTicket": 7.0723,
-        "roi": 0.7072,
-        "topPrizesRemaining": 72,
-        "topPrizeAmount": 500
       }
     },
     {
@@ -453,53 +360,53 @@
           "amount": 500,
           "odds": 1071.82,
           "originalCount": 1368,
-          "remaining": 519
+          "remaining": 515
         },
         {
           "amount": 200,
           "odds": 79.95,
           "originalCount": 18340,
-          "remaining": 7191
+          "remaining": 7148
         },
         {
           "amount": 100,
           "odds": 149.39,
           "originalCount": 9815,
-          "remaining": 3822
+          "remaining": 3808
         },
         {
           "amount": 50,
           "odds": 25,
           "originalCount": 58650,
-          "remaining": 22561
+          "remaining": 22406
         },
         {
           "amount": 40,
           "odds": 12.5,
           "originalCount": 117300,
-          "remaining": 44868
+          "remaining": 44553
         },
         {
           "amount": 30,
           "odds": 10,
           "originalCount": 146628,
-          "remaining": 57080
+          "remaining": 56709
         },
         {
           "amount": 20,
           "odds": 16.67,
           "originalCount": 87972,
-          "remaining": 35475
+          "remaining": 35271
         }
       ],
       "overallOdds": 3.33,
       "computed": {
         "originalTickets": 1466250,
-        "fractionRemaining": 0.3897,
-        "ticketsRemaining": 571469,
-        "remainingPrizeValue": 8068570,
-        "evPerTicket": 14.119,
-        "roi": 0.7059,
+        "fractionRemaining": 0.3872,
+        "ticketsRemaining": 567786,
+        "remainingPrizeValue": 8021010,
+        "evPerTicket": 14.1268,
+        "roi": 0.7063,
         "topPrizesRemaining": 1,
         "topPrizeAmount": 500000
       }
