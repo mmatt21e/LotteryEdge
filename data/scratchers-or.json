@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-07T11:10:40.552Z",
-  "resultsAsOf": "2026-12-06",
+  "generatedAt": "2026-12-08T11:10:59.882Z",
+  "resultsAsOf": "2026-12-07",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Los_Angeles",
   "validationVersion": "2026-10-05.1",
   "state": "or",
   "limited": true,
   "coverage": {
-    "sourceRecordCount": 48,
-    "validatedCount": 48,
+    "sourceRecordCount": 50,
+    "validatedCount": 50,
     "excludedCount": 0,
     "validation": "usable"
   },
   "observation": {
-    "contentHash": "419c2f746c4af730f05325bd570c9adebb4bd1d36d1bcb380e6a874af55e5d9e",
-    "unchangedRuns": 2,
-    "contentObservedSince": "2026-12-05T11:09:42.530Z"
+    "contentHash": "7e4a1c91ecffd8fbd1966b68c644c6ad94704200191f6be626217f415e1ef0d1",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-08T11:10:59.882Z"
   },
   "source": "https://api.oregonlottery.org/gameinfo/v1/instant/games",
-  "gameCount": 48,
+  "gameCount": 50,
   "games": [
     {
       "gameId": "1576",
@@ -317,6 +317,14 @@
       "closingSoon": false
     },
     {
+      "gameId": "1675",
+      "name": "Topaz Tripler",
+      "price": 10,
+      "topPrize": "$80,000",
+      "topPrizeValue": 80000,
+      "closingSoon": false
+    },
+    {
       "gameId": "1676",
       "name": "Hen House Hundreds",
       "price": 1,
@@ -402,6 +410,14 @@
       "price": 1,
       "topPrize": "$1,000",
       "topPrizeValue": 1000,
+      "closingSoon": false
+    },
+    {
+      "gameId": "1690",
+      "name": "Northern Lights Crossword",
+      "price": 10,
+      "topPrize": "$75,000",
+      "topPrizeValue": 75000,
       "closingSoon": false
     }
   ]
