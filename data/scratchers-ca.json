@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:07:19.801Z",
-  "resultsAsOf": "2026-12-17",
+  "generatedAt": "2026-12-19T11:06:10.313Z",
+  "resultsAsOf": "2026-12-18",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Los_Angeles",
   "excluded": [
@@ -102,11 +102,6 @@
     {
       "gameId": "1741",
       "name": "Planetary Payout",
-      "reason": "Conflicting ticket-count anchors require source review"
-    },
-    {
-      "gameId": "1740",
-      "name": "200X",
       "reason": "Conflicting ticket-count anchors require source review"
     },
     {
@@ -277,19 +272,19 @@
   ],
   "coverage": {
     "sourceRecordCount": 64,
-    "validatedCount": 10,
-    "excludedCount": 54,
+    "validatedCount": 11,
+    "excludedCount": 53,
     "validation": "partial"
   },
   "observation": {
-    "contentHash": "b3e5ad51b722d3c848b7042c16a6b84a0eea8b05520382581b229c234def8643",
+    "contentHash": "8636be485f37be66e238b997b802ac58f3c2aa7c8828aa1a1564a5d2cc8e7ef5",
     "unchangedRuns": 0,
-    "contentObservedSince": "2026-12-18T11:07:19.801Z"
+    "contentObservedSince": "2026-12-19T11:06:10.313Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "ca",
   "source": "https://www.calottery.com/api/Sitecore/ScratchersFilteredList/GetScratchers?size=999",
-  "gameCount": 10,
+  "gameCount": 11,
   "games": [
     {
       "state": "ca",
@@ -320,67 +315,165 @@
           "amount": 1000,
           "odds": 4622,
           "originalCount": 3948,
-          "remaining": 805
+          "remaining": 803
         },
         {
           "amount": 500,
           "odds": 461,
           "originalCount": 39594,
-          "remaining": 7839
+          "remaining": 7829
         },
         {
           "amount": 250,
           "odds": 158,
           "originalCount": 115535,
-          "remaining": 22968
+          "remaining": 22909
         },
         {
           "amount": 100,
           "odds": 40,
           "originalCount": 456147,
-          "remaining": 91286
+          "remaining": 91096
         },
         {
           "amount": 50,
           "odds": 30,
           "originalCount": 608307,
-          "remaining": 123096
+          "remaining": 122826
         },
         {
           "amount": 40,
           "odds": 30,
           "originalCount": 608307,
-          "remaining": 120746
+          "remaining": 120488
         },
         {
           "amount": 30,
           "odds": 30,
           "originalCount": 608307,
-          "remaining": 120497
+          "remaining": 120240
         },
         {
           "amount": 25,
           "odds": 30,
           "originalCount": 608307,
-          "remaining": 120829
+          "remaining": 120560
         },
         {
           "amount": 20,
           "odds": 6,
           "originalCount": 3041535,
-          "remaining": 604875
+          "remaining": 603516
         }
       ],
       "overallOdds": 3,
       "computed": {
         "originalTickets": 18249210,
-        "fractionRemaining": 0.1992,
-        "ticketsRemaining": 3634710,
-        "remainingPrizeValue": 60112875,
-        "evPerTicket": 16.5386,
-        "roi": 0.8269,
+        "fractionRemaining": 0.1987,
+        "ticketsRemaining": 3626698,
+        "remainingPrizeValue": 60006690,
+        "evPerTicket": 16.5458,
+        "roi": 0.8273,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 5000000
+      }
+    },
+    {
+      "state": "ca",
+      "gameId": "1740",
+      "name": "200X",
+      "price": 30,
+      "url": "https://www.calottery.com/scratchers/$30/200x-1740",
+      "tiers": [
+        {
+          "amount": 10000000,
+          "odds": 3000000,
+          "originalCount": 6,
+          "remaining": 4
+        },
+        {
+          "amount": 750000,
+          "odds": 1500000,
+          "originalCount": 12,
+          "remaining": 10
+        },
+        {
+          "amount": 50000,
+          "odds": 305085,
+          "originalCount": 59,
+          "remaining": 41
+        },
+        {
+          "amount": 10000,
+          "odds": 62069,
+          "originalCount": 290,
+          "remaining": 203
+        },
+        {
+          "amount": 2000,
+          "odds": 11250,
+          "originalCount": 1600,
+          "remaining": 1123
+        },
+        {
+          "amount": 1000,
+          "odds": 1015,
+          "originalCount": 17741,
+          "remaining": 12435
+        },
+        {
+          "amount": 500,
+          "odds": 597,
+          "originalCount": 30127,
+          "remaining": 20259
+        },
+        {
+          "amount": 400,
+          "odds": 603,
+          "originalCount": 29838,
+          "remaining": 20061
+        },
+        {
+          "amount": 200,
+          "odds": 149,
+          "originalCount": 120468,
+          "remaining": 80953
+        },
+        {
+          "amount": 100,
+          "odds": 23,
+          "originalCount": 793720,
+          "remaining": 533619
+        },
+        {
+          "amount": 50,
+          "odds": 21,
+          "originalCount": 839268,
+          "remaining": 564558
+        },
+        {
+          "amount": 40,
+          "odds": 10,
+          "originalCount": 1798026,
+          "remaining": 1209973
+        },
+        {
+          "amount": 30,
+          "odds": 6,
+          "originalCount": 3003852,
+          "remaining": 2025481
+        }
+      ],
+      "overallOdds": 2.71,
+      "computed": {
+        "originalTickets": 18000000,
+        "fractionRemaining": 0.6735,
+        "ticketsRemaining": 12123116,
+        "remainingPrizeValue": 291358650,
+        "evPerTicket": 24.0333,
+        "roi": 0.8011,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 10000000
       }
     },
     {
@@ -406,71 +499,71 @@
           "amount": 10000,
           "odds": 58824,
           "originalCount": 204,
-          "remaining": 129
+          "remaining": 127
         },
         {
           "amount": 1000,
           "odds": 4598,
           "originalCount": 2610,
-          "remaining": 1615
+          "remaining": 1605
         },
         {
           "amount": 500,
           "odds": 459,
           "originalCount": 26163,
-          "remaining": 15125
+          "remaining": 15077
         },
         {
           "amount": 250,
           "odds": 158,
           "originalCount": 76023,
-          "remaining": 43660
+          "remaining": 43485
         },
         {
           "amount": 100,
           "odds": 40,
           "originalCount": 299826,
-          "remaining": 172492
+          "remaining": 171804
         },
         {
           "amount": 50,
           "odds": 30,
           "originalCount": 400000,
-          "remaining": 230819
+          "remaining": 229898
         },
         {
           "amount": 40,
           "odds": 30,
           "originalCount": 400000,
-          "remaining": 231053
+          "remaining": 230166
         },
         {
           "amount": 30,
           "odds": 30,
           "originalCount": 400000,
-          "remaining": 231372
+          "remaining": 230448
         },
         {
           "amount": 25,
           "odds": 30,
           "originalCount": 400000,
-          "remaining": 231506
+          "remaining": 230652
         },
         {
           "amount": 20,
           "odds": 6,
           "originalCount": 2000000,
-          "remaining": 1160021
+          "remaining": 1155657
         }
       ],
       "overallOdds": 3,
       "computed": {
         "originalTickets": 12000000,
-        "fractionRemaining": 0.5788,
-        "ticketsRemaining": 6945003,
-        "remainingPrizeValue": 111044000,
-        "evPerTicket": 15.989,
-        "roi": 0.7995,
+        "fractionRemaining": 0.5765,
+        "ticketsRemaining": 6918416,
+        "remainingPrizeValue": 110659570,
+        "evPerTicket": 15.9949,
+        "roi": 0.7997,
         "topPrizesRemaining": 3,
         "topPrizeAmount": 5000000
       }
@@ -516,58 +609,58 @@
           "amount": 1000,
           "odds": 999,
           "originalCount": 15206,
-          "remaining": 4355
+          "remaining": 4346
         },
         {
           "amount": 500,
           "odds": 599,
           "originalCount": 25350,
-          "remaining": 7019
+          "remaining": 7006
         },
         {
           "amount": 400,
           "odds": 600,
           "originalCount": 25316,
-          "remaining": 6887
+          "remaining": 6878
         },
         {
           "amount": 200,
           "odds": 150,
           "originalCount": 101195,
-          "remaining": 27737
+          "remaining": 27709
         },
         {
           "amount": 100,
           "odds": 23,
           "originalCount": 668711,
-          "remaining": 183989
+          "remaining": 183771
         },
         {
           "amount": 50,
           "odds": 21,
           "originalCount": 709360,
-          "remaining": 195689
+          "remaining": 195464
         },
         {
           "amount": 40,
           "odds": 10,
           "originalCount": 1519571,
-          "remaining": 421401
+          "remaining": 420939
         },
         {
           "amount": 30,
           "odds": 6,
           "originalCount": 2532720,
-          "remaining": 701881
+          "remaining": 701103
         }
       ],
       "overallOdds": 2.71,
       "computed": {
         "originalTickets": 15196015,
-        "fractionRemaining": 0.2767,
-        "ticketsRemaining": 4205240,
-        "remainingPrizeValue": 96934520,
-        "evPerTicket": 23.0509,
+        "fractionRemaining": 0.2764,
+        "ticketsRemaining": 4200512,
+        "remainingPrizeValue": 96834950,
+        "evPerTicket": 23.0531,
         "roi": 0.7684,
         "topPrizesRemaining": 1,
         "topPrizeAmount": 10000000
@@ -584,24 +677,24 @@
           "amount": 200,
           "odds": 38,
           "originalCount": 424075,
-          "remaining": 59830
+          "remaining": 59810
         },
         {
           "amount": 100,
           "odds": 10,
           "originalCount": 1630899,
-          "remaining": 228832
+          "remaining": 228775
         }
       ],
       "overallOdds": 7.94,
       "computed": {
         "originalTickets": 16308990,
-        "fractionRemaining": 0.1405,
-        "ticketsRemaining": 2290922,
-        "remainingPrizeValue": 34849200,
-        "evPerTicket": 15.2119,
+        "fractionRemaining": 0.1404,
+        "ticketsRemaining": 2290311,
+        "remainingPrizeValue": 34839500,
+        "evPerTicket": 15.2117,
         "roi": 0.7606,
-        "topPrizesRemaining": 59830,
+        "topPrizesRemaining": 59810,
         "topPrizeAmount": 200
       }
     },
@@ -616,24 +709,24 @@
           "amount": 200,
           "odds": 38,
           "originalCount": 467736,
-          "remaining": 170932
+          "remaining": 170099
         },
         {
           "amount": 100,
           "odds": 10,
           "originalCount": 1800000,
-          "remaining": 658268
+          "remaining": 654838
         }
       ],
       "overallOdds": 7.94,
       "computed": {
         "originalTickets": 18000000,
-        "fractionRemaining": 0.3657,
-        "ticketsRemaining": 6581719,
-        "remainingPrizeValue": 100013200,
-        "evPerTicket": 15.1956,
+        "fractionRemaining": 0.3638,
+        "ticketsRemaining": 6547881,
+        "remainingPrizeValue": 99503600,
+        "evPerTicket": 15.1963,
         "roi": 0.7598,
-        "topPrizesRemaining": 170932,
+        "topPrizesRemaining": 170099,
         "topPrizeAmount": 200
       }
     },
@@ -672,59 +765,59 @@
           "amount": 500,
           "odds": 461,
           "originalCount": 39732,
-          "remaining": 15681
+          "remaining": 15676
         },
         {
           "amount": 250,
           "odds": 158,
           "originalCount": 116106,
-          "remaining": 46146
+          "remaining": 46140
         },
         {
           "amount": 100,
           "odds": 40,
           "originalCount": 458472,
-          "remaining": 182342
+          "remaining": 182293
         },
         {
           "amount": 50,
           "odds": 30,
           "originalCount": 610825,
-          "remaining": 243963
+          "remaining": 243907
         },
         {
           "amount": 40,
           "odds": 30,
           "originalCount": 610825,
-          "remaining": 243191
+          "remaining": 243137
         },
         {
           "amount": 30,
           "odds": 30,
           "originalCount": 610825,
-          "remaining": 243581
+          "remaining": 243528
         },
         {
           "amount": 25,
           "odds": 30,
           "originalCount": 610825,
-          "remaining": 243635
+          "remaining": 243573
         },
         {
           "amount": 20,
           "odds": 6,
           "originalCount": 3054125,
-          "remaining": 1219444
+          "remaining": 1219163
         }
       ],
       "overallOdds": 3,
       "computed": {
         "originalTickets": 18324750,
-        "fractionRemaining": 0.3989,
-        "ticketsRemaining": 7309801,
-        "remainingPrizeValue": 110852175,
-        "evPerTicket": 15.1649,
-        "roi": 0.7582,
+        "fractionRemaining": 0.3988,
+        "ticketsRemaining": 7308105,
+        "remainingPrizeValue": 110829555,
+        "evPerTicket": 15.1653,
+        "roi": 0.7583,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 5000000
       }
@@ -752,59 +845,59 @@
           "amount": 2500,
           "odds": 59113,
           "originalCount": 203,
-          "remaining": 139
+          "remaining": 133
         },
         {
           "amount": 500,
           "odds": 4009,
           "originalCount": 2993,
-          "remaining": 1865
+          "remaining": 1848
         },
         {
           "amount": 200,
           "odds": 600,
           "originalCount": 20007,
-          "remaining": 12444
+          "remaining": 12315
         },
         {
           "amount": 100,
           "odds": 75,
           "originalCount": 160053,
-          "remaining": 99427
+          "remaining": 98624
         },
         {
           "amount": 50,
           "odds": 47,
           "originalCount": 256967,
-          "remaining": 159809
+          "remaining": 158448
         },
         {
           "amount": 30,
           "odds": 25,
           "originalCount": 480000,
-          "remaining": 299352
+          "remaining": 296899
         },
         {
           "amount": 20,
           "odds": 12,
           "originalCount": 960000,
-          "remaining": 600157
+          "remaining": 595109
         },
         {
           "amount": 10,
           "odds": 8,
           "originalCount": 1440000,
-          "remaining": 905888
+          "remaining": 898508
         }
       ],
       "overallOdds": 3.61,
       "computed": {
         "originalTickets": 12000000,
-        "fractionRemaining": 0.6262,
-        "ticketsRemaining": 7514255,
-        "remainingPrizeValue": 55169530,
-        "evPerTicket": 7.342,
-        "roi": 0.7342,
+        "fractionRemaining": 0.621,
+        "ticketsRemaining": 7452102,
+        "remainingPrizeValue": 54723530,
+        "evPerTicket": 7.3434,
+        "roi": 0.7343,
         "topPrizesRemaining": 3,
         "topPrizeAmount": 1000000
       }
@@ -820,24 +913,24 @@
           "amount": 100,
           "odds": 43,
           "originalCount": 276255,
-          "remaining": 70977
+          "remaining": 70170
         },
         {
           "amount": 50,
           "odds": 10,
           "originalCount": 1200000,
-          "remaining": 308917
+          "remaining": 305440
         }
       ],
       "overallOdds": 8.13,
       "computed": {
         "originalTickets": 12000000,
-        "fractionRemaining": 0.2573,
-        "ticketsRemaining": 3088036,
-        "remainingPrizeValue": 22543550,
-        "evPerTicket": 7.3003,
+        "fractionRemaining": 0.2544,
+        "ticketsRemaining": 3053212,
+        "remainingPrizeValue": 22289000,
+        "evPerTicket": 7.3002,
         "roi": 0.73,
-        "topPrizesRemaining": 70977,
+        "topPrizesRemaining": 70170,
         "topPrizeAmount": 100
       }
     },
@@ -864,63 +957,63 @@
           "amount": 1000,
           "odds": 12058,
           "originalCount": 1416,
-          "remaining": 318
+          "remaining": 317
         },
         {
           "amount": 500,
           "odds": 2607,
           "originalCount": 6550,
-          "remaining": 1381
+          "remaining": 1380
         },
         {
           "amount": 100,
           "odds": 400,
           "originalCount": 42729,
-          "remaining": 9269
+          "remaining": 9261
         },
         {
           "amount": 50,
           "odds": 200,
           "originalCount": 85381,
-          "remaining": 18995
+          "remaining": 18976
         },
         {
           "amount": 30,
           "odds": 150,
           "originalCount": 113808,
-          "remaining": 25366
+          "remaining": 25344
         },
         {
           "amount": 20,
           "odds": 40,
           "originalCount": 426856,
-          "remaining": 96265
+          "remaining": 96199
         },
         {
           "amount": 15,
           "odds": 27,
           "originalCount": 640358,
-          "remaining": 150800
+          "remaining": 150665
         },
         {
           "amount": 10,
           "odds": 15,
           "originalCount": 1173743,
-          "remaining": 282868
+          "remaining": 282613
         },
         {
           "amount": 6,
           "odds": 13,
           "originalCount": 1280568,
-          "remaining": 329272
+          "remaining": 329024
         }
       ],
       "overallOdds": 4.53,
       "computed": {
         "originalTickets": 17075048,
-        "fractionRemaining": 0.2425,
-        "ticketsRemaining": 4140549,
-        "remainingPrizeValue": 13937742,
+        "fractionRemaining": 0.2423,
+        "ticketsRemaining": 4137131,
+        "remainingPrizeValue": 13926449,
         "evPerTicket": 3.3662,
         "roi": 0.6732,
         "topPrizesRemaining": 5,
@@ -950,7 +1043,7 @@
           "amount": 1000,
           "odds": 15418,
           "originalCount": 1401,
-          "remaining": 222
+          "remaining": 219
         },
         {
           "amount": 500,
@@ -962,47 +1055,47 @@
           "amount": 100,
           "odds": 596,
           "originalCount": 36223,
-          "remaining": 5307
+          "remaining": 5296
         },
         {
           "amount": 50,
           "odds": 238,
           "originalCount": 90632,
-          "remaining": 13006
+          "remaining": 12987
         },
         {
           "amount": 30,
           "odds": 200,
           "originalCount": 108024,
-          "remaining": 15812
+          "remaining": 15779
         },
         {
           "amount": 20,
           "odds": 40,
           "originalCount": 540000,
-          "remaining": 82773
+          "remaining": 82603
         },
         {
           "amount": 15,
           "odds": 27,
           "originalCount": 810000,
-          "remaining": 123563
+          "remaining": 123325
         },
         {
           "amount": 10,
           "odds": 7,
           "originalCount": 2970000,
-          "remaining": 477273
+          "remaining": 476368
         }
       ],
       "overallOdds": 4.73,
       "computed": {
         "originalTickets": 21600000,
-        "fractionRemaining": 0.1575,
-        "ticketsRemaining": 3402891,
-        "remainingPrizeValue": 11169495,
-        "evPerTicket": 3.2824,
-        "roi": 0.6565,
+        "fractionRemaining": 0.1572,
+        "ticketsRemaining": 3396363,
+        "remainingPrizeValue": 11147435,
+        "evPerTicket": 3.2822,
+        "roi": 0.6564,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 250000
       }

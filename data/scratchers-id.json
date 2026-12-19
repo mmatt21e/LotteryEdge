@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:10:54.822Z",
-  "resultsAsOf": "2026-12-17",
+  "generatedAt": "2026-12-19T11:08:40.705Z",
+  "resultsAsOf": "2026-12-18",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Denver",
   "excluded": [
@@ -27,9 +27,9 @@
     "validation": "partial"
   },
   "observation": {
-    "contentHash": "11f43e59ab1d97fbd745499092b5f6391ee3ac9def90978886957a8bbffe9e4d",
-    "unchangedRuns": 14,
-    "contentObservedSince": "2026-12-04T11:10:02.904Z"
+    "contentHash": "9e6a37c7bd25956d384906445676f8c9ebfb3f52308558290388cf24f70076eb",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-19T11:08:40.705Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "id",
@@ -53,224 +53,54 @@
           "amount": 5000,
           "odds": 135437,
           "originalCount": 4,
-          "remaining": 3
+          "remaining": 4
         },
         {
           "amount": 1000,
           "odds": 67719,
           "originalCount": 8,
-          "remaining": 4
+          "remaining": 8
         },
         {
           "amount": 500,
           "odds": 62,
           "originalCount": 8677,
-          "remaining": 5173
+          "remaining": 8677
         },
         {
           "amount": 200,
           "odds": 32,
           "originalCount": 16743,
-          "remaining": 10005
+          "remaining": 16743
         },
         {
           "amount": 100,
           "odds": 11,
           "originalCount": 48813,
-          "remaining": 29210
+          "remaining": 48813
         },
         {
           "amount": 75,
           "odds": 13,
           "originalCount": 43290,
-          "remaining": 25893
+          "remaining": 43290
         },
         {
           "amount": 50,
           "odds": 8,
           "originalCount": 64974,
-          "remaining": 39153
+          "remaining": 64974
         }
       ],
       "computed": {
         "originalTickets": 539861,
-        "fractionRemaining": 0.5997,
-        "ticketsRemaining": 323728,
-        "remainingPrizeValue": 13427125,
-        "evPerTicket": 41.4766,
-        "roi": 0.8295,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 539861,
+        "remainingPrizeValue": 21091850,
+        "evPerTicket": 39.069,
+        "roi": 0.7814,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 1000000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1938",
-      "name": "20X The Cash",
-      "price": 20,
-      "url": "https://www.idaholottery.com/games/scratch/20x-the-cash",
-      "tiers": [
-        {
-          "amount": 200000,
-          "odds": 167420,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 10000,
-          "odds": 83710,
-          "originalCount": 4,
-          "remaining": 2
-        },
-        {
-          "amount": 5000,
-          "odds": 55807,
-          "originalCount": 6,
-          "remaining": 3
-        },
-        {
-          "amount": 2500,
-          "odds": 25757,
-          "originalCount": 13,
-          "remaining": 9
-        },
-        {
-          "amount": 1000,
-          "odds": 19696,
-          "originalCount": 17,
-          "remaining": 8
-        },
-        {
-          "amount": 500,
-          "odds": 413,
-          "originalCount": 810,
-          "remaining": 348
-        },
-        {
-          "amount": 200,
-          "odds": 97,
-          "originalCount": 3455,
-          "remaining": 1421
-        },
-        {
-          "amount": 100,
-          "odds": 39,
-          "originalCount": 8623,
-          "remaining": 3631
-        },
-        {
-          "amount": 50,
-          "odds": 29,
-          "originalCount": 11666,
-          "remaining": 4853
-        },
-        {
-          "amount": 40,
-          "odds": 31,
-          "originalCount": 10832,
-          "remaining": 4507
-        },
-        {
-          "amount": 20,
-          "odds": 5,
-          "originalCount": 66968,
-          "remaining": 27946
-        }
-      ],
-      "computed": {
-        "originalTickets": 334841,
-        "fractionRemaining": 0.4173,
-        "ticketsRemaining": 139730,
-        "remainingPrizeValue": 2268650,
-        "evPerTicket": 16.236,
-        "roi": 0.8118,
-        "topPrizesRemaining": 2,
-        "topPrizeAmount": 200000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1875",
-      "name": "777 Jackpot",
-      "price": 20,
-      "url": "https://www.idaholottery.com/games/scratch/777-jackpot",
-      "tiers": [
-        {
-          "amount": 177777,
-          "odds": 203638,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 5777,
-          "odds": 40728,
-          "originalCount": 10,
-          "remaining": 2
-        },
-        {
-          "amount": 1777,
-          "odds": 33940,
-          "originalCount": 12,
-          "remaining": 3
-        },
-        {
-          "amount": 777,
-          "odds": 17708,
-          "originalCount": 23,
-          "remaining": 9
-        },
-        {
-          "amount": 500,
-          "odds": 472,
-          "originalCount": 862,
-          "remaining": 273
-        },
-        {
-          "amount": 200,
-          "odds": 53,
-          "originalCount": 7736,
-          "remaining": 2428
-        },
-        {
-          "amount": 100,
-          "odds": 74,
-          "originalCount": 5500,
-          "remaining": 1712
-        },
-        {
-          "amount": 77,
-          "odds": 131,
-          "originalCount": 3107,
-          "remaining": 995
-        },
-        {
-          "amount": 50,
-          "odds": 25,
-          "originalCount": 16605,
-          "remaining": 5225
-        },
-        {
-          "amount": 27,
-          "odds": 34,
-          "originalCount": 12142,
-          "remaining": 3903
-        },
-        {
-          "amount": 20,
-          "odds": 6,
-          "originalCount": 74050,
-          "remaining": 23426
-        }
-      ],
-      "computed": {
-        "originalTickets": 407280,
-        "fractionRemaining": 0.3164,
-        "ticketsRemaining": 128845,
-        "remainingPrizeValue": 2084498,
-        "evPerTicket": 16.1783,
-        "roi": 0.8089,
-        "topPrizesRemaining": 2,
-        "topPrizeAmount": 177777
       }
     },
     {
@@ -284,315 +114,66 @@
           "amount": 300000,
           "odds": 168437,
           "originalCount": 2,
-          "remaining": 1
+          "remaining": 2
         },
         {
           "amount": 10000,
           "odds": 67375,
           "originalCount": 5,
-          "remaining": 2
+          "remaining": 5
         },
         {
           "amount": 5000,
           "odds": 30625,
           "originalCount": 11,
-          "remaining": 3
+          "remaining": 11
         },
         {
           "amount": 1000,
           "odds": 5615,
           "originalCount": 60,
-          "remaining": 11
+          "remaining": 60
         },
         {
           "amount": 500,
           "odds": 1604,
           "originalCount": 210,
-          "remaining": 57
+          "remaining": 210
         },
         {
           "amount": 300,
           "odds": 65,
           "originalCount": 5206,
-          "remaining": 1406
+          "remaining": 5206
         },
         {
           "amount": 100,
           "odds": 22,
           "originalCount": 15008,
-          "remaining": 3979
+          "remaining": 15008
         },
         {
           "amount": 50,
           "odds": 10,
           "originalCount": 32296,
-          "remaining": 8501
+          "remaining": 32296
         },
         {
           "amount": 30,
           "odds": 5,
           "originalCount": 61250,
-          "remaining": 16430
+          "remaining": 61250
         }
       ],
       "computed": {
         "originalTickets": 336874,
-        "fractionRemaining": 0.2665,
-        "ticketsRemaining": 89766,
-        "remainingPrizeValue": 2112150,
-        "evPerTicket": 23.5295,
-        "roi": 0.7843,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 300000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1923",
-      "name": "Asteroids",
-      "price": 10,
-      "url": "https://www.idaholottery.com/games/scratch/asteroids",
-      "tiers": [
-        {
-          "amount": 100000,
-          "odds": 168825,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 10000,
-          "odds": 112550,
-          "originalCount": 3,
-          "remaining": 2
-        },
-        {
-          "amount": 5000,
-          "odds": 112550,
-          "originalCount": 3,
-          "remaining": 3
-        },
-        {
-          "amount": 1000,
-          "odds": 56275,
-          "originalCount": 6,
-          "remaining": 4
-        },
-        {
-          "amount": 500,
-          "odds": 1825,
-          "originalCount": 185,
-          "remaining": 102
-        },
-        {
-          "amount": 200,
-          "odds": 1494,
-          "originalCount": 226,
-          "remaining": 125
-        },
-        {
-          "amount": 100,
-          "odds": 115,
-          "originalCount": 2946,
-          "remaining": 1615
-        },
-        {
-          "amount": 50,
-          "odds": 57,
-          "originalCount": 5942,
-          "remaining": 3256
-        },
-        {
-          "amount": 30,
-          "odds": 50,
-          "originalCount": 6716,
-          "remaining": 3696
-        },
-        {
-          "amount": 20,
-          "odds": 8,
-          "originalCount": 40518,
-          "remaining": 22257
-        },
-        {
-          "amount": 10,
-          "odds": 8,
-          "originalCount": 40518,
-          "remaining": 22257
-        }
-      ],
-      "computed": {
-        "originalTickets": 337650,
-        "fractionRemaining": 0.5493,
-        "ticketsRemaining": 185475,
-        "remainingPrizeValue": 1417890,
-        "evPerTicket": 7.6446,
-        "roi": 0.7645,
-        "topPrizesRemaining": 2,
-        "topPrizeAmount": 100000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1895",
-      "name": "Mega Multiplier",
-      "price": 30,
-      "url": "https://www.idaholottery.com/games/scratch/mega-multiplier",
-      "tiers": [
-        {
-          "amount": 300000,
-          "odds": 169950,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 10000,
-          "odds": 113300,
-          "originalCount": 3,
-          "remaining": 2
-        },
-        {
-          "amount": 5000,
-          "odds": 48557,
-          "originalCount": 7,
-          "remaining": 4
-        },
-        {
-          "amount": 1000,
-          "odds": 10300,
-          "originalCount": 33,
-          "remaining": 26
-        },
-        {
-          "amount": 500,
-          "odds": 4721,
-          "originalCount": 72,
-          "remaining": 52
-        },
-        {
-          "amount": 300,
-          "odds": 75,
-          "originalCount": 4520,
-          "remaining": 3465
-        },
-        {
-          "amount": 200,
-          "odds": 174,
-          "originalCount": 1957,
-          "remaining": 1503
-        },
-        {
-          "amount": 100,
-          "odds": 31,
-          "originalCount": 10843,
-          "remaining": 8287
-        },
-        {
-          "amount": 75,
-          "odds": 55,
-          "originalCount": 6128,
-          "remaining": 4657
-        },
-        {
-          "amount": 50,
-          "odds": 11,
-          "originalCount": 30900,
-          "remaining": 23665
-        },
-        {
-          "amount": 30,
-          "odds": 6,
-          "originalCount": 61800,
-          "remaining": 47214
-        }
-      ],
-      "computed": {
-        "originalTickets": 339900,
-        "fractionRemaining": 0.7644,
-        "ticketsRemaining": 259831,
-        "remainingPrizeValue": 5809745,
-        "evPerTicket": 22.3597,
-        "roi": 0.7453,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 336874,
+        "remainingPrizeValue": 7384900,
+        "evPerTicket": 21.9218,
+        "roi": 0.7307,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 300000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1941",
-      "name": "Big Money",
-      "price": 10,
-      "url": "https://www.idaholottery.com/games/scratch/big-money",
-      "tiers": [
-        {
-          "amount": 100000,
-          "odds": 199650,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 10000,
-          "odds": 133100,
-          "originalCount": 3,
-          "remaining": 3
-        },
-        {
-          "amount": 5000,
-          "odds": 99825,
-          "originalCount": 4,
-          "remaining": 3
-        },
-        {
-          "amount": 1000,
-          "odds": 66550,
-          "originalCount": 6,
-          "remaining": 6
-        },
-        {
-          "amount": 500,
-          "odds": 4116,
-          "originalCount": 97,
-          "remaining": 60
-        },
-        {
-          "amount": 250,
-          "odds": 3220,
-          "originalCount": 124,
-          "remaining": 86
-        },
-        {
-          "amount": 100,
-          "odds": 91,
-          "originalCount": 4400,
-          "remaining": 2870
-        },
-        {
-          "amount": 50,
-          "odds": 32,
-          "originalCount": 12364,
-          "remaining": 8217
-        },
-        {
-          "amount": 20,
-          "odds": 8,
-          "originalCount": 50820,
-          "remaining": 33622
-        },
-        {
-          "amount": 10,
-          "odds": 9,
-          "originalCount": 43560,
-          "remaining": 28819
-        }
-      ],
-      "computed": {
-        "originalTickets": 399300,
-        "fractionRemaining": 0.6616,
-        "ticketsRemaining": 264173,
-        "remainingPrizeValue": 1960980,
-        "evPerTicket": 7.4231,
-        "roi": 0.7423,
-        "topPrizesRemaining": 2,
-        "topPrizeAmount": 100000
       }
     },
     {
@@ -676,81 +257,172 @@
     },
     {
       "state": "id",
-      "gameId": "1922",
-      "name": "Centipede",
-      "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/centipede",
+      "gameId": "1895",
+      "name": "Mega Multiplier",
+      "price": 30,
+      "url": "https://www.idaholottery.com/games/scratch/mega-multiplier",
       "tiers": [
         {
-          "amount": 50000,
-          "odds": 258263,
+          "amount": 300000,
+          "odds": 169950,
           "originalCount": 2,
           "remaining": 2
         },
         {
-          "amount": 1000,
-          "odds": 172175,
+          "amount": 10000,
+          "odds": 113300,
           "originalCount": 3,
-          "remaining": 1
-        },
-        {
-          "amount": 500,
-          "odds": 86088,
-          "originalCount": 6,
           "remaining": 3
         },
         {
+          "amount": 5000,
+          "odds": 48557,
+          "originalCount": 7,
+          "remaining": 7
+        },
+        {
+          "amount": 1000,
+          "odds": 10300,
+          "originalCount": 33,
+          "remaining": 33
+        },
+        {
+          "amount": 500,
+          "odds": 4721,
+          "originalCount": 72,
+          "remaining": 72
+        },
+        {
+          "amount": 300,
+          "odds": 75,
+          "originalCount": 4520,
+          "remaining": 4520
+        },
+        {
+          "amount": 200,
+          "odds": 174,
+          "originalCount": 1957,
+          "remaining": 1957
+        },
+        {
           "amount": 100,
-          "odds": 4199,
-          "originalCount": 123,
-          "remaining": 60
+          "odds": 31,
+          "originalCount": 10843,
+          "remaining": 10843
+        },
+        {
+          "amount": 75,
+          "odds": 55,
+          "originalCount": 6128,
+          "remaining": 6128
         },
         {
           "amount": 50,
-          "odds": 110,
-          "originalCount": 4701,
-          "remaining": 2509
+          "odds": 11,
+          "originalCount": 30900,
+          "remaining": 30900
         },
         {
           "amount": 30,
-          "odds": 156,
-          "originalCount": 3305,
-          "remaining": 1755
-        },
-        {
-          "amount": 25,
-          "odds": 30,
-          "originalCount": 17218,
-          "remaining": 9223
-        },
-        {
-          "amount": 15,
-          "odds": 50,
-          "originalCount": 10301,
-          "remaining": 5506
-        },
-        {
-          "amount": 10,
-          "odds": 11,
-          "originalCount": 48222,
-          "remaining": 25773
-        },
-        {
-          "amount": 5,
-          "odds": 9,
-          "originalCount": 55156,
-          "remaining": 29479
+          "odds": 6,
+          "originalCount": 61800,
+          "remaining": 61800
         }
       ],
       "computed": {
-        "originalTickets": 516526,
-        "fractionRemaining": 0.5345,
-        "ticketsRemaining": 276067,
-        "remainingPrizeValue": 1004890,
-        "evPerTicket": 3.64,
-        "roi": 0.728,
+        "originalTickets": 339900,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 339900,
+        "remainingPrizeValue": 7424300,
+        "evPerTicket": 21.8426,
+        "roi": 0.7281,
         "topPrizesRemaining": 2,
-        "topPrizeAmount": 50000
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1938",
+      "name": "20X The Cash",
+      "price": 20,
+      "url": "https://www.idaholottery.com/games/scratch/20x-the-cash",
+      "tiers": [
+        {
+          "amount": 200000,
+          "odds": 167420,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "odds": 83710,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
+          "amount": 5000,
+          "odds": 55807,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 2500,
+          "odds": 25757,
+          "originalCount": 13,
+          "remaining": 13
+        },
+        {
+          "amount": 1000,
+          "odds": 19696,
+          "originalCount": 17,
+          "remaining": 17
+        },
+        {
+          "amount": 500,
+          "odds": 413,
+          "originalCount": 810,
+          "remaining": 810
+        },
+        {
+          "amount": 200,
+          "odds": 97,
+          "originalCount": 3455,
+          "remaining": 3455
+        },
+        {
+          "amount": 100,
+          "odds": 39,
+          "originalCount": 8623,
+          "remaining": 8623
+        },
+        {
+          "amount": 50,
+          "odds": 29,
+          "originalCount": 11666,
+          "remaining": 11666
+        },
+        {
+          "amount": 40,
+          "odds": 31,
+          "originalCount": 10832,
+          "remaining": 10832
+        },
+        {
+          "amount": 20,
+          "odds": 5,
+          "originalCount": 66968,
+          "remaining": 66968
+        }
+      ],
+      "computed": {
+        "originalTickets": 334841,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 334841,
+        "remainingPrizeValue": 4833740,
+        "evPerTicket": 14.4359,
+        "roi": 0.7218,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 200000
       }
     },
     {
@@ -764,30 +436,115 @@
           "amount": 500,
           "odds": 188,
           "originalCount": 2171,
-          "remaining": 1444
+          "remaining": 2171
         },
         {
           "amount": 200,
           "odds": 75,
           "originalCount": 5451,
-          "remaining": 3608
+          "remaining": 5451
         },
         {
           "amount": 100,
           "odds": 11,
           "originalCount": 37080,
-          "remaining": 24371
+          "remaining": 37080
         }
       ],
       "computed": {
         "originalTickets": 408148,
-        "fractionRemaining": 0.6582,
-        "ticketsRemaining": 268644,
-        "remainingPrizeValue": 3880700,
-        "evPerTicket": 14.4455,
-        "roi": 0.7223,
-        "topPrizesRemaining": 1444,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 408148,
+        "remainingPrizeValue": 5883700,
+        "evPerTicket": 14.4156,
+        "roi": 0.7208,
+        "topPrizesRemaining": 2171,
         "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1875",
+      "name": "777 Jackpot",
+      "price": 20,
+      "url": "https://www.idaholottery.com/games/scratch/777-jackpot",
+      "tiers": [
+        {
+          "amount": 177777,
+          "odds": 203638,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 5777,
+          "odds": 40728,
+          "originalCount": 10,
+          "remaining": 10
+        },
+        {
+          "amount": 1777,
+          "odds": 33940,
+          "originalCount": 12,
+          "remaining": 12
+        },
+        {
+          "amount": 777,
+          "odds": 17708,
+          "originalCount": 23,
+          "remaining": 23
+        },
+        {
+          "amount": 500,
+          "odds": 472,
+          "originalCount": 862,
+          "remaining": 862
+        },
+        {
+          "amount": 200,
+          "odds": 53,
+          "originalCount": 7736,
+          "remaining": 7736
+        },
+        {
+          "amount": 100,
+          "odds": 74,
+          "originalCount": 5500,
+          "remaining": 5500
+        },
+        {
+          "amount": 77,
+          "odds": 131,
+          "originalCount": 3107,
+          "remaining": 3107
+        },
+        {
+          "amount": 50,
+          "odds": 25,
+          "originalCount": 16605,
+          "remaining": 16605
+        },
+        {
+          "amount": 27,
+          "odds": 34,
+          "originalCount": 12142,
+          "remaining": 12142
+        },
+        {
+          "amount": 20,
+          "odds": 6,
+          "originalCount": 74050,
+          "remaining": 74050
+        }
+      ],
+      "computed": {
+        "originalTickets": 407280,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 407280,
+        "remainingPrizeValue": 5859042,
+        "evPerTicket": 14.3858,
+        "roi": 0.7193,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 177777
       }
     },
     {
@@ -801,139 +558,139 @@
           "amount": 200000,
           "odds": 203527,
           "originalCount": 2,
-          "remaining": 1
+          "remaining": 2
         },
         {
           "amount": 5000,
           "odds": 40705,
           "originalCount": 10,
-          "remaining": 3
+          "remaining": 10
         },
         {
           "amount": 1000,
           "odds": 33921,
           "originalCount": 12,
-          "remaining": 6
+          "remaining": 12
         },
         {
           "amount": 500,
           "odds": 408,
           "originalCount": 997,
-          "remaining": 464
+          "remaining": 997
         },
         {
           "amount": 200,
           "odds": 57,
           "originalCount": 7200,
-          "remaining": 3376
+          "remaining": 7200
         },
         {
           "amount": 100,
           "odds": 62,
           "originalCount": 6592,
-          "remaining": 3001
+          "remaining": 6592
         },
         {
           "amount": 50,
           "odds": 24,
           "originalCount": 17244,
-          "remaining": 7965
+          "remaining": 17244
         },
         {
           "amount": 20,
           "odds": 4,
           "originalCount": 96213,
-          "remaining": 44467
+          "remaining": 96213
         }
       ],
       "computed": {
         "originalTickets": 407053,
-        "fractionRemaining": 0.4622,
-        "ticketsRemaining": 188129,
-        "remainingPrizeValue": 2715890,
-        "evPerTicket": 14.4363,
-        "roi": 0.7218,
-        "topPrizesRemaining": 1,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 407053,
+        "remainingPrizeValue": 5846160,
+        "evPerTicket": 14.3622,
+        "roi": 0.7181,
+        "topPrizesRemaining": 2,
         "topPrizeAmount": 200000
       }
     },
     {
       "state": "id",
-      "gameId": "1929",
-      "name": "Dia De Los Muertos",
-      "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/dia-de-los-muertos",
+      "gameId": "1941",
+      "name": "Big Money",
+      "price": 10,
+      "url": "https://www.idaholottery.com/games/scratch/big-money",
       "tiers": [
         {
-          "amount": 50000,
-          "odds": 200850,
+          "amount": 100000,
+          "odds": 199650,
           "originalCount": 2,
           "remaining": 2
         },
         {
+          "amount": 10000,
+          "odds": 133100,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 5000,
+          "odds": 99825,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
           "amount": 1000,
-          "odds": 50213,
-          "originalCount": 8,
+          "odds": 66550,
+          "originalCount": 6,
           "remaining": 6
         },
         {
           "amount": 500,
-          "odds": 4184,
-          "originalCount": 96,
-          "remaining": 57
+          "odds": 4116,
+          "originalCount": 97,
+          "remaining": 97
+        },
+        {
+          "amount": 250,
+          "odds": 3220,
+          "originalCount": 124,
+          "remaining": 124
         },
         {
           "amount": 100,
-          "odds": 711,
-          "originalCount": 565,
-          "remaining": 335
-        },
-        {
-          "amount": 75,
-          "odds": 242,
-          "originalCount": 1660,
-          "remaining": 993
+          "odds": 91,
+          "originalCount": 4400,
+          "remaining": 4400
         },
         {
           "amount": 50,
-          "odds": 182,
-          "originalCount": 2213,
-          "remaining": 1361
+          "odds": 32,
+          "originalCount": 12364,
+          "remaining": 12364
         },
         {
-          "amount": 25,
-          "odds": 33,
-          "originalCount": 12052,
-          "remaining": 7433
-        },
-        {
-          "amount": 15,
-          "odds": 60,
-          "originalCount": 6695,
-          "remaining": 4110
+          "amount": 20,
+          "odds": 8,
+          "originalCount": 50820,
+          "remaining": 50820
         },
         {
           "amount": 10,
-          "odds": 25,
-          "originalCount": 16066,
-          "remaining": 9862
-        },
-        {
-          "amount": 5,
-          "odds": 5,
-          "originalCount": 74983,
-          "remaining": 46026
+          "odds": 9,
+          "originalCount": 43560,
+          "remaining": 43560
         }
       ],
       "computed": {
-        "originalTickets": 401700,
-        "fractionRemaining": 0.6138,
-        "ticketsRemaining": 246574,
-        "remainingPrizeValue": 886750,
-        "evPerTicket": 3.5963,
-        "roi": 0.7193,
+        "originalTickets": 399300,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 399300,
+        "remainingPrizeValue": 2845700,
+        "evPerTicket": 7.1267,
+        "roi": 0.7127,
         "topPrizesRemaining": 2,
-        "topPrizeAmount": 50000
+        "topPrizeAmount": 100000
       }
     },
     {
@@ -971,150 +728,59 @@
           "amount": 500,
           "odds": 4506,
           "originalCount": 74,
-          "remaining": 72
+          "remaining": 74
         },
         {
           "amount": 200,
           "odds": 1950,
           "originalCount": 171,
-          "remaining": 168
+          "remaining": 171
         },
         {
           "amount": 100,
           "odds": 195,
           "originalCount": 1706,
-          "remaining": 1672
+          "remaining": 1706
         },
         {
           "amount": 50,
           "odds": 41,
           "originalCount": 8231,
-          "remaining": 8079
+          "remaining": 8231
         },
         {
           "amount": 30,
           "odds": 46,
           "originalCount": 7295,
-          "remaining": 7152
+          "remaining": 7295
         },
         {
           "amount": 20,
           "odds": 8,
           "originalCount": 42441,
-          "remaining": 41631
+          "remaining": 42441
         },
         {
           "amount": 10,
           "odds": 9,
           "originalCount": 36378,
-          "remaining": 35684
+          "remaining": 36378
         }
       ],
       "computed": {
         "originalTickets": 333466,
-        "fractionRemaining": 0.9809,
-        "ticketsRemaining": 327102,
-        "remainingPrizeValue": 2331770,
-        "evPerTicket": 7.1286,
-        "roi": 0.7129,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 333466,
+        "remainingPrizeValue": 2371800,
+        "evPerTicket": 7.1126,
+        "roi": 0.7113,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 100000
       }
     },
     {
       "state": "id",
-      "gameId": "1930",
-      "name": "Lady Luck 777",
-      "price": 10,
-      "url": "https://www.idaholottery.com/games/scratch/lady-luck-777",
-      "tiers": [
-        {
-          "amount": 77777,
-          "odds": 226600,
-          "originalCount": 3,
-          "remaining": 3
-        },
-        {
-          "amount": 7777,
-          "odds": 226600,
-          "originalCount": 3,
-          "remaining": 3
-        },
-        {
-          "amount": 1777,
-          "odds": 113300,
-          "originalCount": 6,
-          "remaining": 5
-        },
-        {
-          "amount": 1000,
-          "odds": 97114,
-          "originalCount": 7,
-          "remaining": 7
-        },
-        {
-          "amount": 777,
-          "odds": 42487,
-          "originalCount": 16,
-          "remaining": 16
-        },
-        {
-          "amount": 500,
-          "odds": 1139,
-          "originalCount": 597,
-          "remaining": 543
-        },
-        {
-          "amount": 100,
-          "odds": 243,
-          "originalCount": 2802,
-          "remaining": 2536
-        },
-        {
-          "amount": 77,
-          "odds": 165,
-          "originalCount": 4124,
-          "remaining": 3740
-        },
-        {
-          "amount": 50,
-          "odds": 73,
-          "originalCount": 9263,
-          "remaining": 8418
-        },
-        {
-          "amount": 27,
-          "odds": 125,
-          "originalCount": 5454,
-          "remaining": 4973
-        },
-        {
-          "amount": 25,
-          "odds": 18,
-          "originalCount": 37080,
-          "remaining": 33788
-        },
-        {
-          "amount": 17,
-          "odds": 5,
-          "originalCount": 123600,
-          "remaining": 112515
-        }
-      ],
-      "computed": {
-        "originalTickets": 679800,
-        "fractionRemaining": 0.9103,
-        "ticketsRemaining": 618833,
-        "remainingPrizeValue": 4410685,
-        "evPerTicket": 7.1274,
-        "roi": 0.7127,
-        "topPrizesRemaining": 3,
-        "topPrizeAmount": 77777
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1:8.58",
+      "gameId": "1937",
       "name": "Limited 19th Edition",
       "price": 10,
       "url": "https://www.idaholottery.com/games/scratch/limited-19th-edition",
@@ -1141,6 +807,91 @@
         "roi": 0.711,
         "topPrizesRemaining": 10454,
         "topPrizeAmount": 100
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1923",
+      "name": "Asteroids",
+      "price": 10,
+      "url": "https://www.idaholottery.com/games/scratch/asteroids",
+      "tiers": [
+        {
+          "amount": 100000,
+          "odds": 168825,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "odds": 112550,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 5000,
+          "odds": 112550,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 1000,
+          "odds": 56275,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 500,
+          "odds": 1825,
+          "originalCount": 185,
+          "remaining": 185
+        },
+        {
+          "amount": 200,
+          "odds": 1494,
+          "originalCount": 226,
+          "remaining": 226
+        },
+        {
+          "amount": 100,
+          "odds": 115,
+          "originalCount": 2946,
+          "remaining": 2946
+        },
+        {
+          "amount": 50,
+          "odds": 57,
+          "originalCount": 5942,
+          "remaining": 5942
+        },
+        {
+          "amount": 30,
+          "odds": 50,
+          "originalCount": 6716,
+          "remaining": 6716
+        },
+        {
+          "amount": 20,
+          "odds": 8,
+          "originalCount": 40518,
+          "remaining": 40518
+        },
+        {
+          "amount": 10,
+          "odds": 8,
+          "originalCount": 40518,
+          "remaining": 40518
+        }
+      ],
+      "computed": {
+        "originalTickets": 337650,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 337650,
+        "remainingPrizeValue": 2397420,
+        "evPerTicket": 7.1003,
+        "roi": 0.71,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
       }
     },
     {
@@ -1236,6 +987,97 @@
     },
     {
       "state": "id",
+      "gameId": "1930",
+      "name": "Lady Luck 777",
+      "price": 10,
+      "url": "https://www.idaholottery.com/games/scratch/lady-luck-777",
+      "tiers": [
+        {
+          "amount": 77777,
+          "odds": 226600,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 7777,
+          "odds": 226600,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 1777,
+          "odds": 113300,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 1000,
+          "odds": 97114,
+          "originalCount": 7,
+          "remaining": 7
+        },
+        {
+          "amount": 777,
+          "odds": 42487,
+          "originalCount": 16,
+          "remaining": 16
+        },
+        {
+          "amount": 500,
+          "odds": 1139,
+          "originalCount": 597,
+          "remaining": 597
+        },
+        {
+          "amount": 100,
+          "odds": 243,
+          "originalCount": 2802,
+          "remaining": 2802
+        },
+        {
+          "amount": 77,
+          "odds": 165,
+          "originalCount": 4124,
+          "remaining": 4124
+        },
+        {
+          "amount": 50,
+          "odds": 73,
+          "originalCount": 9263,
+          "remaining": 9263
+        },
+        {
+          "amount": 27,
+          "odds": 125,
+          "originalCount": 5454,
+          "remaining": 5454
+        },
+        {
+          "amount": 25,
+          "odds": 18,
+          "originalCount": 37080,
+          "remaining": 37080
+        },
+        {
+          "amount": 17,
+          "odds": 5,
+          "originalCount": 123600,
+          "remaining": 123600
+        }
+      ],
+      "computed": {
+        "originalTickets": 679800,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 679800,
+        "remainingPrizeValue": 4821612,
+        "evPerTicket": 7.0927,
+        "roi": 0.7093,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 77777
+      }
+    },
+    {
+      "state": "id",
       "gameId": "1925",
       "name": "Money Hungry",
       "price": 10,
@@ -1315,79 +1157,79 @@
     },
     {
       "state": "id",
-      "gameId": "1924",
-      "name": "Power Up Slingo",
+      "gameId": "1934",
+      "name": "Elfin' Rich",
       "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/power-up-slingo",
+      "url": "https://www.idaholottery.com/games/scratch/elfin-rich",
       "tiers": [
         {
           "amount": 50000,
-          "odds": 368588,
+          "odds": 275025,
           "originalCount": 2,
           "remaining": 2
         },
         {
           "amount": 1000,
-          "odds": 368588,
-          "originalCount": 2,
-          "remaining": 1
-        },
-        {
-          "amount": 500,
-          "odds": 92147,
-          "originalCount": 8,
+          "odds": 137513,
+          "originalCount": 4,
           "remaining": 4
         },
         {
-          "amount": 100,
-          "odds": 696,
-          "originalCount": 1059,
-          "remaining": 582
+          "amount": 500,
+          "odds": 91675,
+          "originalCount": 6,
+          "remaining": 6
         },
         {
-          "amount": 75,
-          "odds": 596,
-          "originalCount": 1237,
-          "remaining": 683
+          "amount": 100,
+          "odds": 7334,
+          "originalCount": 75,
+          "remaining": 75
         },
         {
           "amount": 50,
-          "odds": 186,
-          "originalCount": 3965,
-          "remaining": 2203
+          "odds": 138,
+          "originalCount": 3979,
+          "remaining": 3979
         },
         {
           "amount": 30,
-          "odds": 64,
-          "originalCount": 11437,
-          "remaining": 6361
+          "odds": 228,
+          "originalCount": 2412,
+          "remaining": 2412
+        },
+        {
+          "amount": 25,
+          "odds": 30,
+          "originalCount": 18354,
+          "remaining": 18354
         },
         {
           "amount": 15,
-          "odds": 15,
-          "originalCount": 49156,
-          "remaining": 27301
+          "odds": 30,
+          "originalCount": 18316,
+          "remaining": 18316
         },
         {
           "amount": 10,
-          "odds": 15,
-          "originalCount": 49142,
-          "remaining": 27293
+          "odds": 13,
+          "originalCount": 43965,
+          "remaining": 43965
         },
         {
           "amount": 5,
           "odds": 8,
-          "originalCount": 88434,
-          "remaining": 49116
+          "originalCount": 73380,
+          "remaining": 73380
         }
       ],
       "computed": {
-        "originalTickets": 737176,
-        "fractionRemaining": 0.5554,
-        "ticketsRemaining": 409424,
-        "remainingPrizeValue": 1441430,
-        "evPerTicket": 3.5206,
-        "roi": 0.7041,
+        "originalTickets": 550050,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 550050,
+        "remainingPrizeValue": 1925950,
+        "evPerTicket": 3.5014,
+        "roi": 0.7003,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 50000
       }
@@ -1421,210 +1263,143 @@
           "amount": 500,
           "odds": 1138,
           "originalCount": 836,
-          "remaining": 777
+          "remaining": 836
         },
         {
           "amount": 250,
           "odds": 550,
           "originalCount": 1730,
-          "remaining": 1585
+          "remaining": 1730
         },
         {
           "amount": 100,
           "odds": 88,
           "originalCount": 10771,
-          "remaining": 9993
+          "remaining": 10771
         },
         {
           "amount": 75,
           "odds": 204,
           "originalCount": 4673,
-          "remaining": 4357
+          "remaining": 4673
         },
         {
           "amount": 50,
           "odds": 75,
           "originalCount": 12720,
-          "remaining": 11796
+          "remaining": 12720
         },
         {
           "amount": 30,
           "odds": 137,
           "originalCount": 6964,
-          "remaining": 6453
+          "remaining": 6964
         },
         {
           "amount": 25,
           "odds": 22,
           "originalCount": 43260,
-          "remaining": 40179
+          "remaining": 43260
         },
         {
           "amount": 20,
           "odds": 22,
           "originalCount": 43260,
-          "remaining": 40154
+          "remaining": 43260
         },
         {
           "amount": 10,
           "odds": 7,
           "originalCount": 134106,
-          "remaining": 124478
+          "remaining": 134106
         }
       ],
       "computed": {
         "originalTickets": 951720,
-        "fractionRemaining": 0.9282,
-        "ticketsRemaining": 883392,
-        "remainingPrizeValue": 6190550,
-        "evPerTicket": 7.0077,
-        "roi": 0.7008,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 951720,
+        "remainingPrizeValue": 6654755,
+        "evPerTicket": 6.9923,
+        "roi": 0.6992,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 100000
       }
     },
     {
       "state": "id",
-      "gameId": "1934",
-      "name": "Elfin' Rich",
+      "gameId": "1922",
+      "name": "Centipede",
       "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/elfin-rich",
+      "url": "https://www.idaholottery.com/games/scratch/centipede",
       "tiers": [
         {
           "amount": 50000,
-          "odds": 275025,
+          "odds": 258263,
           "originalCount": 2,
           "remaining": 2
         },
         {
           "amount": 1000,
-          "odds": 137513,
-          "originalCount": 4,
-          "remaining": 4
+          "odds": 172175,
+          "originalCount": 3,
+          "remaining": 3
         },
         {
           "amount": 500,
-          "odds": 91675,
+          "odds": 86088,
           "originalCount": 6,
           "remaining": 6
         },
         {
           "amount": 100,
-          "odds": 7334,
-          "originalCount": 75,
-          "remaining": 74
+          "odds": 4199,
+          "originalCount": 123,
+          "remaining": 123
         },
         {
           "amount": 50,
-          "odds": 138,
-          "originalCount": 3979,
-          "remaining": 3943
+          "odds": 110,
+          "originalCount": 4701,
+          "remaining": 4701
         },
         {
           "amount": 30,
-          "odds": 228,
-          "originalCount": 2412,
-          "remaining": 2383
+          "odds": 156,
+          "originalCount": 3305,
+          "remaining": 3305
         },
         {
           "amount": 25,
           "odds": 30,
-          "originalCount": 18354,
-          "remaining": 18179
+          "originalCount": 17218,
+          "remaining": 17218
         },
         {
           "amount": 15,
-          "odds": 30,
-          "originalCount": 18316,
-          "remaining": 18138
+          "odds": 50,
+          "originalCount": 10301,
+          "remaining": 10301
         },
         {
           "amount": 10,
-          "odds": 13,
-          "originalCount": 43965,
-          "remaining": 43538
+          "odds": 11,
+          "originalCount": 48222,
+          "remaining": 48222
         },
         {
           "amount": 5,
-          "odds": 8,
-          "originalCount": 73380,
-          "remaining": 72668
+          "odds": 9,
+          "originalCount": 55156,
+          "remaining": 55156
         }
       ],
       "computed": {
-        "originalTickets": 550050,
-        "fractionRemaining": 0.9903,
-        "ticketsRemaining": 544710,
-        "remainingPrizeValue": 1908305,
-        "evPerTicket": 3.5033,
-        "roi": 0.7007,
-        "topPrizesRemaining": 2,
-        "topPrizeAmount": 50000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1918",
-      "name": "Chef's Kiss",
-      "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/chefs-kiss",
-      "tiers": [
-        {
-          "amount": 50000,
-          "odds": 247200,
-          "originalCount": 2,
-          "remaining": 2
-        },
-        {
-          "amount": 1000,
-          "odds": 123600,
-          "originalCount": 4,
-          "remaining": 4
-        },
-        {
-          "amount": 500,
-          "odds": 1873,
-          "originalCount": 264,
-          "remaining": 214
-        },
-        {
-          "amount": 100,
-          "odds": 769,
-          "originalCount": 643,
-          "remaining": 515
-        },
-        {
-          "amount": 50,
-          "odds": 78,
-          "originalCount": 6346,
-          "remaining": 5116
-        },
-        {
-          "amount": 20,
-          "odds": 30,
-          "originalCount": 16480,
-          "remaining": 13283
-        },
-        {
-          "amount": 10,
-          "odds": 17,
-          "originalCount": 29664,
-          "remaining": 23910
-        },
-        {
-          "amount": 5,
-          "odds": 5,
-          "originalCount": 92288,
-          "remaining": 74387
-        }
-      ],
-      "computed": {
-        "originalTickets": 494434,
-        "fractionRemaining": 0.806,
-        "ticketsRemaining": 398528,
-        "remainingPrizeValue": 1394995,
-        "evPerTicket": 3.5004,
-        "roi": 0.7001,
+        "originalTickets": 516526,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 516526,
+        "remainingPrizeValue": 1795465,
+        "evPerTicket": 3.476,
+        "roi": 0.6952,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 50000
       }
@@ -1716,190 +1491,385 @@
     },
     {
       "state": "id",
-      "gameId": "1860",
-      "name": "Fruit Explosion",
-      "price": 3,
-      "url": "https://www.idaholottery.com/games/scratch/fruit-explosion",
+      "gameId": "1918",
+      "name": "Chef's Kiss",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/chefs-kiss",
       "tiers": [
         {
-          "amount": 30000,
-          "odds": 401700,
+          "amount": 50000,
+          "odds": 247200,
           "originalCount": 2,
-          "remaining": 1
+          "remaining": 2
         },
         {
           "amount": 1000,
-          "odds": 89267,
-          "originalCount": 9,
-          "remaining": 1
+          "odds": 123600,
+          "originalCount": 4,
+          "remaining": 4
         },
         {
           "amount": 500,
-          "odds": 2723,
-          "originalCount": 295,
-          "remaining": 75
+          "odds": 1873,
+          "originalCount": 264,
+          "remaining": 264
         },
         {
           "amount": 100,
-          "odds": 1999,
-          "originalCount": 402,
-          "remaining": 104
+          "odds": 769,
+          "originalCount": 643,
+          "remaining": 643
         },
         {
           "amount": 50,
-          "odds": 937,
-          "originalCount": 857,
-          "remaining": 232
-        },
-        {
-          "amount": 30,
-          "odds": 612,
-          "originalCount": 1312,
-          "remaining": 341
+          "odds": 78,
+          "originalCount": 6346,
+          "remaining": 6346
         },
         {
           "amount": 20,
-          "odds": 75,
-          "originalCount": 10712,
-          "remaining": 2807
-        },
-        {
-          "amount": 15,
-          "odds": 50,
-          "originalCount": 16068,
-          "remaining": 4211
+          "odds": 30,
+          "originalCount": 16480,
+          "remaining": 16480
         },
         {
           "amount": 10,
-          "odds": 50,
-          "originalCount": 16068,
-          "remaining": 4211
+          "odds": 17,
+          "originalCount": 29664,
+          "remaining": 29664
         },
         {
           "amount": 5,
-          "odds": 17,
-          "originalCount": 48204,
-          "remaining": 12633
-        },
-        {
-          "amount": 3,
-          "odds": 6,
-          "originalCount": 139256,
-          "remaining": 36496
+          "odds": 5,
+          "originalCount": 92288,
+          "remaining": 92288
         }
       ],
       "computed": {
-        "originalTickets": 803400,
-        "fractionRemaining": 0.2621,
-        "ticketsRemaining": 210551,
-        "remainingPrizeValue": 434798,
-        "evPerTicket": 2.065,
-        "roi": 0.6883,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 30000
+        "originalTickets": 494434,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 494434,
+        "remainingPrizeValue": 1705280,
+        "evPerTicket": 3.449,
+        "roi": 0.6898,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 50000
       }
     },
     {
       "state": "id",
-      "gameId": "1884",
-      "name": "Double Up Slingo",
-      "price": 3,
-      "url": "https://www.idaholottery.com/games/scratch/double-up-slingo",
+      "gameId": "1929",
+      "name": "Dia De Los Muertos",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/dia-de-los-muertos",
       "tiers": [
         {
-          "amount": 30000,
-          "odds": 379800,
+          "amount": 50000,
+          "odds": 200850,
           "originalCount": 2,
           "remaining": 2
         },
         {
           "amount": 1000,
-          "odds": 189900,
-          "originalCount": 4,
-          "remaining": 2
+          "odds": 50213,
+          "originalCount": 8,
+          "remaining": 8
+        },
+        {
+          "amount": 500,
+          "odds": 4184,
+          "originalCount": 96,
+          "remaining": 96
         },
         {
           "amount": 100,
-          "odds": 7304,
-          "originalCount": 104,
-          "remaining": 57
+          "odds": 711,
+          "originalCount": 565,
+          "remaining": 565
         },
         {
-          "amount": 52,
-          "odds": 7304,
-          "originalCount": 104,
-          "remaining": 58
+          "amount": 75,
+          "odds": 242,
+          "originalCount": 1660,
+          "remaining": 1660
         },
         {
           "amount": 50,
-          "odds": 5843,
-          "originalCount": 130,
-          "remaining": 61
+          "odds": 182,
+          "originalCount": 2213,
+          "remaining": 2213
         },
         {
-          "amount": 36,
-          "odds": 739,
-          "originalCount": 1028,
-          "remaining": 540
+          "amount": 25,
+          "odds": 33,
+          "originalCount": 12052,
+          "remaining": 12052
         },
         {
-          "amount": 26,
-          "odds": 541,
-          "originalCount": 1403,
-          "remaining": 747
-        },
-        {
-          "amount": 12,
-          "odds": 30,
-          "originalCount": 25395,
-          "remaining": 13425
+          "amount": 15,
+          "odds": 60,
+          "originalCount": 6695,
+          "remaining": 6695
         },
         {
           "amount": 10,
-          "odds": 37,
-          "originalCount": 20289,
-          "remaining": 10726
-        },
-        {
-          "amount": 8,
-          "odds": 37,
-          "originalCount": 20256,
-          "remaining": 10708
-        },
-        {
-          "amount": 6,
-          "odds": 19,
-          "originalCount": 40462,
-          "remaining": 21390
+          "odds": 25,
+          "originalCount": 16066,
+          "remaining": 16066
         },
         {
           "amount": 5,
-          "odds": 75,
-          "originalCount": 10067,
-          "remaining": 5322
-        },
-        {
-          "amount": 4,
-          "odds": 38,
-          "originalCount": 20162,
-          "remaining": 10659
-        },
-        {
-          "amount": 3,
-          "odds": 8,
-          "originalCount": 101197,
-          "remaining": 53498
+          "odds": 5,
+          "originalCount": 74983,
+          "remaining": 74983
         }
       ],
       "computed": {
-        "originalTickets": 759608,
-        "fractionRemaining": 0.5287,
-        "ticketsRemaining": 401567,
-        "remainingPrizeValue": 824732,
-        "evPerTicket": 2.0538,
-        "roi": 0.6846,
+        "originalTickets": 401700,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 401700,
+        "remainingPrizeValue": 1384950,
+        "evPerTicket": 3.4477,
+        "roi": 0.6895,
         "topPrizesRemaining": 2,
-        "topPrizeAmount": 30000
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1905",
+      "name": "Huckleberry Bucks",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/huckleberry-bucks",
+      "tiers": [
+        {
+          "amount": 50000,
+          "odds": 275438,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 5000,
+          "odds": 78696,
+          "originalCount": 7,
+          "remaining": 7
+        },
+        {
+          "amount": 1000,
+          "odds": 61208,
+          "originalCount": 9,
+          "remaining": 9
+        },
+        {
+          "amount": 500,
+          "odds": 1806,
+          "originalCount": 305,
+          "remaining": 305
+        },
+        {
+          "amount": 100,
+          "odds": 625,
+          "originalCount": 881,
+          "remaining": 881
+        },
+        {
+          "amount": 50,
+          "odds": 105,
+          "originalCount": 5248,
+          "remaining": 5248
+        },
+        {
+          "amount": 20,
+          "odds": 30,
+          "originalCount": 18359,
+          "remaining": 18359
+        },
+        {
+          "amount": 15,
+          "odds": 43,
+          "originalCount": 12868,
+          "remaining": 12868
+        },
+        {
+          "amount": 10,
+          "odds": 25,
+          "originalCount": 22035,
+          "remaining": 22035
+        },
+        {
+          "amount": 5,
+          "odds": 6,
+          "originalCount": 93620,
+          "remaining": 93620
+        }
+      ],
+      "computed": {
+        "originalTickets": 550874,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 550874,
+        "remainingPrizeValue": 1895650,
+        "evPerTicket": 3.4412,
+        "roi": 0.6882,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1924",
+      "name": "Power Up Slingo",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/power-up-slingo",
+      "tiers": [
+        {
+          "amount": 50000,
+          "odds": 368588,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "odds": 368588,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "odds": 92147,
+          "originalCount": 8,
+          "remaining": 8
+        },
+        {
+          "amount": 100,
+          "odds": 696,
+          "originalCount": 1059,
+          "remaining": 1059
+        },
+        {
+          "amount": 75,
+          "odds": 596,
+          "originalCount": 1237,
+          "remaining": 1237
+        },
+        {
+          "amount": 50,
+          "odds": 186,
+          "originalCount": 3965,
+          "remaining": 3965
+        },
+        {
+          "amount": 30,
+          "odds": 64,
+          "originalCount": 11437,
+          "remaining": 11437
+        },
+        {
+          "amount": 15,
+          "odds": 15,
+          "originalCount": 49156,
+          "remaining": 49156
+        },
+        {
+          "amount": 10,
+          "odds": 15,
+          "originalCount": 49142,
+          "remaining": 49142
+        },
+        {
+          "amount": 5,
+          "odds": 8,
+          "originalCount": 88434,
+          "remaining": 88434
+        }
+      ],
+      "computed": {
+        "originalTickets": 737176,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 737176,
+        "remainingPrizeValue": 2516965,
+        "evPerTicket": 3.4143,
+        "roi": 0.6829,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1911",
+      "name": "Cherry 8s Doubler",
+      "price": 1,
+      "url": "https://www.idaholottery.com/games/scratch/cherry-8s-doubler",
+      "tiers": [
+        {
+          "amount": 888,
+          "odds": 284807,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 188,
+          "odds": 213605,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
+          "amount": 88,
+          "odds": 30515,
+          "originalCount": 28,
+          "remaining": 28
+        },
+        {
+          "amount": 44,
+          "odds": 26701,
+          "originalCount": 32,
+          "remaining": 32
+        },
+        {
+          "amount": 18,
+          "odds": 237,
+          "originalCount": 3606,
+          "remaining": 3606
+        },
+        {
+          "amount": 9,
+          "odds": 228,
+          "originalCount": 3741,
+          "remaining": 3741
+        },
+        {
+          "amount": 8,
+          "odds": 88,
+          "originalCount": 9746,
+          "remaining": 9746
+        },
+        {
+          "amount": 4,
+          "odds": 35,
+          "originalCount": 24546,
+          "remaining": 24546
+        },
+        {
+          "amount": 2,
+          "odds": 20,
+          "originalCount": 42659,
+          "remaining": 42659
+        },
+        {
+          "amount": 1,
+          "odds": 4,
+          "originalCount": 213635,
+          "remaining": 213635
+        }
+      ],
+      "computed": {
+        "originalTickets": 854427,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 854427,
+        "remainingPrizeValue": 580970,
+        "evPerTicket": 0.68,
+        "roi": 0.68,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 888
       }
     },
     {
@@ -1983,160 +1953,154 @@
     },
     {
       "state": "id",
-      "gameId": "1911",
-      "name": "Cherry 8s Doubler",
-      "price": 1,
-      "url": "https://www.idaholottery.com/games/scratch/cherry-8s-doubler",
+      "gameId": "1909",
+      "name": "Mountains of Cashword",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/mountains-of-cashword",
       "tiers": [
         {
-          "amount": 888,
-          "odds": 284807,
-          "originalCount": 3,
-          "remaining": 1
-        },
-        {
-          "amount": 188,
-          "odds": 213605,
-          "originalCount": 4,
+          "amount": 50000,
+          "odds": 448050,
+          "originalCount": 2,
           "remaining": 2
         },
         {
-          "amount": 88,
-          "odds": 30515,
-          "originalCount": 28,
-          "remaining": 15
+          "amount": 1000,
+          "odds": 179220,
+          "originalCount": 5,
+          "remaining": 5
         },
         {
-          "amount": 44,
-          "odds": 26701,
-          "originalCount": 32,
-          "remaining": 12
+          "amount": 100,
+          "odds": 790,
+          "originalCount": 1135,
+          "remaining": 1135
         },
         {
-          "amount": 18,
-          "odds": 237,
-          "originalCount": 3606,
-          "remaining": 1615
+          "amount": 50,
+          "odds": 181,
+          "originalCount": 4950,
+          "remaining": 4950
         },
         {
-          "amount": 9,
-          "odds": 228,
-          "originalCount": 3741,
-          "remaining": 1675
+          "amount": 30,
+          "odds": 66,
+          "originalCount": 13585,
+          "remaining": 13585
         },
         {
-          "amount": 8,
-          "odds": 88,
-          "originalCount": 9746,
-          "remaining": 4364
+          "amount": 15,
+          "odds": 19,
+          "originalCount": 47792,
+          "remaining": 47792
         },
         {
-          "amount": 4,
-          "odds": 35,
-          "originalCount": 24546,
-          "remaining": 10991
+          "amount": 10,
+          "odds": 11,
+          "originalCount": 83636,
+          "remaining": 83636
         },
         {
-          "amount": 2,
-          "odds": 20,
-          "originalCount": 42659,
-          "remaining": 19101
-        },
-        {
-          "amount": 1,
-          "odds": 4,
-          "originalCount": 213635,
-          "remaining": 95657
+          "amount": 5,
+          "odds": 8,
+          "originalCount": 119480,
+          "remaining": 119480
         }
       ],
       "computed": {
-        "originalTickets": 854427,
-        "fractionRemaining": 0.4478,
-        "ticketsRemaining": 382580,
-        "remainingPrizeValue": 259992,
-        "evPerTicket": 0.6796,
-        "roi": 0.6796,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 888
+        "originalTickets": 896630,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 896630,
+        "remainingPrizeValue": 3024190,
+        "evPerTicket": 3.3728,
+        "roi": 0.6746,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 50000
       }
     },
     {
       "state": "id",
-      "gameId": "1905",
-      "name": "Huckleberry Bucks",
-      "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/huckleberry-bucks",
+      "gameId": "1860",
+      "name": "Fruit Explosion",
+      "price": 3,
+      "url": "https://www.idaholottery.com/games/scratch/fruit-explosion",
       "tiers": [
         {
-          "amount": 50000,
-          "odds": 275438,
+          "amount": 30000,
+          "odds": 401700,
           "originalCount": 2,
-          "remaining": 1
-        },
-        {
-          "amount": 5000,
-          "odds": 78696,
-          "originalCount": 7,
-          "remaining": 1
+          "remaining": 2
         },
         {
           "amount": 1000,
-          "odds": 61208,
+          "odds": 89267,
           "originalCount": 9,
-          "remaining": 4
+          "remaining": 9
         },
         {
           "amount": 500,
-          "odds": 1806,
-          "originalCount": 305,
-          "remaining": 150
+          "odds": 2723,
+          "originalCount": 295,
+          "remaining": 295
         },
         {
           "amount": 100,
-          "odds": 625,
-          "originalCount": 881,
-          "remaining": 459
+          "odds": 1999,
+          "originalCount": 402,
+          "remaining": 402
         },
         {
           "amount": 50,
-          "odds": 105,
-          "originalCount": 5248,
-          "remaining": 2700
+          "odds": 937,
+          "originalCount": 857,
+          "remaining": 857
+        },
+        {
+          "amount": 30,
+          "odds": 612,
+          "originalCount": 1312,
+          "remaining": 1312
         },
         {
           "amount": 20,
-          "odds": 30,
-          "originalCount": 18359,
-          "remaining": 9433
+          "odds": 75,
+          "originalCount": 10712,
+          "remaining": 10712
         },
         {
           "amount": 15,
-          "odds": 43,
-          "originalCount": 12868,
-          "remaining": 6612
+          "odds": 50,
+          "originalCount": 16068,
+          "remaining": 16068
         },
         {
           "amount": 10,
-          "odds": 25,
-          "originalCount": 22035,
-          "remaining": 11321
+          "odds": 50,
+          "originalCount": 16068,
+          "remaining": 16068
         },
         {
           "amount": 5,
+          "odds": 17,
+          "originalCount": 48204,
+          "remaining": 48204
+        },
+        {
+          "amount": 3,
           "odds": 6,
-          "originalCount": 93620,
-          "remaining": 48101
+          "originalCount": 139256,
+          "remaining": 139256
         }
       ],
       "computed": {
-        "originalTickets": 550874,
-        "fractionRemaining": 0.5138,
-        "ticketsRemaining": 283035,
-        "remainingPrizeValue": 956455,
-        "evPerTicket": 3.3793,
-        "roi": 0.6759,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 50000
+        "originalTickets": 803400,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 803400,
+        "remainingPrizeValue": 1613638,
+        "evPerTicket": 2.0085,
+        "roi": 0.6695,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 30000
       }
     },
     {
@@ -2156,145 +2120,181 @@
           "amount": 500,
           "odds": 67605,
           "originalCount": 10,
-          "remaining": 8
+          "remaining": 10
         },
         {
           "amount": 100,
           "odds": 493,
           "originalCount": 1370,
-          "remaining": 1125
+          "remaining": 1370
         },
         {
           "amount": 50,
           "odds": 399,
           "originalCount": 1693,
-          "remaining": 1422
+          "remaining": 1693
         },
         {
           "amount": 40,
           "odds": 331,
           "originalCount": 2042,
-          "remaining": 1709
+          "remaining": 2042
         },
         {
           "amount": 20,
           "odds": 150,
           "originalCount": 4507,
-          "remaining": 3757
+          "remaining": 4507
         },
         {
           "amount": 18,
           "odds": 75,
           "originalCount": 9014,
-          "remaining": 7515
+          "remaining": 9014
         },
         {
           "amount": 10,
           "odds": 75,
           "originalCount": 9014,
-          "remaining": 7515
+          "remaining": 9014
         },
         {
           "amount": 8,
           "odds": 76,
           "originalCount": 8940,
-          "remaining": 7453
+          "remaining": 8940
         },
         {
           "amount": 6,
           "odds": 150,
           "originalCount": 4519,
-          "remaining": 3767
+          "remaining": 4519
         },
         {
           "amount": 5,
           "odds": 25,
           "originalCount": 27116,
-          "remaining": 22606
+          "remaining": 27116
         },
         {
           "amount": 3,
           "odds": 5,
           "originalCount": 135260,
-          "remaining": 112765
+          "remaining": 135260
         }
       ],
       "computed": {
         "originalTickets": 676050,
-        "fractionRemaining": 0.8337,
-        "ticketsRemaining": 563613,
-        "remainingPrizeValue": 1135071,
-        "evPerTicket": 2.0139,
-        "roi": 0.6713,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 676050,
+        "remainingPrizeValue": 1350856,
+        "evPerTicket": 1.9982,
+        "roi": 0.6661,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 30000
       }
     },
     {
       "state": "id",
-      "gameId": "1909",
-      "name": "Mountains of Cashword",
-      "price": 5,
-      "url": "https://www.idaholottery.com/games/scratch/mountains-of-cashword",
+      "gameId": "1884",
+      "name": "Double Up Slingo",
+      "price": 3,
+      "url": "https://www.idaholottery.com/games/scratch/double-up-slingo",
       "tiers": [
         {
-          "amount": 50000,
-          "odds": 448050,
+          "amount": 30000,
+          "odds": 379800,
           "originalCount": 2,
-          "remaining": 1
-        },
-        {
-          "amount": 1000,
-          "odds": 179220,
-          "originalCount": 5,
           "remaining": 2
         },
         {
+          "amount": 1000,
+          "odds": 189900,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
           "amount": 100,
-          "odds": 790,
-          "originalCount": 1135,
-          "remaining": 708
+          "odds": 7304,
+          "originalCount": 104,
+          "remaining": 104
+        },
+        {
+          "amount": 52,
+          "odds": 7304,
+          "originalCount": 104,
+          "remaining": 104
         },
         {
           "amount": 50,
-          "odds": 181,
-          "originalCount": 4950,
-          "remaining": 3167
+          "odds": 5843,
+          "originalCount": 130,
+          "remaining": 130
         },
         {
-          "amount": 30,
-          "odds": 66,
-          "originalCount": 13585,
-          "remaining": 8680
+          "amount": 36,
+          "odds": 739,
+          "originalCount": 1028,
+          "remaining": 1028
         },
         {
-          "amount": 15,
-          "odds": 19,
-          "originalCount": 47792,
-          "remaining": 30501
+          "amount": 26,
+          "odds": 541,
+          "originalCount": 1403,
+          "remaining": 1403
+        },
+        {
+          "amount": 12,
+          "odds": 30,
+          "originalCount": 25395,
+          "remaining": 25395
         },
         {
           "amount": 10,
-          "odds": 11,
-          "originalCount": 83636,
-          "remaining": 53377
+          "odds": 37,
+          "originalCount": 20289,
+          "remaining": 20289
+        },
+        {
+          "amount": 8,
+          "odds": 37,
+          "originalCount": 20256,
+          "remaining": 20256
+        },
+        {
+          "amount": 6,
+          "odds": 19,
+          "originalCount": 40462,
+          "remaining": 40462
         },
         {
           "amount": 5,
+          "odds": 75,
+          "originalCount": 10067,
+          "remaining": 10067
+        },
+        {
+          "amount": 4,
+          "odds": 38,
+          "originalCount": 20162,
+          "remaining": 20162
+        },
+        {
+          "amount": 3,
           "odds": 8,
-          "originalCount": 119480,
-          "remaining": 76253
+          "originalCount": 101197,
+          "remaining": 101197
         }
       ],
       "computed": {
-        "originalTickets": 896630,
-        "fractionRemaining": 0.6382,
-        "ticketsRemaining": 572235,
-        "remainingPrizeValue": 1914100,
-        "evPerTicket": 3.345,
-        "roi": 0.669,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 50000
+        "originalTickets": 759608,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 759608,
+        "remainingPrizeValue": 1506818,
+        "evPerTicket": 1.9837,
+        "roi": 0.6612,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 30000
       }
     },
     {
@@ -2373,6 +2373,182 @@
         "evPerTicket": 1.2438,
         "roi": 0.6219,
         "topPrizesRemaining": 4,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1921",
+      "name": "Pong",
+      "price": 2,
+      "url": "https://www.idaholottery.com/games/scratch/pong",
+      "tiers": [
+        {
+          "amount": 10000,
+          "odds": 243300,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "odds": 121650,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
+          "amount": 100,
+          "odds": 1031,
+          "originalCount": 472,
+          "remaining": 472
+        },
+        {
+          "amount": 50,
+          "odds": 842,
+          "originalCount": 578,
+          "remaining": 578
+        },
+        {
+          "amount": 25,
+          "odds": 350,
+          "originalCount": 1389,
+          "remaining": 1389
+        },
+        {
+          "amount": 15,
+          "odds": 100,
+          "originalCount": 4870,
+          "remaining": 4870
+        },
+        {
+          "amount": 10,
+          "odds": 50,
+          "originalCount": 9728,
+          "remaining": 9728
+        },
+        {
+          "amount": 5,
+          "odds": 50,
+          "originalCount": 9728,
+          "remaining": 9728
+        },
+        {
+          "amount": 4,
+          "odds": 17,
+          "originalCount": 29196,
+          "remaining": 29196
+        },
+        {
+          "amount": 2,
+          "odds": 7,
+          "originalCount": 68124,
+          "remaining": 68124
+        }
+      ],
+      "computed": {
+        "originalTickets": 486600,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 486600,
+        "remainingPrizeValue": 604827,
+        "evPerTicket": 1.243,
+        "roi": 0.6215,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1907",
+      "name": "Bubbles Doubler",
+      "price": 2,
+      "url": "https://www.idaholottery.com/games/scratch/bubbles-doubler",
+      "tiers": [
+        {
+          "amount": 10000,
+          "odds": 238400,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "odds": 14900,
+          "originalCount": 32,
+          "remaining": 32
+        },
+        {
+          "amount": 100,
+          "odds": 2999,
+          "originalCount": 159,
+          "remaining": 159
+        },
+        {
+          "amount": 60,
+          "odds": 1499,
+          "originalCount": 318,
+          "remaining": 318
+        },
+        {
+          "amount": 50,
+          "odds": 1885,
+          "originalCount": 253,
+          "remaining": 253
+        },
+        {
+          "amount": 30,
+          "odds": 834,
+          "originalCount": 572,
+          "remaining": 572
+        },
+        {
+          "amount": 20,
+          "odds": 133,
+          "originalCount": 3576,
+          "remaining": 3576
+        },
+        {
+          "amount": 10,
+          "odds": 50,
+          "originalCount": 9536,
+          "remaining": 9536
+        },
+        {
+          "amount": 6,
+          "odds": 80,
+          "originalCount": 5960,
+          "remaining": 5960
+        },
+        {
+          "amount": 5,
+          "odds": 67,
+          "originalCount": 7152,
+          "remaining": 7152
+        },
+        {
+          "amount": 4,
+          "odds": 50,
+          "originalCount": 9536,
+          "remaining": 9536
+        },
+        {
+          "amount": 3,
+          "odds": 50,
+          "originalCount": 9536,
+          "remaining": 9536
+        },
+        {
+          "amount": 2,
+          "odds": 5,
+          "originalCount": 92976,
+          "remaining": 92976
+        }
+      ],
+      "computed": {
+        "originalTickets": 476800,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 476800,
+        "remainingPrizeValue": 591894,
+        "evPerTicket": 1.2414,
+        "roi": 0.6207,
+        "topPrizesRemaining": 2,
         "topPrizeAmount": 10000
       }
     },
@@ -2459,182 +2635,6 @@
         "roi": 0.6201,
         "topPrizesRemaining": 3,
         "topPrizeAmount": 7000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1921",
-      "name": "Pong",
-      "price": 2,
-      "url": "https://www.idaholottery.com/games/scratch/pong",
-      "tiers": [
-        {
-          "amount": 10000,
-          "odds": 243300,
-          "originalCount": 2,
-          "remaining": 1
-        },
-        {
-          "amount": 500,
-          "odds": 121650,
-          "originalCount": 4,
-          "remaining": 3
-        },
-        {
-          "amount": 100,
-          "odds": 1031,
-          "originalCount": 472,
-          "remaining": 261
-        },
-        {
-          "amount": 50,
-          "odds": 842,
-          "originalCount": 578,
-          "remaining": 318
-        },
-        {
-          "amount": 25,
-          "odds": 350,
-          "originalCount": 1389,
-          "remaining": 775
-        },
-        {
-          "amount": 15,
-          "odds": 100,
-          "originalCount": 4870,
-          "remaining": 2705
-        },
-        {
-          "amount": 10,
-          "odds": 50,
-          "originalCount": 9728,
-          "remaining": 5403
-        },
-        {
-          "amount": 5,
-          "odds": 50,
-          "originalCount": 9728,
-          "remaining": 5403
-        },
-        {
-          "amount": 4,
-          "odds": 17,
-          "originalCount": 29196,
-          "remaining": 16216
-        },
-        {
-          "amount": 2,
-          "odds": 7,
-          "originalCount": 68124,
-          "remaining": 37837
-        }
-      ],
-      "computed": {
-        "originalTickets": 486600,
-        "fractionRemaining": 0.5554,
-        "ticketsRemaining": 270265,
-        "remainingPrizeValue": 335033,
-        "evPerTicket": 1.2396,
-        "roi": 0.6198,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 10000
-      }
-    },
-    {
-      "state": "id",
-      "gameId": "1907",
-      "name": "Bubbles Doubler",
-      "price": 2,
-      "url": "https://www.idaholottery.com/games/scratch/bubbles-doubler",
-      "tiers": [
-        {
-          "amount": 10000,
-          "odds": 238400,
-          "originalCount": 2,
-          "remaining": 1
-        },
-        {
-          "amount": 500,
-          "odds": 14900,
-          "originalCount": 32,
-          "remaining": 16
-        },
-        {
-          "amount": 100,
-          "odds": 2999,
-          "originalCount": 159,
-          "remaining": 74
-        },
-        {
-          "amount": 60,
-          "odds": 1499,
-          "originalCount": 318,
-          "remaining": 166
-        },
-        {
-          "amount": 50,
-          "odds": 1885,
-          "originalCount": 253,
-          "remaining": 121
-        },
-        {
-          "amount": 30,
-          "odds": 834,
-          "originalCount": 572,
-          "remaining": 304
-        },
-        {
-          "amount": 20,
-          "odds": 133,
-          "originalCount": 3576,
-          "remaining": 1825
-        },
-        {
-          "amount": 10,
-          "odds": 50,
-          "originalCount": 9536,
-          "remaining": 4868
-        },
-        {
-          "amount": 6,
-          "odds": 80,
-          "originalCount": 5960,
-          "remaining": 3042
-        },
-        {
-          "amount": 5,
-          "odds": 67,
-          "originalCount": 7152,
-          "remaining": 3651
-        },
-        {
-          "amount": 4,
-          "odds": 50,
-          "originalCount": 9536,
-          "remaining": 4868
-        },
-        {
-          "amount": 3,
-          "odds": 50,
-          "originalCount": 9536,
-          "remaining": 4868
-        },
-        {
-          "amount": 2,
-          "odds": 5,
-          "originalCount": 92976,
-          "remaining": 47462
-        }
-      ],
-      "computed": {
-        "originalTickets": 476800,
-        "fractionRemaining": 0.5105,
-        "ticketsRemaining": 243393,
-        "remainingPrizeValue": 301217,
-        "evPerTicket": 1.2376,
-        "roi": 0.6188,
-        "topPrizesRemaining": 1,
-        "topPrizeAmount": 10000
       }
     }
   ]
