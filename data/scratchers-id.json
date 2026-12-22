@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T11:14:00.540Z",
-  "resultsAsOf": "2026-12-20",
+  "generatedAt": "2026-12-22T11:08:57.690Z",
+  "resultsAsOf": "2026-12-21",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Denver",
   "excluded": [
@@ -21,20 +21,20 @@
     }
   ],
   "coverage": {
-    "sourceRecordCount": 36,
-    "validatedCount": 33,
+    "sourceRecordCount": 38,
+    "validatedCount": 35,
     "excludedCount": 3,
     "validation": "partial"
   },
   "observation": {
-    "contentHash": "9e6a37c7bd25956d384906445676f8c9ebfb3f52308558290388cf24f70076eb",
-    "unchangedRuns": 2,
-    "contentObservedSince": "2026-12-19T11:08:40.705Z"
+    "contentHash": "803e7da1cd30f07eef1f0052dd8a464271869f53cf726b081c742992a138f16f",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-22T11:08:57.690Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "id",
   "source": "https://www.idaholottery.com/games/scratch?view=remaining_prizes",
-  "gameCount": 33,
+  "gameCount": 35,
   "games": [
     {
       "state": "id",
@@ -1157,6 +1157,90 @@
     },
     {
       "state": "id",
+      "gameId": "1942",
+      "name": "Circus Tent Bingo",
+      "price": 10,
+      "url": "https://www.idaholottery.com/games/scratch/circus-tent-bingo",
+      "tiers": [
+        {
+          "amount": 100000,
+          "odds": 186945,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "odds": 62315,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 500,
+          "odds": 2066,
+          "originalCount": 181,
+          "remaining": 181
+        },
+        {
+          "amount": 300,
+          "originalCount": 680,
+          "remaining": 680
+        },
+        {
+          "amount": 200,
+          "odds": 388,
+          "originalCount": 963,
+          "remaining": 963
+        },
+        {
+          "amount": 100,
+          "odds": 141,
+          "originalCount": 2655,
+          "remaining": 2655
+        },
+        {
+          "amount": 50,
+          "odds": 85,
+          "originalCount": 4421,
+          "remaining": 4421
+        },
+        {
+          "amount": 30,
+          "odds": 78,
+          "originalCount": 4788,
+          "remaining": 4788
+        },
+        {
+          "amount": 20,
+          "odds": 15,
+          "originalCount": 25494,
+          "remaining": 25494
+        },
+        {
+          "amount": 15,
+          "odds": 16,
+          "originalCount": 23794,
+          "remaining": 23794
+        },
+        {
+          "amount": 10,
+          "odds": 8,
+          "originalCount": 45882,
+          "remaining": 45882
+        }
+      ],
+      "computed": {
+        "originalTickets": 373918,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 373918,
+        "remainingPrizeValue": 2648900,
+        "evPerTicket": 7.0842,
+        "roi": 0.7084,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "id",
       "gameId": "1934",
       "name": "Elfin' Rich",
       "price": 5,
@@ -1485,6 +1569,73 @@
         "remainingPrizeValue": 1897065,
         "evPerTicket": 3.4523,
         "roi": 0.6905,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1945",
+      "name": "Poker Night Doubler",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/poker-night-doubler",
+      "tiers": [
+        {
+          "amount": 50000,
+          "odds": 339900,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "odds": 226600,
+          "originalCount": 3,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "odds": 3332,
+          "originalCount": 204,
+          "remaining": 204
+        },
+        {
+          "amount": 100,
+          "odds": 139,
+          "originalCount": 4880,
+          "remaining": 4880
+        },
+        {
+          "amount": 50,
+          "odds": 216,
+          "originalCount": 3152,
+          "remaining": 3152
+        },
+        {
+          "amount": 20,
+          "odds": 27,
+          "originalCount": 24926,
+          "remaining": 24926
+        },
+        {
+          "amount": 10,
+          "odds": 12,
+          "originalCount": 58916,
+          "remaining": 58916
+        },
+        {
+          "amount": 5,
+          "odds": 8,
+          "originalCount": 81576,
+          "remaining": 81576
+        }
+      ],
+      "computed": {
+        "originalTickets": 679764,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 679764,
+        "remainingPrizeValue": 2346160,
+        "evPerTicket": 3.4514,
+        "roi": 0.6903,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 50000
       }
