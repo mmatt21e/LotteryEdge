@@ -1,21 +1,25 @@
 {
-  "generatedAt": "2026-12-24T11:10:43.470Z",
-  "okCount": 33,
-  "collectedCount": 33,
-  "usableCount": 30,
-  "zeroUsableCount": 3,
+  "generatedAt": "2026-12-25T11:09:43.391Z",
+  "okCount": 31,
+  "collectedCount": 31,
+  "usableCount": 29,
+  "zeroUsableCount": 2,
   "total": 37,
   "failed": [
+    "la",
     "ar",
     "ct",
+    "ia",
     "ok",
     "pa"
   ],
   "stale": [
-    "id"
+    "id",
+    "mi"
   ],
   "staleRuns": {
-    "id": 2
+    "id": 3,
+    "mi": 1
   },
   "states": [
     {
@@ -36,13 +40,13 @@
         "validation": "partial"
       },
       "observation": {
-        "contentHash": "d58a590cfbde68417c594dfb6f4749bbc8db3cc5e13e672cd44290d38507bfc1",
+        "contentHash": "e2fd2ec6e07a23819dfec0b31e4c19d93a1b4a7f680163c3b879d910ef6dad6c",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:07:40.469Z"
+        "contentObservedSince": "2026-12-25T11:07:13.878Z"
       },
       "gameCount": 11,
       "changed": 11,
-      "generatedAt": "2026-12-24T11:07:40.469Z"
+      "generatedAt": "2026-12-25T11:07:13.878Z"
     },
     {
       "state": "co",
@@ -56,11 +60,11 @@
       },
       "observation": {
         "contentHash": "5c59a6a3ab0c21e9ecc6d2cc4849b5f017c98d4d22351042941c690dff2a6d4b",
-        "unchangedRuns": 5,
+        "unchangedRuns": 6,
         "contentObservedSince": "2026-12-19T11:09:29.256Z"
       },
       "gameCount": 86,
-      "generatedAt": "2026-12-24T11:10:20.185Z"
+      "generatedAt": "2026-12-25T11:09:12.731Z"
     },
     {
       "state": "ct",
@@ -81,11 +85,11 @@
       },
       "observation": {
         "contentHash": "69a8d93efb8e4760628b303254e23d49b7520175a8d192d917ed32e745dcb3f2",
-        "unchangedRuns": 22,
+        "unchangedRuns": 23,
         "contentObservedSince": "2026-12-02T11:14:25.902Z"
       },
       "gameCount": 20,
-      "generatedAt": "2026-12-24T11:10:20.899Z"
+      "generatedAt": "2026-12-25T11:09:13.456Z"
     },
     {
       "state": "de",
@@ -99,11 +103,11 @@
       },
       "observation": {
         "contentHash": "5bd4f50fc32232e07fd17971ce01ae40ffbfe5148b1b4c47d8b3e0a0deb1be54",
-        "unchangedRuns": 9,
+        "unchangedRuns": 10,
         "contentObservedSince": "2026-12-15T11:12:01.280Z"
       },
       "gameCount": 44,
-      "generatedAt": "2026-12-24T11:10:28.261Z"
+      "generatedAt": "2026-12-25T11:09:22.483Z"
     },
     {
       "state": "fl",
@@ -116,13 +120,13 @@
         "validation": "partial"
       },
       "observation": {
-        "contentHash": "c599e06b6449d745c83286127f83a65cf422fcf8012c7fdedcdaefce06ff5e8d",
+        "contentHash": "8e2655fd4f65a3c1eaac5349af6db6060e0765e8b3fde96581aceaab3c45ed61",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:04.776Z"
+        "contentObservedSince": "2026-12-25T11:09:00.863Z"
       },
       "gameCount": 73,
       "changed": 73,
-      "generatedAt": "2026-12-24T11:10:04.776Z"
+      "generatedAt": "2026-12-25T11:09:00.863Z"
     },
     {
       "state": "ga",
@@ -136,30 +140,18 @@
       },
       "observation": {
         "contentHash": "6e0e5a293abe7af6f31ff56c21129775c2b8e0cde4f6393ae7a4fbf25b5cae36",
-        "unchangedRuns": 8,
+        "unchangedRuns": 9,
         "contentObservedSince": "2026-12-16T11:10:34.924Z"
       },
       "gameCount": 122,
-      "generatedAt": "2026-12-24T11:10:28.847Z"
+      "generatedAt": "2026-12-25T11:09:23.047Z"
     },
     {
       "state": "ia",
       "kind": "full",
-      "ok": true,
-      "coverage": {
-        "sourceRecordCount": 53,
-        "validatedCount": 0,
-        "excludedCount": 53,
-        "validation": "all-excluded"
-      },
-      "observation": {
-        "contentHash": "62b6fd5f5118874d538ef59c39061b107f4d0757512c7e7131a0e1b920fbf87d",
-        "unchangedRuns": 5,
-        "contentObservedSince": "2026-12-19T11:08:38.409Z"
-      },
+      "ok": false,
       "gameCount": 0,
-      "changed": 0,
-      "generatedAt": "2026-12-24T11:09:05.920Z"
+      "error": "GET https://ialottery.com/Pages/Games/RemainingPrizes.aspx -> 500 Internal Server Error"
     },
     {
       "state": "id",
@@ -173,12 +165,12 @@
       },
       "observation": {
         "contentHash": "803e7da1cd30f07eef1f0052dd8a464271869f53cf726b081c742992a138f16f",
-        "unchangedRuns": 2,
+        "unchangedRuns": 3,
         "contentObservedSince": "2026-12-22T11:08:57.690Z"
       },
       "gameCount": 35,
       "changed": 0,
-      "generatedAt": "2026-12-24T11:09:07.016Z"
+      "generatedAt": "2026-12-25T11:08:03.346Z"
     },
     {
       "state": "ks",
@@ -192,11 +184,11 @@
       },
       "observation": {
         "contentHash": "448e6e407a6e926a9a21889ea349c77fb9a6a0d43eb69af7f93fe9b1c15b11cc",
-        "unchangedRuns": 10,
+        "unchangedRuns": 11,
         "contentObservedSince": "2026-12-14T11:12:21.097Z"
       },
       "gameCount": 109,
-      "generatedAt": "2026-12-24T11:10:21.590Z"
+      "generatedAt": "2026-12-25T11:09:14.305Z"
     },
     {
       "state": "ky",
@@ -209,32 +201,20 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "b359dd5c0666e51f1942817dde91eed3b621bd35686693cd5e20901764b5f8a3",
+        "contentHash": "3bfb54fb5142019ca8824234a2a9b9744111972e8d4a8973a7574fbf5cc212ab",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:03.626Z"
+        "contentObservedSince": "2026-12-25T11:08:59.814Z"
       },
       "gameCount": 108,
       "changed": 104,
-      "generatedAt": "2026-12-24T11:10:03.626Z"
+      "generatedAt": "2026-12-25T11:08:59.814Z"
     },
     {
       "state": "la",
       "kind": "full",
-      "ok": true,
-      "coverage": {
-        "sourceRecordCount": 31,
-        "validatedCount": 3,
-        "excludedCount": 28,
-        "validation": "partial"
-      },
-      "observation": {
-        "contentHash": "39418ccbed40fe5b9b85573d6b193b10be30d6b49e814fc86c5cb80d22966324",
-        "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:08:49.770Z"
-      },
-      "gameCount": 3,
-      "changed": 3,
-      "generatedAt": "2026-12-24T11:08:49.770Z"
+      "ok": false,
+      "gameCount": 0,
+      "error": "fetch failed"
     },
     {
       "state": "ma",
@@ -247,13 +227,13 @@
         "validation": "partial"
       },
       "observation": {
-        "contentHash": "83c22bf64013d971e8f4f471235feac23bffb197dcc9fee9901434b0b0d9716f",
+        "contentHash": "915ca52dbd323a4dc8122db93114f8fd7f7eb0850cdbc0f276524f61f730d47f",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:09:11.984Z"
+        "contentObservedSince": "2026-12-25T11:08:07.265Z"
       },
       "gameCount": 99,
       "changed": 99,
-      "generatedAt": "2026-12-24T11:09:11.984Z"
+      "generatedAt": "2026-12-25T11:08:07.265Z"
     },
     {
       "state": "md",
@@ -266,13 +246,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "9e6675673b09a6fbae9d62884e21fc3499d467fc00485e18e85512a2d3380fdc",
+        "contentHash": "f535564e9b860ee41538b6ca040c004c6d35367dd6710eabce96e70a5f238b10",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:08:02.884Z"
+        "contentObservedSince": "2026-12-25T11:07:34.550Z"
       },
       "gameCount": 93,
-      "changed": 91,
-      "generatedAt": "2026-12-24T11:08:02.884Z"
+      "changed": 90,
+      "generatedAt": "2026-12-25T11:07:34.550Z"
     },
     {
       "state": "me",
@@ -286,11 +266,11 @@
       },
       "observation": {
         "contentHash": "8216be69affa0a616f045e74eef15929ff79b98161d63454e1b24dfe0e311448",
-        "unchangedRuns": 0,
+        "unchangedRuns": 1,
         "contentObservedSince": "2026-12-24T11:10:33.677Z"
       },
       "gameCount": 68,
-      "generatedAt": "2026-12-24T11:10:33.677Z"
+      "generatedAt": "2026-12-25T11:09:27.636Z"
     },
     {
       "state": "mi",
@@ -304,12 +284,12 @@
       },
       "observation": {
         "contentHash": "182769dad9d7e762a9bda7a0b890093b623f0cbe1423d86a828ff34219901e23",
-        "unchangedRuns": 0,
+        "unchangedRuns": 1,
         "contentObservedSince": "2026-12-24T11:10:04.331Z"
       },
       "gameCount": 105,
-      "changed": 104,
-      "generatedAt": "2026-12-24T11:10:04.331Z"
+      "changed": 0,
+      "generatedAt": "2026-12-25T11:09:00.390Z"
     },
     {
       "state": "mn",
@@ -323,11 +303,11 @@
       },
       "observation": {
         "contentHash": "f779c579cbc972bbf8869af2c81354a25d394616183776b9068b499eb4b5286a",
-        "unchangedRuns": 5,
+        "unchangedRuns": 6,
         "contentObservedSince": "2026-12-19T11:09:37.635Z"
       },
       "gameCount": 42,
-      "generatedAt": "2026-12-24T11:10:31.444Z"
+      "generatedAt": "2026-12-25T11:09:25.374Z"
     },
     {
       "state": "mo",
@@ -340,13 +320,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "f455c93751fe6781dcd3fbaa5a857563a4ea7dc506eea95ae68c112c3d91661a",
+        "contentHash": "6179868b8681f46c6f68a52a571260db164f7f5ca7b25b22957bc5bd16ec3621",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:08:02.320Z"
+        "contentObservedSince": "2026-12-25T11:07:33.681Z"
       },
       "gameCount": 74,
-      "changed": 71,
-      "generatedAt": "2026-12-24T11:08:02.320Z"
+      "changed": 72,
+      "generatedAt": "2026-12-25T11:07:33.681Z"
     },
     {
       "state": "ms",
@@ -360,12 +340,12 @@
       },
       "observation": {
         "contentHash": "6e7de8ddcf68c368b406e0fa71408cd422667aad008ce656eb96c06f3d1d54a5",
-        "unchangedRuns": 30,
+        "unchangedRuns": 31,
         "contentObservedSince": "2026-11-24T11:08:24.612Z"
       },
       "gameCount": 0,
       "changed": 0,
-      "generatedAt": "2026-12-24T11:08:00.797Z"
+      "generatedAt": "2026-12-25T11:07:32.405Z"
     },
     {
       "state": "nc",
@@ -378,13 +358,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "14c4e19072eeedbb716d9c1e9494b72206c2a967838cdc82e69a94fb3af5a2c3",
+        "contentHash": "e7dc12d3b8b94463b48c837c5a12b86b9d3886614f14485b37a4743e00643fc1",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:07:35.317Z"
+        "contentObservedSince": "2026-12-25T11:07:09.623Z"
       },
       "gameCount": 71,
       "changed": 71,
-      "generatedAt": "2026-12-24T11:07:35.317Z"
+      "generatedAt": "2026-12-25T11:07:09.623Z"
     },
     {
       "state": "ne",
@@ -398,11 +378,11 @@
       },
       "observation": {
         "contentHash": "347303635e228280805a15f138b860dd18a2f6664309ff669aa050aca4455056",
-        "unchangedRuns": 2,
+        "unchangedRuns": 3,
         "contentObservedSince": "2026-12-22T11:10:07.008Z"
       },
       "gameCount": 28,
-      "generatedAt": "2026-12-24T11:10:23.565Z"
+      "generatedAt": "2026-12-25T11:09:16.593Z"
     },
     {
       "state": "nh",
@@ -415,13 +395,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "c25cc5a93680a3889ece2b72d9fea74deb078c51091d06b8498adca36f89bffa",
+        "contentHash": "6a4d8fc291bb8045e0b140a68f40c4a7b759d5db6c7d1591eaafb42a92434ec3",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:05.501Z"
+        "contentObservedSince": "2026-12-25T11:09:01.517Z"
       },
       "gameCount": 64,
       "changed": 63,
-      "generatedAt": "2026-12-24T11:10:05.501Z"
+      "generatedAt": "2026-12-25T11:09:01.517Z"
     },
     {
       "state": "nj",
@@ -435,11 +415,11 @@
       },
       "observation": {
         "contentHash": "154548ed564567cd083a94a5446d7f9496a2d589063d23887bd9da639989e38b",
-        "unchangedRuns": 1,
+        "unchangedRuns": 2,
         "contentObservedSince": "2026-12-23T11:10:03.847Z"
       },
       "gameCount": 72,
-      "generatedAt": "2026-12-24T11:10:29.542Z"
+      "generatedAt": "2026-12-25T11:09:23.518Z"
     },
     {
       "state": "nm",
@@ -453,11 +433,11 @@
       },
       "observation": {
         "contentHash": "4dd05afbefea6ecccc9fb2b9a3c1bc99613b65b261e38a232a6e9175e63ce89f",
-        "unchangedRuns": 21,
+        "unchangedRuns": 22,
         "contentObservedSince": "2026-12-03T11:14:05.360Z"
       },
       "gameCount": 71,
-      "generatedAt": "2026-12-24T11:10:30.901Z"
+      "generatedAt": "2026-12-25T11:09:24.970Z"
     },
     {
       "state": "oh",
@@ -470,13 +450,13 @@
         "validation": "partial"
       },
       "observation": {
-        "contentHash": "4b8cd290c25f7a8a731f81461d287d3be6a0fc168068778607663d11f4c8e170",
+        "contentHash": "60a266084f4c5b01df4c9d23dfa7f173f96359c2de129980261132e8e87e0fe5",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:09:11.143Z"
+        "contentObservedSince": "2026-12-25T11:08:06.066Z"
       },
       "gameCount": 74,
       "changed": 60,
-      "generatedAt": "2026-12-24T11:09:11.143Z"
+      "generatedAt": "2026-12-25T11:08:06.066Z"
     },
     {
       "state": "ok",
@@ -496,12 +476,12 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "9821d7183cfd7d387302c7d414ac40674402801b3f6e2d3dd7a12a31cf9e21a0",
-        "unchangedRuns": 6,
-        "contentObservedSince": "2026-12-18T11:12:09.662Z"
+        "contentHash": "1fc83cf7f320b7b760a1fec8bc3ff0bd956473971fca6d0051389ffe3386f27a",
+        "unchangedRuns": 0,
+        "contentObservedSince": "2026-12-25T11:09:24.373Z"
       },
       "gameCount": 50,
-      "generatedAt": "2026-12-24T11:10:30.458Z"
+      "generatedAt": "2026-12-25T11:09:24.373Z"
     },
     {
       "state": "pa",
@@ -521,13 +501,13 @@
         "validation": "all-excluded"
       },
       "observation": {
-        "contentHash": "1e88229788f9ebe60d1f1c9a409510f8acce9eb93e326716824de0010f16c203",
+        "contentHash": "de18fb5cfc8fca2b3e4c15db5e77e055d0e9810a7aa6a41ffaaf1a61a7d7b9f7",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:17.831Z"
+        "contentObservedSince": "2026-12-25T11:09:11.240Z"
       },
       "gameCount": 0,
       "changed": 0,
-      "generatedAt": "2026-12-24T11:10:17.831Z"
+      "generatedAt": "2026-12-25T11:09:11.240Z"
     },
     {
       "state": "sc",
@@ -540,13 +520,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "464376feb65050fab4e598bbbd9f7cbade7dee94c5ca4542f4d656da6fe61699",
+        "contentHash": "36b25408af9ebac2102a610f96a062ecefeb05d3347e57be92f8832b2f038300",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:07:37.106Z"
+        "contentObservedSince": "2026-12-25T11:07:11.241Z"
       },
       "gameCount": 37,
       "changed": 37,
-      "generatedAt": "2026-12-24T11:07:37.106Z"
+      "generatedAt": "2026-12-25T11:07:11.241Z"
     },
     {
       "state": "sd",
@@ -560,11 +540,11 @@
       },
       "observation": {
         "contentHash": "f2ef040d863393d4f7219679b8632aadac96214c480710a139637f432dfa1745",
-        "unchangedRuns": 0,
+        "unchangedRuns": 1,
         "contentObservedSince": "2026-12-24T11:10:31.882Z"
       },
       "gameCount": 33,
-      "generatedAt": "2026-12-24T11:10:31.882Z"
+      "generatedAt": "2026-12-25T11:09:25.789Z"
     },
     {
       "state": "tx",
@@ -577,13 +557,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "31120ce619c2619b554de62b924012de9874c94ae44782885bd91cafe29d6b64",
+        "contentHash": "f2e4a2a4f81c88e1d2822155c3f73a9d37d0be1aa63b0a685bd4982d20624d7e",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:09:09.440Z"
+        "contentObservedSince": "2026-12-25T11:08:05.262Z"
       },
       "gameCount": 78,
       "changed": 74,
-      "generatedAt": "2026-12-24T11:09:09.440Z"
+      "generatedAt": "2026-12-25T11:08:05.262Z"
     },
     {
       "state": "vt",
@@ -596,12 +576,12 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "d6e111ba81bbe76a32c87105f1d37ad5104aa7a3c5177f3bd39bb293badb8f11",
+        "contentHash": "4008c4834bc45657d779edd9e0f3727e26487a069b0a42182a28b684a9f1ec3a",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:18.953Z"
+        "contentObservedSince": "2026-12-25T11:09:11.994Z"
       },
       "gameCount": 91,
-      "generatedAt": "2026-12-24T11:10:18.953Z"
+      "generatedAt": "2026-12-25T11:09:11.994Z"
     },
     {
       "state": "wa",
@@ -614,13 +594,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "3f3c5cb3870ebe5bbf382b61be6f114affddbe54e17746cf58f4ab56e839464d",
+        "contentHash": "3e0b5f733ffe7475a3ac1833a1a0969e1f3d372718f37a703fc2b6a74e2e2765",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:08:03.225Z"
+        "contentObservedSince": "2026-12-25T11:07:34.885Z"
       },
       "gameCount": 64,
       "changed": 64,
-      "generatedAt": "2026-12-24T11:08:03.225Z"
+      "generatedAt": "2026-12-25T11:07:34.885Z"
     },
     {
       "state": "wi",
@@ -634,11 +614,11 @@
       },
       "observation": {
         "contentHash": "2910ce2b26be399310b82b407a5a473bb2fd8e55da6faeeb3cc54cf5bc45df55",
-        "unchangedRuns": 5,
+        "unchangedRuns": 6,
         "contentObservedSince": "2026-12-19T11:09:38.915Z"
       },
       "gameCount": 94,
-      "generatedAt": "2026-12-24T11:10:33.263Z"
+      "generatedAt": "2026-12-25T11:09:27.158Z"
     },
     {
       "state": "wv",
@@ -651,13 +631,13 @@
         "validation": "usable"
       },
       "observation": {
-        "contentHash": "37473e9b1b63997cc2f09ea52f0e40cca8d9582fd0a274bab4675c7f4843d491",
+        "contentHash": "df631bedae50d567093fdc3c7d325269e9e85b9d7cbc4dc7e4cff03bd64451a2",
         "unchangedRuns": 0,
-        "contentObservedSince": "2026-12-24T11:10:12.920Z"
+        "contentObservedSince": "2026-12-25T11:09:08.188Z"
       },
       "gameCount": 135,
-      "changed": 47,
-      "generatedAt": "2026-12-24T11:10:12.920Z"
+      "changed": 48,
+      "generatedAt": "2026-12-25T11:09:08.188Z"
     }
   ]
 }
