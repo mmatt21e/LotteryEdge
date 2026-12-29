@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:09:05.920Z",
-  "resultsAsOf": "2026-12-23",
+  "generatedAt": "2026-12-29T11:08:18.230Z",
+  "resultsAsOf": "2026-12-28",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Chicago",
   "excluded": [
@@ -27,6 +27,11 @@
     {
       "gameId": "786",
       "name": "$100,000 RICHES",
+      "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
+    },
+    {
+      "gameId": "822",
+      "name": "$275,000 DIAMOND DAZZLER",
       "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
     },
     {
@@ -100,6 +105,11 @@
       "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
     },
     {
+      "gameId": "820",
+      "name": "BIG MONEY",
+      "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
+    },
+    {
       "gameId": "792",
       "name": "BLACKOUT BINGO",
       "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
@@ -147,6 +157,11 @@
     {
       "gameId": "818",
       "name": "GOLD STANDARD",
+      "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
+    },
+    {
+      "gameId": "821",
+      "name": "GOLDEN 10S",
       "reason": "Source adapter includes only prizes of $50 or more; complete-ladder EV unavailable"
     },
     {
@@ -271,15 +286,15 @@
     }
   ],
   "coverage": {
-    "sourceRecordCount": 53,
+    "sourceRecordCount": 56,
     "validatedCount": 0,
-    "excludedCount": 53,
+    "excludedCount": 56,
     "validation": "all-excluded"
   },
   "observation": {
-    "contentHash": "62b6fd5f5118874d538ef59c39061b107f4d0757512c7e7131a0e1b920fbf87d",
-    "unchangedRuns": 5,
-    "contentObservedSince": "2026-12-19T11:08:38.409Z"
+    "contentHash": "97f29740fe7e4d4a0d1eeb2b11775ca672c5039e2fa978e285f87bf95a0aeb78",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-29T11:08:18.230Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "ia",
