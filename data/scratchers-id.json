@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:08:03.704Z",
-  "resultsAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T11:08:55.159Z",
+  "resultsAsOf": "2026-12-30",
   "dateBasis": "assumed-previous-day",
   "timeZone": "America/Denver",
   "excluded": [
@@ -21,20 +21,20 @@
     }
   ],
   "coverage": {
-    "sourceRecordCount": 38,
-    "validatedCount": 35,
+    "sourceRecordCount": 39,
+    "validatedCount": 36,
     "excludedCount": 3,
     "validation": "partial"
   },
   "observation": {
-    "contentHash": "803e7da1cd30f07eef1f0052dd8a464271869f53cf726b081c742992a138f16f",
-    "unchangedRuns": 8,
-    "contentObservedSince": "2026-12-22T11:08:57.690Z"
+    "contentHash": "7c1c64676dee65b42bff793e3e8b6483d0d416656e57faf7e7583b3e439cff28",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-31T11:08:55.159Z"
   },
   "validationVersion": "2026-10-05.1",
   "state": "id",
   "source": "https://www.idaholottery.com/games/scratch?view=remaining_prizes",
-  "gameCount": 35,
+  "gameCount": 36,
   "games": [
     {
       "state": "id",
@@ -1571,6 +1571,85 @@
         "roi": 0.6905,
         "topPrizesRemaining": 2,
         "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "id",
+      "gameId": "1954",
+      "name": "Godzilla",
+      "price": 5,
+      "url": "https://www.idaholottery.com/games/scratch/godzilla-0",
+      "tiers": [
+        {
+          "amount": 54000,
+          "odds": 247200,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "odds": 82400,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 500,
+          "odds": 1072,
+          "originalCount": 461,
+          "remaining": 461
+        },
+        {
+          "amount": 200,
+          "odds": 781,
+          "originalCount": 633,
+          "remaining": 633
+        },
+        {
+          "amount": 100,
+          "odds": 652,
+          "originalCount": 758,
+          "remaining": 758
+        },
+        {
+          "amount": 50,
+          "odds": 634,
+          "originalCount": 780,
+          "remaining": 780
+        },
+        {
+          "amount": 25,
+          "odds": 38,
+          "originalCount": 13184,
+          "remaining": 13184
+        },
+        {
+          "amount": 15,
+          "odds": 43,
+          "originalCount": 11536,
+          "remaining": 11536
+        },
+        {
+          "amount": 10,
+          "odds": 25,
+          "originalCount": 19776,
+          "remaining": 19776
+        },
+        {
+          "amount": 5,
+          "odds": 6,
+          "originalCount": 84048,
+          "remaining": 84048
+        }
+      ],
+      "computed": {
+        "originalTickets": 494400,
+        "fractionRemaining": 1,
+        "ticketsRemaining": 494400,
+        "remainingPrizeValue": 1706540,
+        "evPerTicket": 3.4517,
+        "roi": 0.6903,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 54000
       }
     },
     {

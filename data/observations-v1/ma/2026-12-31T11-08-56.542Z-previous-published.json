@@ -1,0 +1,7525 @@
+{
+  "generatedAt": "2026-12-30T11:08:07.891Z",
+  "resultsAsOf": "2026-12-29",
+  "dateBasis": "assumed-previous-day",
+  "timeZone": "America/New_York",
+  "excluded": [
+    {
+      "gameId": "447",
+      "name": "$10,000 WIN ALL",
+      "reason": "Original ticket-count anchor unavailable; Estimated remaining ticket denominator unavailable; Original tickets smaller than winning prizes; Inconsistent prize totals / EV; Original prize pool exceeds ticket revenue; Estimated tickets smaller than unclaimed winning prizes"
+    },
+    {
+      "gameId": "459",
+      "name": "$10,000 MERRY & BRIGHT",
+      "reason": "Original ticket-count anchor unavailable; Estimated remaining ticket denominator unavailable; Original tickets smaller than winning prizes; Inconsistent prize totals / EV; Original prize pool exceeds ticket revenue; Estimated tickets smaller than unclaimed winning prizes"
+    },
+    {
+      "gameId": "485",
+      "name": "10X",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    },
+    {
+      "gameId": "505",
+      "name": "WINNER WINNER CHICKEN DINNER",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    },
+    {
+      "gameId": "512",
+      "name": "$200,000 HALLOWEEN",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    },
+    {
+      "gameId": "517",
+      "name": "$200,000 ELF CASHWORD",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    }
+  ],
+  "coverage": {
+    "sourceRecordCount": 105,
+    "validatedCount": 99,
+    "excludedCount": 6,
+    "validation": "partial"
+  },
+  "observation": {
+    "contentHash": "61ca64c7c2f2998b8d6e528336fbe2abc609fecd6006d6ded8b75692c1667e26",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-30T11:08:07.891Z"
+  },
+  "validationVersion": "2026-10-05.1",
+  "state": "ma",
+  "source": "https://www.masslottery.com/api/v1/instant-game-prizes",
+  "gameCount": 99,
+  "games": [
+    {
+      "state": "ma",
+      "gameId": "413",
+      "name": "$4,000,000 Bonus Loot",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-bonus-loot-2023",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 2257920,
+          "remaining": 127891
+        },
+        {
+          "amount": 25,
+          "originalCount": 645120,
+          "remaining": 34045
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 8741
+        },
+        {
+          "amount": 100,
+          "originalCount": 272384,
+          "remaining": 14569
+        },
+        {
+          "amount": 500,
+          "originalCount": 21952,
+          "remaining": 1032
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7728,
+          "remaining": 480
+        },
+        {
+          "amount": 10000,
+          "originalCount": 224,
+          "remaining": 19
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 1
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.79,
+      "computed": {
+        "originalTickets": 16126095,
+        "fractionRemaining": 0.0555,
+        "ticketsRemaining": 894676,
+        "remainingPrizeValue": 15488895,
+        "evPerTicket": 17.3123,
+        "roi": 1.7312,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "409",
+      "name": "$10,000,000 Cash Blast",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000000-cash-blast-2023",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1834560,
+          "remaining": 386286
+        },
+        {
+          "amount": 25,
+          "originalCount": 1048320,
+          "remaining": 229298
+        },
+        {
+          "amount": 30,
+          "originalCount": 524160,
+          "remaining": 108745
+        },
+        {
+          "amount": 40,
+          "originalCount": 262080,
+          "remaining": 53600
+        },
+        {
+          "amount": 50,
+          "originalCount": 262080,
+          "remaining": 53332
+        },
+        {
+          "amount": 100,
+          "originalCount": 480480,
+          "remaining": 96629
+        },
+        {
+          "amount": 200,
+          "originalCount": 27573,
+          "remaining": 5475
+        },
+        {
+          "amount": 500,
+          "originalCount": 18564,
+          "remaining": 3701
+        },
+        {
+          "amount": 1000,
+          "originalCount": 10101,
+          "remaining": 2186
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1547,
+          "remaining": 322
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1911,
+          "remaining": 409
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 1
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 2.93,
+      "computed": {
+        "originalTickets": 13101155,
+        "fractionRemaining": 0.2102,
+        "ticketsRemaining": 2754159,
+        "remainingPrizeValue": 60014520,
+        "evPerTicket": 21.7905,
+        "roi": 1.0895,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "441",
+      "name": "$4,000,000 LION’S SHARE",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-lions-share-2024",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1451520,
+          "remaining": 200744
+        },
+        {
+          "amount": 15,
+          "originalCount": 604800,
+          "remaining": 81728
+        },
+        {
+          "amount": 20,
+          "originalCount": 967680,
+          "remaining": 129011
+        },
+        {
+          "amount": 25,
+          "originalCount": 120960,
+          "remaining": 16099
+        },
+        {
+          "amount": 50,
+          "originalCount": 120960,
+          "remaining": 15893
+        },
+        {
+          "amount": 100,
+          "originalCount": 197568,
+          "remaining": 25884
+        },
+        {
+          "amount": 500,
+          "originalCount": 17892,
+          "remaining": 2336
+        },
+        {
+          "amount": 1000,
+          "originalCount": 4452,
+          "remaining": 620
+        },
+        {
+          "amount": 5000,
+          "originalCount": 140,
+          "remaining": 21
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 1
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 12096351,
+        "fractionRemaining": 0.1355,
+        "ticketsRemaining": 1639013,
+        "remainingPrizeValue": 16492105,
+        "evPerTicket": 10.0622,
+        "roi": 1.0062,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "535",
+      "name": "$4,000,000 CASH DOUBLER",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-cash-doubler-2026",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1088640,
+          "remaining": 410523
+        },
+        {
+          "amount": 15,
+          "originalCount": 453600,
+          "remaining": 169873
+        },
+        {
+          "amount": 20,
+          "originalCount": 725760,
+          "remaining": 270818
+        },
+        {
+          "amount": 25,
+          "originalCount": 90720,
+          "remaining": 33830
+        },
+        {
+          "amount": 50,
+          "originalCount": 90720,
+          "remaining": 33685
+        },
+        {
+          "amount": 100,
+          "originalCount": 135135,
+          "remaining": 50464
+        },
+        {
+          "amount": 150,
+          "originalCount": 7119,
+          "remaining": 2683
+        },
+        {
+          "amount": 200,
+          "originalCount": 4725,
+          "remaining": 1768
+        },
+        {
+          "amount": 500,
+          "originalCount": 4158,
+          "remaining": 1573
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3024,
+          "remaining": 1214
+        },
+        {
+          "amount": 10000,
+          "originalCount": 72,
+          "remaining": 28
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 7,
+          "remaining": 3
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 9060817,
+        "fractionRemaining": 0.375,
+        "ticketsRemaining": 3398095,
+        "remainingPrizeValue": 33682635,
+        "evPerTicket": 9.9122,
+        "roi": 0.9912,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "385",
+      "name": "$10,000,000 LUCKY BUCKS",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000000-lucky-bucks-2023",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 2116800,
+          "remaining": 275434
+        },
+        {
+          "amount": 25,
+          "originalCount": 1209600,
+          "remaining": 163740
+        },
+        {
+          "amount": 30,
+          "originalCount": 604800,
+          "remaining": 77102
+        },
+        {
+          "amount": 40,
+          "originalCount": 302400,
+          "remaining": 37937
+        },
+        {
+          "amount": 50,
+          "originalCount": 302400,
+          "remaining": 38004
+        },
+        {
+          "amount": 100,
+          "originalCount": 528675,
+          "remaining": 65812
+        },
+        {
+          "amount": 200,
+          "originalCount": 32865,
+          "remaining": 4042
+        },
+        {
+          "amount": 500,
+          "originalCount": 20160,
+          "remaining": 2455
+        },
+        {
+          "amount": 1000,
+          "originalCount": 11865,
+          "remaining": 1571
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1995,
+          "remaining": 267
+        },
+        {
+          "amount": 5000,
+          "originalCount": 2625,
+          "remaining": 359
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 1
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 2.94,
+      "computed": {
+        "originalTickets": 15094542,
+        "fractionRemaining": 0.1299,
+        "ticketsRemaining": 1960171,
+        "remainingPrizeValue": 38850020,
+        "evPerTicket": 19.8197,
+        "roi": 0.991,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "483",
+      "name": "$4,000,000 CASH KING DOUBLER",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-cash-king-doubler-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 384296
+        },
+        {
+          "amount": 15,
+          "originalCount": 1058400,
+          "remaining": 262255
+        },
+        {
+          "amount": 20,
+          "originalCount": 1209600,
+          "remaining": 302467
+        },
+        {
+          "amount": 30,
+          "originalCount": 151200,
+          "remaining": 37863
+        },
+        {
+          "amount": 50,
+          "originalCount": 151200,
+          "remaining": 37080
+        },
+        {
+          "amount": 100,
+          "originalCount": 231105,
+          "remaining": 57113
+        },
+        {
+          "amount": 150,
+          "originalCount": 4305,
+          "remaining": 1050
+        },
+        {
+          "amount": 200,
+          "originalCount": 3990,
+          "remaining": 991
+        },
+        {
+          "amount": 500,
+          "originalCount": 13125,
+          "remaining": 3200
+        },
+        {
+          "amount": 1000,
+          "originalCount": 4095,
+          "remaining": 1071
+        },
+        {
+          "amount": 5000,
+          "originalCount": 315,
+          "remaining": 76
+        },
+        {
+          "amount": 10000,
+          "originalCount": 20,
+          "remaining": 7
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 3
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 4,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 15101004,
+        "fractionRemaining": 0.2506,
+        "ticketsRemaining": 3784409,
+        "remainingPrizeValue": 37004015,
+        "evPerTicket": 9.778,
+        "roi": 0.9778,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "571",
+      "name": "JINGLE JUMBO BUCKS 100X",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/jingle-jumbo-bucks-100x-2026",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1370880,
+          "remaining": 636835
+        },
+        {
+          "amount": 25,
+          "originalCount": 80640,
+          "remaining": 37442
+        },
+        {
+          "amount": 50,
+          "originalCount": 80640,
+          "remaining": 36943
+        },
+        {
+          "amount": 100,
+          "originalCount": 120400,
+          "remaining": 54892
+        },
+        {
+          "amount": 150,
+          "originalCount": 6440,
+          "remaining": 2919
+        },
+        {
+          "amount": 300,
+          "originalCount": 4200,
+          "remaining": 1938
+        },
+        {
+          "amount": 500,
+          "originalCount": 5824,
+          "remaining": 2677
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3416,
+          "remaining": 1798
+        },
+        {
+          "amount": 2000,
+          "originalCount": 336,
+          "remaining": 181
+        },
+        {
+          "amount": 10000,
+          "originalCount": 112,
+          "remaining": 66
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 5
+        },
+        {
+          "amount": 2500000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.82,
+      "computed": {
+        "originalTickets": 8063364,
+        "fractionRemaining": 0.4637,
+        "ticketsRemaining": 3738865,
+        "remainingPrizeValue": 36186850,
+        "evPerTicket": 9.6786,
+        "roi": 0.9679,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 2500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "488",
+      "name": "100X",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100x-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1774080,
+          "remaining": 284851
+        },
+        {
+          "amount": 15,
+          "originalCount": 967680,
+          "remaining": 149552
+        },
+        {
+          "amount": 20,
+          "originalCount": 1290240,
+          "remaining": 194252
+        },
+        {
+          "amount": 25,
+          "originalCount": 161280,
+          "remaining": 24512
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 24090
+        },
+        {
+          "amount": 100,
+          "originalCount": 161280,
+          "remaining": 24518
+        },
+        {
+          "amount": 150,
+          "originalCount": 34048,
+          "remaining": 4932
+        },
+        {
+          "amount": 300,
+          "originalCount": 26208,
+          "remaining": 3853
+        },
+        {
+          "amount": 500,
+          "originalCount": 12768,
+          "remaining": 1865
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7728,
+          "remaining": 1407
+        },
+        {
+          "amount": 2000,
+          "originalCount": 672,
+          "remaining": 108
+        },
+        {
+          "amount": 10000,
+          "originalCount": 224,
+          "remaining": 44
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 7,
+          "remaining": 2
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.51,
+      "computed": {
+        "originalTickets": 16137218,
+        "fractionRemaining": 0.1553,
+        "ticketsRemaining": 2506094,
+        "remainingPrizeValue": 24137130,
+        "evPerTicket": 9.6314,
+        "roi": 0.9631,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "489",
+      "name": "200X",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/200x-2025",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1693440,
+          "remaining": 686764
+        },
+        {
+          "amount": 25,
+          "originalCount": 967680,
+          "remaining": 397641
+        },
+        {
+          "amount": 30,
+          "originalCount": 483840,
+          "remaining": 194423
+        },
+        {
+          "amount": 40,
+          "originalCount": 241920,
+          "remaining": 97197
+        },
+        {
+          "amount": 50,
+          "originalCount": 241920,
+          "remaining": 96630
+        },
+        {
+          "amount": 100,
+          "originalCount": 362880,
+          "remaining": 144674
+        },
+        {
+          "amount": 200,
+          "originalCount": 75852,
+          "remaining": 30060
+        },
+        {
+          "amount": 500,
+          "originalCount": 11844,
+          "remaining": 4712
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6720,
+          "remaining": 2802
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1596,
+          "remaining": 660
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1872,
+          "remaining": 778
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 2.96,
+      "computed": {
+        "originalTickets": 12105136,
+        "fractionRemaining": 0.405,
+        "ticketsRemaining": 4902784,
+        "remainingPrizeValue": 92075775,
+        "evPerTicket": 18.7803,
+        "roi": 0.939,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "569",
+      "name": "JINGLE JUMBO BUCKS 50X",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/jingle-jumbo-bucks-50x-2026",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1034880,
+          "remaining": 485557
+        },
+        {
+          "amount": 15,
+          "originalCount": 47040,
+          "remaining": 21838
+        },
+        {
+          "amount": 20,
+          "originalCount": 141120,
+          "remaining": 64966
+        },
+        {
+          "amount": 50,
+          "originalCount": 47040,
+          "remaining": 21020
+        },
+        {
+          "amount": 100,
+          "originalCount": 46550,
+          "remaining": 20661
+        },
+        {
+          "amount": 150,
+          "originalCount": 6272,
+          "remaining": 2738
+        },
+        {
+          "amount": 500,
+          "originalCount": 2548,
+          "remaining": 1076
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1372,
+          "remaining": 692
+        },
+        {
+          "amount": 10000,
+          "originalCount": 56,
+          "remaining": 33
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 5.32,
+      "computed": {
+        "originalTickets": 7059007,
+        "fractionRemaining": 0.4662,
+        "ticketsRemaining": 3290867,
+        "remainingPrizeValue": 14570260,
+        "evPerTicket": 4.4275,
+        "roi": 0.8855,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "536",
+      "name": "$2,000,000 STACKED",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2000000-stacked-2026",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1552320,
+          "remaining": 847187
+        },
+        {
+          "amount": 25,
+          "originalCount": 887040,
+          "remaining": 485155
+        },
+        {
+          "amount": 30,
+          "originalCount": 443520,
+          "remaining": 241922
+        },
+        {
+          "amount": 40,
+          "originalCount": 221760,
+          "remaining": 120469
+        },
+        {
+          "amount": 50,
+          "originalCount": 221760,
+          "remaining": 120381
+        },
+        {
+          "amount": 100,
+          "originalCount": 393932,
+          "remaining": 213647
+        },
+        {
+          "amount": 200,
+          "originalCount": 22330,
+          "remaining": 12070
+        },
+        {
+          "amount": 500,
+          "originalCount": 13860,
+          "remaining": 7493
+        },
+        {
+          "amount": 1000,
+          "originalCount": 8085,
+          "remaining": 4557
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1463,
+          "remaining": 806
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1694,
+          "remaining": 950
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 3
+        },
+        {
+          "amount": 2000000,
+          "originalCount": 14,
+          "remaining": 9
+        }
+      ],
+      "overallOdds": 2.94,
+      "computed": {
+        "originalTickets": 11077282,
+        "fractionRemaining": 0.5453,
+        "ticketsRemaining": 6040668,
+        "remainingPrizeValue": 106612285,
+        "evPerTicket": 17.6491,
+        "roi": 0.8825,
+        "topPrizesRemaining": 9,
+        "topPrizeAmount": 2000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "433",
+      "name": "Lifetime Millions",
+      "price": 50,
+      "url": "https://www.masslottery.com/games/scratch-tickets/433",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 5544000,
+          "remaining": 1101278
+        },
+        {
+          "amount": 500,
+          "originalCount": 560000,
+          "remaining": 110812
+        },
+        {
+          "amount": 1000,
+          "originalCount": 30275,
+          "remaining": 6421
+        },
+        {
+          "amount": 5000,
+          "originalCount": 6975,
+          "remaining": 1487
+        },
+        {
+          "amount": 10000,
+          "originalCount": 2775,
+          "remaining": 585
+        },
+        {
+          "amount": 20000,
+          "originalCount": 1850,
+          "remaining": 412
+        },
+        {
+          "amount": 50000,
+          "originalCount": 50,
+          "remaining": 12
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 12,
+          "remaining": 3
+        },
+        {
+          "amount": 2000000,
+          "originalCount": 4,
+          "remaining": 1
+        },
+        {
+          "amount": 20000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.1,
+      "computed": {
+        "originalTickets": 25198370,
+        "fractionRemaining": 0.1987,
+        "ticketsRemaining": 5006149,
+        "remainingPrizeValue": 219079800,
+        "evPerTicket": 43.7621,
+        "roi": 0.8752,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 20000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "427",
+      "name": "$4,000,000 BONUS BUCKS",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-bonus-bucks-2024",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1935360,
+          "remaining": 465878
+        },
+        {
+          "amount": 15,
+          "originalCount": 806400,
+          "remaining": 192407
+        },
+        {
+          "amount": 20,
+          "originalCount": 1290240,
+          "remaining": 305808
+        },
+        {
+          "amount": 25,
+          "originalCount": 161280,
+          "remaining": 38186
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 37902
+        },
+        {
+          "amount": 100,
+          "originalCount": 264880,
+          "remaining": 62060
+        },
+        {
+          "amount": 500,
+          "originalCount": 24864,
+          "remaining": 5799
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6832,
+          "remaining": 1660
+        },
+        {
+          "amount": 5000,
+          "originalCount": 224,
+          "remaining": 55
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 2
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 16140257,
+        "fractionRemaining": 0.2386,
+        "ticketsRemaining": 3850860,
+        "remainingPrizeValue": 33551295,
+        "evPerTicket": 8.7127,
+        "roi": 0.8713,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "529",
+      "name": "$4,000,000 IN THE MONEY",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-in-the-money-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1814400,
+          "remaining": 1022617
+        },
+        {
+          "amount": 15,
+          "originalCount": 756000,
+          "remaining": 424395
+        },
+        {
+          "amount": 20,
+          "originalCount": 1209600,
+          "remaining": 677831
+        },
+        {
+          "amount": 25,
+          "originalCount": 151200,
+          "remaining": 84694
+        },
+        {
+          "amount": 50,
+          "originalCount": 151200,
+          "remaining": 84535
+        },
+        {
+          "amount": 100,
+          "originalCount": 224700,
+          "remaining": 125600
+        },
+        {
+          "amount": 150,
+          "originalCount": 13230,
+          "remaining": 7384
+        },
+        {
+          "amount": 200,
+          "originalCount": 10920,
+          "remaining": 6102
+        },
+        {
+          "amount": 500,
+          "originalCount": 13335,
+          "remaining": 7424
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7140,
+          "remaining": 4091
+        },
+        {
+          "amount": 10000,
+          "originalCount": 210,
+          "remaining": 121
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 9,
+          "remaining": 5
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 15101256,
+        "fractionRemaining": 0.5618,
+        "ticketsRemaining": 8483459,
+        "remainingPrizeValue": 73393815,
+        "evPerTicket": 8.6514,
+        "roi": 0.8651,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "544",
+      "name": "KENO™",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/keno-instant-ticket",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 705600,
+          "remaining": 242235
+        },
+        {
+          "amount": 10,
+          "originalCount": 611520,
+          "remaining": 198596
+        },
+        {
+          "amount": 15,
+          "originalCount": 47040,
+          "remaining": 14882
+        },
+        {
+          "amount": 20,
+          "originalCount": 141120,
+          "remaining": 44932
+        },
+        {
+          "amount": 25,
+          "originalCount": 94080,
+          "remaining": 30263
+        },
+        {
+          "amount": 50,
+          "originalCount": 47040,
+          "remaining": 14614
+        },
+        {
+          "amount": 100,
+          "originalCount": 47922,
+          "remaining": 14841
+        },
+        {
+          "amount": 450,
+          "originalCount": 3185,
+          "remaining": 1001
+        },
+        {
+          "amount": 1000,
+          "originalCount": 686,
+          "remaining": 226
+        },
+        {
+          "amount": 2500,
+          "originalCount": 98,
+          "remaining": 36
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.15,
+      "computed": {
+        "originalTickets": 7047920,
+        "fractionRemaining": 0.3307,
+        "ticketsRemaining": 2330756,
+        "remainingPrizeValue": 10056830,
+        "evPerTicket": 4.3148,
+        "roi": 0.863,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "509",
+      "name": "$10,000,000 INSTANT MILLIONS",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10-million-instant-millions-2025",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1411200,
+          "remaining": 644778
+        },
+        {
+          "amount": 25,
+          "originalCount": 806400,
+          "remaining": 370617
+        },
+        {
+          "amount": 30,
+          "originalCount": 403200,
+          "remaining": 183453
+        },
+        {
+          "amount": 40,
+          "originalCount": 201600,
+          "remaining": 91467
+        },
+        {
+          "amount": 50,
+          "originalCount": 201600,
+          "remaining": 91381
+        },
+        {
+          "amount": 100,
+          "originalCount": 354200,
+          "remaining": 160251
+        },
+        {
+          "amount": 200,
+          "originalCount": 21910,
+          "remaining": 9878
+        },
+        {
+          "amount": 500,
+          "originalCount": 13720,
+          "remaining": 6189
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7910,
+          "remaining": 3681
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1260,
+          "remaining": 592
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1750,
+          "remaining": 810
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 7,
+          "remaining": 3
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 2,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 2.94,
+      "computed": {
+        "originalTickets": 10068791,
+        "fractionRemaining": 0.4564,
+        "ticketsRemaining": 4595517,
+        "remainingPrizeValue": 78902505,
+        "evPerTicket": 17.1695,
+        "roi": 0.8585,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "491",
+      "name": "$15,000,000 COLOSSAL MILLIONS",
+      "price": 30,
+      "url": "https://www.masslottery.com/games/scratch-tickets/15000000-colossal-millions-2025",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 1814400,
+          "remaining": 1042559
+        },
+        {
+          "amount": 40,
+          "originalCount": 1209600,
+          "remaining": 693624
+        },
+        {
+          "amount": 50,
+          "originalCount": 1209600,
+          "remaining": 692414
+        },
+        {
+          "amount": 60,
+          "originalCount": 302400,
+          "remaining": 173440
+        },
+        {
+          "amount": 100,
+          "originalCount": 793800,
+          "remaining": 454446
+        },
+        {
+          "amount": 200,
+          "originalCount": 30345,
+          "remaining": 17322
+        },
+        {
+          "amount": 500,
+          "originalCount": 57015,
+          "remaining": 32589
+        },
+        {
+          "amount": 1000,
+          "originalCount": 13440,
+          "remaining": 7857
+        },
+        {
+          "amount": 2000,
+          "originalCount": 525,
+          "remaining": 307
+        },
+        {
+          "amount": 10000,
+          "originalCount": 135,
+          "remaining": 80
+        },
+        {
+          "amount": 100000,
+          "originalCount": 180,
+          "remaining": 104
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 4
+        },
+        {
+          "amount": 15000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 2.78,
+      "computed": {
+        "originalTickets": 15099434,
+        "fractionRemaining": 0.5735,
+        "ticketsRemaining": 8659000,
+        "remainingPrizeValue": 222923330,
+        "evPerTicket": 25.7447,
+        "roi": 0.8582,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 15000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "523",
+      "name": "$5,000,000 100X CASHWORD",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/5000000-100x-cashword-reorder-2025",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1411200,
+          "remaining": 731627
+        },
+        {
+          "amount": 25,
+          "originalCount": 806400,
+          "remaining": 416829
+        },
+        {
+          "amount": 30,
+          "originalCount": 403200,
+          "remaining": 208447
+        },
+        {
+          "amount": 40,
+          "originalCount": 302400,
+          "remaining": 156871
+        },
+        {
+          "amount": 50,
+          "originalCount": 201600,
+          "remaining": 103981
+        },
+        {
+          "amount": 100,
+          "originalCount": 362040,
+          "remaining": 187006
+        },
+        {
+          "amount": 200,
+          "originalCount": 21000,
+          "remaining": 10877
+        },
+        {
+          "amount": 500,
+          "originalCount": 13020,
+          "remaining": 6722
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7910,
+          "remaining": 4298
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1400,
+          "remaining": 776
+        },
+        {
+          "amount": 5000,
+          "originalCount": 350,
+          "remaining": 184
+        },
+        {
+          "amount": 10000,
+          "originalCount": 700,
+          "remaining": 385
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 6
+        },
+        {
+          "amount": 5000000,
+          "originalCount": 2,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 2.85,
+      "computed": {
+        "originalTickets": 10064011,
+        "fractionRemaining": 0.5177,
+        "ticketsRemaining": 5209828,
+        "remainingPrizeValue": 88637565,
+        "evPerTicket": 17.0135,
+        "roi": 0.8507,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 5000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "559",
+      "name": "DECADE OF DOLLARS",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/decade-of-dollars-2026",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1663200,
+          "remaining": 958261
+        },
+        {
+          "amount": 15,
+          "originalCount": 907200,
+          "remaining": 520529
+        },
+        {
+          "amount": 20,
+          "originalCount": 1209600,
+          "remaining": 691698
+        },
+        {
+          "amount": 25,
+          "originalCount": 151200,
+          "remaining": 86538
+        },
+        {
+          "amount": 50,
+          "originalCount": 151200,
+          "remaining": 86398
+        },
+        {
+          "amount": 100,
+          "originalCount": 231420,
+          "remaining": 131901
+        },
+        {
+          "amount": 200,
+          "originalCount": 24570,
+          "remaining": 14022
+        },
+        {
+          "amount": 500,
+          "originalCount": 12600,
+          "remaining": 7200
+        },
+        {
+          "amount": 1000,
+          "originalCount": 8085,
+          "remaining": 4873
+        },
+        {
+          "amount": 2000,
+          "originalCount": 630,
+          "remaining": 382
+        },
+        {
+          "amount": 10000,
+          "originalCount": 210,
+          "remaining": 131
+        },
+        {
+          "amount": 2400000,
+          "originalCount": 6,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 15128926,
+        "fractionRemaining": 0.5738,
+        "ticketsRemaining": 8681721,
+        "remainingPrizeValue": 73849355,
+        "evPerTicket": 8.5063,
+        "roi": 0.8506,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 2400000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "341",
+      "name": "$4,000,000 JUMBO CASH",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4M-jumbo-cash-2022",
+      "tiers": [
+        {
+          "amount": 15,
+          "originalCount": 2419200,
+          "remaining": 635913
+        },
+        {
+          "amount": 20,
+          "originalCount": 604800,
+          "remaining": 159439
+        },
+        {
+          "amount": 25,
+          "originalCount": 302400,
+          "remaining": 78057
+        },
+        {
+          "amount": 50,
+          "originalCount": 151200,
+          "remaining": 39512
+        },
+        {
+          "amount": 100,
+          "originalCount": 266700,
+          "remaining": 69589
+        },
+        {
+          "amount": 500,
+          "originalCount": 20475,
+          "remaining": 5233
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7245,
+          "remaining": 1902
+        },
+        {
+          "amount": 10000,
+          "originalCount": 210,
+          "remaining": 57
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 1
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.01,
+      "computed": {
+        "originalTickets": 15126674,
+        "fractionRemaining": 0.2624,
+        "ticketsRemaining": 3968713,
+        "remainingPrizeValue": 33701900,
+        "evPerTicket": 8.4919,
+        "roi": 0.8492,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "541",
+      "name": "$4,000,000 EXTREME Cash",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-extreme-cash-2026",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1209600,
+          "remaining": 616903
+        },
+        {
+          "amount": 15,
+          "originalCount": 504000,
+          "remaining": 255633
+        },
+        {
+          "amount": 20,
+          "originalCount": 806400,
+          "remaining": 405953
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 50916
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 50446
+        },
+        {
+          "amount": 100,
+          "originalCount": 151060,
+          "remaining": 75355
+        },
+        {
+          "amount": 150,
+          "originalCount": 8750,
+          "remaining": 4371
+        },
+        {
+          "amount": 200,
+          "originalCount": 7560,
+          "remaining": 3779
+        },
+        {
+          "amount": 500,
+          "originalCount": 8400,
+          "remaining": 4184
+        },
+        {
+          "amount": 1000,
+          "originalCount": 4830,
+          "remaining": 2520
+        },
+        {
+          "amount": 10000,
+          "originalCount": 140,
+          "remaining": 73
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 2,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 10071148,
+        "fractionRemaining": 0.5065,
+        "ticketsRemaining": 5101376,
+        "remainingPrizeValue": 43206735,
+        "evPerTicket": 8.4696,
+        "roi": 0.847,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "545",
+      "name": "STRIKE IT RICH",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/strike-it-rich",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1108800,
+          "remaining": 552575
+        },
+        {
+          "amount": 15,
+          "originalCount": 604800,
+          "remaining": 299344
+        },
+        {
+          "amount": 20,
+          "originalCount": 806400,
+          "remaining": 397002
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 49659
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 49732
+        },
+        {
+          "amount": 100,
+          "originalCount": 100800,
+          "remaining": 49728
+        },
+        {
+          "amount": 150,
+          "originalCount": 17290,
+          "remaining": 8470
+        },
+        {
+          "amount": 300,
+          "originalCount": 12040,
+          "remaining": 5880
+        },
+        {
+          "amount": 500,
+          "originalCount": 7420,
+          "remaining": 3648
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3010,
+          "remaining": 1544
+        },
+        {
+          "amount": 2000,
+          "originalCount": 420,
+          "remaining": 220
+        },
+        {
+          "amount": 10000,
+          "originalCount": 140,
+          "remaining": 72
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 4
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.52,
+      "computed": {
+        "originalTickets": 10076806,
+        "fractionRemaining": 0.4953,
+        "ticketsRemaining": 4990934,
+        "remainingPrizeValue": 42219325,
+        "evPerTicket": 8.4592,
+        "roi": 0.8459,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "558",
+      "name": "$1,000,000 SUPREME WINNINGS",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-supreme-winnings-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 806400,
+          "remaining": 445098
+        },
+        {
+          "amount": 10,
+          "originalCount": 806400,
+          "remaining": 433540
+        },
+        {
+          "amount": 15,
+          "originalCount": 53760,
+          "remaining": 28758
+        },
+        {
+          "amount": 20,
+          "originalCount": 161280,
+          "remaining": 85921
+        },
+        {
+          "amount": 50,
+          "originalCount": 53760,
+          "remaining": 28553
+        },
+        {
+          "amount": 100,
+          "originalCount": 68768,
+          "remaining": 36465
+        },
+        {
+          "amount": 500,
+          "originalCount": 3248,
+          "remaining": 1733
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1008,
+          "remaining": 569
+        },
+        {
+          "amount": 5000,
+          "originalCount": 112,
+          "remaining": 60
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.13,
+      "computed": {
+        "originalTickets": 8073072,
+        "fractionRemaining": 0.5426,
+        "ticketsRemaining": 4380691,
+        "remainingPrizeValue": 18520330,
+        "evPerTicket": 4.2277,
+        "roi": 0.8455,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "470",
+      "name": "$2,000,000 DIAMOND CASHWORD",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2000000-diamond-cashword-2024",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 3024000,
+          "remaining": 1366139
+        },
+        {
+          "amount": 15,
+          "originalCount": 756000,
+          "remaining": 340053
+        },
+        {
+          "amount": 20,
+          "originalCount": 2520000,
+          "remaining": 1126595
+        },
+        {
+          "amount": 25,
+          "originalCount": 252000,
+          "remaining": 112717
+        },
+        {
+          "amount": 30,
+          "originalCount": 252000,
+          "remaining": 113131
+        },
+        {
+          "amount": 40,
+          "originalCount": 252000,
+          "remaining": 112599
+        },
+        {
+          "amount": 50,
+          "originalCount": 252000,
+          "remaining": 112404
+        },
+        {
+          "amount": 100,
+          "originalCount": 356125,
+          "remaining": 159014
+        },
+        {
+          "amount": 200,
+          "originalCount": 32375,
+          "remaining": 14485
+        },
+        {
+          "amount": 500,
+          "originalCount": 15575,
+          "remaining": 6975
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6300,
+          "remaining": 2934
+        },
+        {
+          "amount": 2000,
+          "originalCount": 525,
+          "remaining": 238
+        },
+        {
+          "amount": 10000,
+          "originalCount": 250,
+          "remaining": 115
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 5
+        },
+        {
+          "amount": 2000000,
+          "originalCount": 5,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 3.26,
+      "computed": {
+        "originalTickets": 25164478,
+        "fractionRemaining": 0.4492,
+        "ticketsRemaining": 11303747,
+        "remainingPrizeValue": 95476000,
+        "evPerTicket": 8.4464,
+        "roi": 0.8446,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 2000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "521",
+      "name": "$2,000,000 50X CASHWORD 2025",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2M-50X-cashword-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 3024000,
+          "remaining": 595799
+        },
+        {
+          "amount": 15,
+          "originalCount": 756000,
+          "remaining": 147569
+        },
+        {
+          "amount": 20,
+          "originalCount": 2520000,
+          "remaining": 489870
+        },
+        {
+          "amount": 25,
+          "originalCount": 252000,
+          "remaining": 48818
+        },
+        {
+          "amount": 30,
+          "originalCount": 252000,
+          "remaining": 50291
+        },
+        {
+          "amount": 40,
+          "originalCount": 252000,
+          "remaining": 48747
+        },
+        {
+          "amount": 50,
+          "originalCount": 252000,
+          "remaining": 48888
+        },
+        {
+          "amount": 100,
+          "originalCount": 359975,
+          "remaining": 70276
+        },
+        {
+          "amount": 200,
+          "originalCount": 32725,
+          "remaining": 6494
+        },
+        {
+          "amount": 500,
+          "originalCount": 15575,
+          "remaining": 3140
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6300,
+          "remaining": 1558
+        },
+        {
+          "amount": 2000,
+          "originalCount": 700,
+          "remaining": 162
+        },
+        {
+          "amount": 10000,
+          "originalCount": 250,
+          "remaining": 61
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 2
+        },
+        {
+          "amount": 2000000,
+          "originalCount": 5,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.26,
+      "computed": {
+        "originalTickets": 25178740,
+        "fractionRemaining": 0.1957,
+        "ticketsRemaining": 4928064,
+        "remainingPrizeValue": 41480785,
+        "evPerTicket": 8.4173,
+        "roi": 0.8417,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 2000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "393",
+      "name": "$10,000,000 PREMIER CASH",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000000-premier-cash-2023",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 2419200,
+          "remaining": 914035
+        },
+        {
+          "amount": 40,
+          "originalCount": 756000,
+          "remaining": 286057
+        },
+        {
+          "amount": 50,
+          "originalCount": 302400,
+          "remaining": 114474
+        },
+        {
+          "amount": 100,
+          "originalCount": 545685,
+          "remaining": 205396
+        },
+        {
+          "amount": 200,
+          "originalCount": 33915,
+          "remaining": 12724
+        },
+        {
+          "amount": 500,
+          "originalCount": 19110,
+          "remaining": 7159
+        },
+        {
+          "amount": 1000,
+          "originalCount": 12075,
+          "remaining": 4676
+        },
+        {
+          "amount": 2000,
+          "originalCount": 2100,
+          "remaining": 811
+        },
+        {
+          "amount": 5000,
+          "originalCount": 2625,
+          "remaining": 1010
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.69,
+      "computed": {
+        "originalTickets": 15103616,
+        "fractionRemaining": 0.3778,
+        "ticketsRemaining": 5706017,
+        "remainingPrizeValue": 95598930,
+        "evPerTicket": 16.7541,
+        "roi": 0.8377,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "542",
+      "name": "$15,000,000 MAGNIFICENT MILLIONS",
+      "price": 30,
+      "url": "https://www.masslottery.com/games/scratch-tickets/15000000-magnificent-millions-2026",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 1814400,
+          "remaining": 1389846
+        },
+        {
+          "amount": 40,
+          "originalCount": 1209600,
+          "remaining": 925904
+        },
+        {
+          "amount": 50,
+          "originalCount": 1209600,
+          "remaining": 925017
+        },
+        {
+          "amount": 60,
+          "originalCount": 302400,
+          "remaining": 231461
+        },
+        {
+          "amount": 100,
+          "originalCount": 792960,
+          "remaining": 606410
+        },
+        {
+          "amount": 200,
+          "originalCount": 32970,
+          "remaining": 25227
+        },
+        {
+          "amount": 500,
+          "originalCount": 56280,
+          "remaining": 43035
+        },
+        {
+          "amount": 1000,
+          "originalCount": 13020,
+          "remaining": 10117
+        },
+        {
+          "amount": 2000,
+          "originalCount": 630,
+          "remaining": 495
+        },
+        {
+          "amount": 10000,
+          "originalCount": 150,
+          "remaining": 117
+        },
+        {
+          "amount": 200000,
+          "originalCount": 90,
+          "remaining": 70
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 7
+        },
+        {
+          "amount": 15000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 2.78,
+      "computed": {
+        "originalTickets": 15101269,
+        "fractionRemaining": 0.7654,
+        "ticketsRemaining": 11558429,
+        "remainingPrizeValue": 289350950,
+        "evPerTicket": 25.0338,
+        "roi": 0.8345,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 15000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "457",
+      "name": "$4,000,000 BONUS MONEY",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4m-bonus-money",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1935360,
+          "remaining": 785990
+        },
+        {
+          "amount": 15,
+          "originalCount": 806400,
+          "remaining": 325729
+        },
+        {
+          "amount": 20,
+          "originalCount": 1290240,
+          "remaining": 519314
+        },
+        {
+          "amount": 25,
+          "originalCount": 161280,
+          "remaining": 64940
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 64687
+        },
+        {
+          "amount": 100,
+          "originalCount": 240912,
+          "remaining": 96670
+        },
+        {
+          "amount": 150,
+          "originalCount": 14112,
+          "remaining": 5640
+        },
+        {
+          "amount": 200,
+          "originalCount": 11648,
+          "remaining": 4679
+        },
+        {
+          "amount": 500,
+          "originalCount": 14224,
+          "remaining": 5701
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7728,
+          "remaining": 3144
+        },
+        {
+          "amount": 10000,
+          "originalCount": 224,
+          "remaining": 88
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 4
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 16112671,
+        "fractionRemaining": 0.4041,
+        "ticketsRemaining": 6511757,
+        "remainingPrizeValue": 54313265,
+        "evPerTicket": 8.3408,
+        "roi": 0.8341,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "530",
+      "name": "$10,000,000 CASHWORD",
+      "price": 30,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000000-cashword-2025",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 1935360,
+          "remaining": 1397481
+        },
+        {
+          "amount": 50,
+          "originalCount": 1612800,
+          "remaining": 1158704
+        },
+        {
+          "amount": 80,
+          "originalCount": 967680,
+          "remaining": 697324
+        },
+        {
+          "amount": 100,
+          "originalCount": 645120,
+          "remaining": 463448
+        },
+        {
+          "amount": 150,
+          "originalCount": 100240,
+          "remaining": 72047
+        },
+        {
+          "amount": 200,
+          "originalCount": 49280,
+          "remaining": 35373
+        },
+        {
+          "amount": 250,
+          "originalCount": 26880,
+          "remaining": 19335
+        },
+        {
+          "amount": 300,
+          "originalCount": 22400,
+          "remaining": 16095
+        },
+        {
+          "amount": 400,
+          "originalCount": 20160,
+          "remaining": 14513
+        },
+        {
+          "amount": 500,
+          "originalCount": 17920,
+          "remaining": 12882
+        },
+        {
+          "amount": 750,
+          "originalCount": 11200,
+          "remaining": 8181
+        },
+        {
+          "amount": 1000,
+          "originalCount": 5600,
+          "remaining": 4085
+        },
+        {
+          "amount": 5000,
+          "originalCount": 896,
+          "remaining": 653
+        },
+        {
+          "amount": 10000,
+          "originalCount": 176,
+          "remaining": 130
+        },
+        {
+          "amount": 50000,
+          "originalCount": 160,
+          "remaining": 118
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 6
+        },
+        {
+          "amount": 10000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 2.98,
+      "computed": {
+        "originalTickets": 16139331,
+        "fractionRemaining": 0.7202,
+        "ticketsRemaining": 11623123,
+        "remainingPrizeValue": 288466200,
+        "evPerTicket": 24.8183,
+        "roi": 0.8273,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 10000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "552",
+      "name": "100X",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100-x-2026",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1693440,
+          "remaining": 792961
+        },
+        {
+          "amount": 15,
+          "originalCount": 705600,
+          "remaining": 328382
+        },
+        {
+          "amount": 20,
+          "originalCount": 1128960,
+          "remaining": 523540
+        },
+        {
+          "amount": 25,
+          "originalCount": 141120,
+          "remaining": 65373
+        },
+        {
+          "amount": 50,
+          "originalCount": 141120,
+          "remaining": 65084
+        },
+        {
+          "amount": 100,
+          "originalCount": 210602,
+          "remaining": 97271
+        },
+        {
+          "amount": 150,
+          "originalCount": 12348,
+          "remaining": 5682
+        },
+        {
+          "amount": 200,
+          "originalCount": 10192,
+          "remaining": 4703
+        },
+        {
+          "amount": 500,
+          "originalCount": 11368,
+          "remaining": 5239
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6174,
+          "remaining": 2994
+        },
+        {
+          "amount": 10000,
+          "originalCount": 196,
+          "remaining": 93
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 9,
+          "remaining": 4
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 14092128,
+        "fractionRemaining": 0.4657,
+        "ticketsRemaining": 6562905,
+        "remainingPrizeValue": 54278165,
+        "evPerTicket": 8.2704,
+        "roi": 0.827,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "490",
+      "name": "$25,000,000 MEGA MONEY",
+      "price": 50,
+      "url": "https://www.masslottery.com/games/scratch-tickets/25000000-mega-money-2025",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 5544000,
+          "remaining": 2716623
+        },
+        {
+          "amount": 500,
+          "originalCount": 558600,
+          "remaining": 273233
+        },
+        {
+          "amount": 1000,
+          "originalCount": 30275,
+          "remaining": 15310
+        },
+        {
+          "amount": 5000,
+          "originalCount": 6925,
+          "remaining": 3513
+        },
+        {
+          "amount": 10000,
+          "originalCount": 2650,
+          "remaining": 1343
+        },
+        {
+          "amount": 20000,
+          "originalCount": 1700,
+          "remaining": 852
+        },
+        {
+          "amount": 50000,
+          "originalCount": 125,
+          "remaining": 65
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 12,
+          "remaining": 5
+        },
+        {
+          "amount": 1300000,
+          "originalCount": 4,
+          "remaining": 2
+        },
+        {
+          "amount": 25000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.1,
+      "computed": {
+        "originalTickets": 25191605,
+        "fractionRemaining": 0.49,
+        "ticketsRemaining": 12344883,
+        "remainingPrizeValue": 507473800,
+        "evPerTicket": 41.108,
+        "roi": 0.8222,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 25000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "458",
+      "name": "DIAMOND DELUXE",
+      "price": 30,
+      "url": "https://www.masslottery.com/games/scratch-tickets/diamond-deluxe-2024",
+      "tiers": [
+        {
+          "amount": 40,
+          "originalCount": 2419200,
+          "remaining": 1095805
+        },
+        {
+          "amount": 50,
+          "originalCount": 1209600,
+          "remaining": 547801
+        },
+        {
+          "amount": 60,
+          "originalCount": 302400,
+          "remaining": 137677
+        },
+        {
+          "amount": 100,
+          "originalCount": 852915,
+          "remaining": 386911
+        },
+        {
+          "amount": 200,
+          "originalCount": 29715,
+          "remaining": 13455
+        },
+        {
+          "amount": 500,
+          "originalCount": 56910,
+          "remaining": 25693
+        },
+        {
+          "amount": 1000,
+          "originalCount": 13650,
+          "remaining": 6333
+        },
+        {
+          "amount": 2000,
+          "originalCount": 630,
+          "remaining": 291
+        },
+        {
+          "amount": 10000,
+          "originalCount": 150,
+          "remaining": 71
+        },
+        {
+          "amount": 100000,
+          "originalCount": 180,
+          "remaining": 81
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 4
+        },
+        {
+          "amount": 15000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.09,
+      "computed": {
+        "originalTickets": 15095765,
+        "fractionRemaining": 0.4532,
+        "ticketsRemaining": 6841640,
+        "remainingPrizeValue": 168436470,
+        "evPerTicket": 24.6193,
+        "roi": 0.8206,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 15000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "496",
+      "name": "$500 CA$H",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/500-cash-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 607730
+        },
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 584121
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 115589
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 38479
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 38288
+        },
+        {
+          "amount": 100,
+          "originalCount": 82845,
+          "remaining": 31318
+        },
+        {
+          "amount": 500,
+          "originalCount": 13125,
+          "remaining": 4956
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1995,
+          "remaining": 788
+        },
+        {
+          "amount": 10000,
+          "originalCount": 210,
+          "remaining": 85
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 4,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.17,
+      "computed": {
+        "originalTickets": 15121166,
+        "fractionRemaining": 0.392,
+        "ticketsRemaining": 5927059,
+        "remainingPrizeValue": 24315815,
+        "evPerTicket": 4.1025,
+        "roi": 0.8205,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "519",
+      "name": "$250,000 WINTER WINNINGS",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/250000-winter-winnings",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 705600,
+          "remaining": 143197
+        },
+        {
+          "amount": 25,
+          "originalCount": 403200,
+          "remaining": 82572
+        },
+        {
+          "amount": 30,
+          "originalCount": 201600,
+          "remaining": 41088
+        },
+        {
+          "amount": 40,
+          "originalCount": 100800,
+          "remaining": 20064
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 19906
+        },
+        {
+          "amount": 100,
+          "originalCount": 179060,
+          "remaining": 35075
+        },
+        {
+          "amount": 200,
+          "originalCount": 10080,
+          "remaining": 1980
+        },
+        {
+          "amount": 500,
+          "originalCount": 6405,
+          "remaining": 1204
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3675,
+          "remaining": 806
+        },
+        {
+          "amount": 2000,
+          "originalCount": 665,
+          "remaining": 145
+        },
+        {
+          "amount": 5000,
+          "originalCount": 770,
+          "remaining": 155
+        },
+        {
+          "amount": 250000,
+          "originalCount": 39,
+          "remaining": 9
+        }
+      ],
+      "overallOdds": 2.94,
+      "computed": {
+        "originalTickets": 5035320,
+        "fractionRemaining": 0.2021,
+        "ticketsRemaining": 1017831,
+        "remainingPrizeValue": 16585240,
+        "evPerTicket": 16.2947,
+        "roi": 0.8147,
+        "topPrizesRemaining": 9,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "553",
+      "name": "$500,000 FRENZY",
+      "price": 50,
+      "url": "https://www.masslottery.com/games/scratch-tickets/500000-frenzy",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 1935360,
+          "remaining": 838625
+        },
+        {
+          "amount": 500,
+          "originalCount": 193984,
+          "remaining": 83720
+        },
+        {
+          "amount": 2000,
+          "originalCount": 304,
+          "remaining": 141
+        },
+        {
+          "amount": 5000,
+          "originalCount": 2300,
+          "remaining": 1095
+        },
+        {
+          "amount": 500000,
+          "originalCount": 50,
+          "remaining": 20
+        }
+      ],
+      "overallOdds": 3.78,
+      "computed": {
+        "originalTickets": 8058952,
+        "fractionRemaining": 0.4332,
+        "ticketsRemaining": 3491212,
+        "remainingPrizeValue": 141479500,
+        "evPerTicket": 40.5245,
+        "roi": 0.8105,
+        "topPrizesRemaining": 20,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "508",
+      "name": "$100,000 MAX WINNINGS",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-max-winnings-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1209600,
+          "remaining": 285094
+        },
+        {
+          "amount": 15,
+          "originalCount": 504000,
+          "remaining": 117975
+        },
+        {
+          "amount": 20,
+          "originalCount": 806400,
+          "remaining": 189373
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 23094
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 23356
+        },
+        {
+          "amount": 100,
+          "originalCount": 167020,
+          "remaining": 38491
+        },
+        {
+          "amount": 500,
+          "originalCount": 14910,
+          "remaining": 3364
+        },
+        {
+          "amount": 1000,
+          "originalCount": 4340,
+          "remaining": 1038
+        },
+        {
+          "amount": 10000,
+          "originalCount": 100,
+          "remaining": 27
+        },
+        {
+          "amount": 100000,
+          "originalCount": 80,
+          "remaining": 20
+        }
+      ],
+      "overallOdds": 3.47,
+      "computed": {
+        "originalTickets": 10090934,
+        "fractionRemaining": 0.2345,
+        "ticketsRemaining": 2365957,
+        "remainingPrizeValue": 18992275,
+        "evPerTicket": 8.0273,
+        "roi": 0.8027,
+        "topPrizesRemaining": 20,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "547",
+      "name": "$50, $100, and $500 BLOWOUT",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50-100-500-blowout-2026",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 1935360,
+          "remaining": 1648618
+        },
+        {
+          "amount": 100,
+          "originalCount": 750792,
+          "remaining": 639459
+        },
+        {
+          "amount": 500,
+          "originalCount": 44352,
+          "remaining": 37725
+        }
+      ],
+      "overallOdds": 8.86,
+      "computed": {
+        "originalTickets": 24192265,
+        "fractionRemaining": 0.8518,
+        "ticketsRemaining": 20606605,
+        "remainingPrizeValue": 165239300,
+        "evPerTicket": 8.0188,
+        "roi": 0.8019,
+        "topPrizesRemaining": 37725,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "570",
+      "name": "Candy Cane Cash Blowout",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/candy-cane-cash-blowout-2026-10",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 645120,
+          "remaining": 152391
+        },
+        {
+          "amount": 100,
+          "originalCount": 250264,
+          "remaining": 58769
+        },
+        {
+          "amount": 500,
+          "originalCount": 14784,
+          "remaining": 3390
+        }
+      ],
+      "overallOdds": 8.86,
+      "computed": {
+        "originalTickets": 8064088,
+        "fractionRemaining": 0.2357,
+        "ticketsRemaining": 1900913,
+        "remainingPrizeValue": 15191450,
+        "evPerTicket": 7.9917,
+        "roi": 0.7992,
+        "topPrizesRemaining": 3390,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "534",
+      "name": "$1,000,000 HIGH ROLLER",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-high-roller-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 1049695
+        },
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 1042639
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 69403
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 207936
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 69196
+        },
+        {
+          "amount": 100,
+          "originalCount": 101325,
+          "remaining": 69465
+        },
+        {
+          "amount": 250,
+          "originalCount": 8925,
+          "remaining": 6117
+        },
+        {
+          "amount": 500,
+          "originalCount": 8820,
+          "remaining": 6045
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1470,
+          "remaining": 1022
+        },
+        {
+          "amount": 5000,
+          "originalCount": 210,
+          "remaining": 144
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.14,
+      "computed": {
+        "originalTickets": 15105846,
+        "fractionRemaining": 0.6911,
+        "ticketsRemaining": 10439697,
+        "remainingPrizeValue": 41574680,
+        "evPerTicket": 3.9824,
+        "roi": 0.7965,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "516",
+      "name": "$1,000,000 WINTER WINNINGS",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-winter-winnings-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 806400,
+          "remaining": 126601
+        },
+        {
+          "amount": 10,
+          "originalCount": 698880,
+          "remaining": 90400
+        },
+        {
+          "amount": 15,
+          "originalCount": 53760,
+          "remaining": 6239
+        },
+        {
+          "amount": 20,
+          "originalCount": 268800,
+          "remaining": 31434
+        },
+        {
+          "amount": 50,
+          "originalCount": 53760,
+          "remaining": 6064
+        },
+        {
+          "amount": 100,
+          "originalCount": 57792,
+          "remaining": 5365
+        },
+        {
+          "amount": 500,
+          "originalCount": 3752,
+          "remaining": 308
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1064,
+          "remaining": 106
+        },
+        {
+          "amount": 2500,
+          "originalCount": 112,
+          "remaining": 17
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.15,
+      "computed": {
+        "originalTickets": 8068940,
+        "fractionRemaining": 0.1371,
+        "ticketsRemaining": 1106120,
+        "remainingPrizeValue": 4401470,
+        "evPerTicket": 3.9792,
+        "roi": 0.7958,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "503",
+      "name": "$1,000,000 NEON CASH",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-neon-cash",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 1144725
+        },
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 1141101
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 75732
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 227526
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 75566
+        },
+        {
+          "amount": 100,
+          "originalCount": 100695,
+          "remaining": 75530
+        },
+        {
+          "amount": 200,
+          "originalCount": 10500,
+          "remaining": 7915
+        },
+        {
+          "amount": 500,
+          "originalCount": 5985,
+          "remaining": 4482
+        },
+        {
+          "amount": 1000,
+          "originalCount": 2625,
+          "remaining": 1993
+        },
+        {
+          "amount": 10000,
+          "originalCount": 150,
+          "remaining": 114
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.14,
+      "computed": {
+        "originalTickets": 15102554,
+        "fractionRemaining": 0.7551,
+        "ticketsRemaining": 11404408,
+        "remainingPrizeValue": 45109435,
+        "evPerTicket": 3.9554,
+        "roi": 0.7911,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "467",
+      "name": "EMERALD MINE 50X",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/emerald-mine-50x-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 138150
+        },
+        {
+          "amount": 10,
+          "originalCount": 1612800,
+          "remaining": 181287
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 8030
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 27652
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 9776
+        },
+        {
+          "amount": 100,
+          "originalCount": 119280,
+          "remaining": 14599
+        },
+        {
+          "amount": 500,
+          "originalCount": 8610,
+          "remaining": 1028
+        },
+        {
+          "amount": 1000,
+          "originalCount": 2940,
+          "remaining": 329
+        },
+        {
+          "amount": 2000,
+          "originalCount": 210,
+          "remaining": 32
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 15114569,
+        "fractionRemaining": 0.1013,
+        "ticketsRemaining": 1531150,
+        "remainingPrizeValue": 6032810,
+        "evPerTicket": 3.9401,
+        "roi": 0.788,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "510",
+      "name": "GHOSTBUSTERS™",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/ghostbusters-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1008000,
+          "remaining": 593559
+        },
+        {
+          "amount": 10,
+          "originalCount": 1075200,
+          "remaining": 621820
+        },
+        {
+          "amount": 15,
+          "originalCount": 67200,
+          "remaining": 38762
+        },
+        {
+          "amount": 20,
+          "originalCount": 201600,
+          "remaining": 115550
+        },
+        {
+          "amount": 50,
+          "originalCount": 67200,
+          "remaining": 38540
+        },
+        {
+          "amount": 100,
+          "originalCount": 73080,
+          "remaining": 41774
+        },
+        {
+          "amount": 500,
+          "originalCount": 5600,
+          "remaining": 3183
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1960,
+          "remaining": 1132
+        },
+        {
+          "amount": 2000,
+          "originalCount": 140,
+          "remaining": 82
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.03,
+      "computed": {
+        "originalTickets": 10074931,
+        "fractionRemaining": 0.5818,
+        "ticketsRemaining": 5861248,
+        "remainingPrizeValue": 23070325,
+        "evPerTicket": 3.9361,
+        "roi": 0.7872,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "484",
+      "name": "$2,500 A WEEK FOR LIFE",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2500-a-week-for-life-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1774080,
+          "remaining": 471863
+        },
+        {
+          "amount": 15,
+          "originalCount": 806400,
+          "remaining": 211096
+        },
+        {
+          "amount": 20,
+          "originalCount": 1451520,
+          "remaining": 374529
+        },
+        {
+          "amount": 25,
+          "originalCount": 161280,
+          "remaining": 40872
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 40519
+        },
+        {
+          "amount": 100,
+          "originalCount": 234192,
+          "remaining": 58945
+        },
+        {
+          "amount": 400,
+          "originalCount": 18368,
+          "remaining": 4651
+        },
+        {
+          "amount": 1000,
+          "originalCount": 5264,
+          "remaining": 1415
+        },
+        {
+          "amount": 4000,
+          "originalCount": 672,
+          "remaining": 175
+        },
+        {
+          "amount": 10000,
+          "originalCount": 320,
+          "remaining": 88
+        },
+        {
+          "amount": 2000000,
+          "originalCount": 8,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.5,
+      "computed": {
+        "originalTickets": 16146844,
+        "fractionRemaining": 0.261,
+        "ticketsRemaining": 4214543,
+        "remainingPrizeValue": 33173300,
+        "evPerTicket": 7.8711,
+        "roi": 0.7871,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 2000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "504",
+      "name": "$1,000,000 BIG MONEY",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-big-money-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1774080,
+          "remaining": 429931
+        },
+        {
+          "amount": 20,
+          "originalCount": 241920,
+          "remaining": 57456
+        },
+        {
+          "amount": 25,
+          "originalCount": 80640,
+          "remaining": 19032
+        },
+        {
+          "amount": 50,
+          "originalCount": 80640,
+          "remaining": 18873
+        },
+        {
+          "amount": 100,
+          "originalCount": 64596,
+          "remaining": 15010
+        },
+        {
+          "amount": 500,
+          "originalCount": 10584,
+          "remaining": 2435
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1596,
+          "remaining": 399
+        },
+        {
+          "amount": 10000,
+          "originalCount": 168,
+          "remaining": 49
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 4,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 5.37,
+      "computed": {
+        "originalTickets": 12105204,
+        "fractionRemaining": 0.241,
+        "ticketsRemaining": 2916909,
+        "remainingPrizeValue": 11475380,
+        "evPerTicket": 3.9341,
+        "roi": 0.7868,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "498",
+      "name": "$1,000,000 GO FOR THE GREEN",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-go-for-the-green-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 917593
+        },
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 909083
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 60329
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 180889
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 60251
+        },
+        {
+          "amount": 100,
+          "originalCount": 101325,
+          "remaining": 60428
+        },
+        {
+          "amount": 250,
+          "originalCount": 8925,
+          "remaining": 5319
+        },
+        {
+          "amount": 500,
+          "originalCount": 8820,
+          "remaining": 5261
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1470,
+          "remaining": 905
+        },
+        {
+          "amount": 5000,
+          "originalCount": 210,
+          "remaining": 127
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.14,
+      "computed": {
+        "originalTickets": 15105846,
+        "fractionRemaining": 0.603,
+        "ticketsRemaining": 9108779,
+        "remainingPrizeValue": 35757110,
+        "evPerTicket": 3.9256,
+        "roi": 0.7851,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "533",
+      "name": "LOTERIA™",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/loteria-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 806400,
+          "remaining": 315767
+        },
+        {
+          "amount": 10,
+          "originalCount": 806400,
+          "remaining": 312768
+        },
+        {
+          "amount": 15,
+          "originalCount": 75264,
+          "remaining": 29307
+        },
+        {
+          "amount": 20,
+          "originalCount": 139776,
+          "remaining": 53741
+        },
+        {
+          "amount": 25,
+          "originalCount": 10752,
+          "remaining": 4210
+        },
+        {
+          "amount": 30,
+          "originalCount": 21504,
+          "remaining": 8541
+        },
+        {
+          "amount": 50,
+          "originalCount": 21504,
+          "remaining": 8281
+        },
+        {
+          "amount": 75,
+          "originalCount": 24528,
+          "remaining": 9924
+        },
+        {
+          "amount": 100,
+          "originalCount": 42000,
+          "remaining": 16210
+        },
+        {
+          "amount": 200,
+          "originalCount": 8400,
+          "remaining": 3243
+        },
+        {
+          "amount": 500,
+          "originalCount": 3360,
+          "remaining": 1279
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1344,
+          "remaining": 617
+        },
+        {
+          "amount": 10000,
+          "originalCount": 14,
+          "remaining": 5
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.11,
+      "computed": {
+        "originalTickets": 8060733,
+        "fractionRemaining": 0.3895,
+        "ticketsRemaining": 3139604,
+        "remainingPrizeValue": 12316870,
+        "evPerTicket": 3.9231,
+        "roi": 0.7846,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "551",
+      "name": "50X",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50x-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1310400,
+          "remaining": 687518
+        },
+        {
+          "amount": 10,
+          "originalCount": 1310400,
+          "remaining": 672577
+        },
+        {
+          "amount": 15,
+          "originalCount": 87360,
+          "remaining": 44642
+        },
+        {
+          "amount": 20,
+          "originalCount": 262080,
+          "remaining": 133485
+        },
+        {
+          "amount": 50,
+          "originalCount": 87360,
+          "remaining": 44364
+        },
+        {
+          "amount": 100,
+          "originalCount": 89180,
+          "remaining": 45389
+        },
+        {
+          "amount": 150,
+          "originalCount": 8736,
+          "remaining": 4417
+        },
+        {
+          "amount": 500,
+          "originalCount": 5551,
+          "remaining": 2813
+        },
+        {
+          "amount": 1000,
+          "originalCount": 2366,
+          "remaining": 1248
+        },
+        {
+          "amount": 10000,
+          "originalCount": 156,
+          "remaining": 79
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 4,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.14,
+      "computed": {
+        "originalTickets": 13097275,
+        "fractionRemaining": 0.5173,
+        "ticketsRemaining": 6775251,
+        "remainingPrizeValue": 26366840,
+        "evPerTicket": 3.8916,
+        "roi": 0.7783,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "373",
+      "name": "MILLIONS",
+      "price": 30,
+      "url": "https://www.masslottery.com/games/scratch-tickets/millions-2022",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 2177280,
+          "remaining": 466737
+        },
+        {
+          "amount": 40,
+          "originalCount": 1451520,
+          "remaining": 307769
+        },
+        {
+          "amount": 50,
+          "originalCount": 1451520,
+          "remaining": 305334
+        },
+        {
+          "amount": 60,
+          "originalCount": 362880,
+          "remaining": 77224
+        },
+        {
+          "amount": 100,
+          "originalCount": 1002960,
+          "remaining": 211950
+        },
+        {
+          "amount": 200,
+          "originalCount": 36414,
+          "remaining": 7625
+        },
+        {
+          "amount": 500,
+          "originalCount": 69300,
+          "remaining": 14378
+        },
+        {
+          "amount": 1000,
+          "originalCount": 17010,
+          "remaining": 3703
+        },
+        {
+          "amount": 10000,
+          "originalCount": 180,
+          "remaining": 42
+        },
+        {
+          "amount": 100000,
+          "originalCount": 252,
+          "remaining": 54
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 8,
+          "remaining": 4
+        },
+        {
+          "amount": 15000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 2.76,
+      "computed": {
+        "originalTickets": 18131343,
+        "fractionRemaining": 0.2123,
+        "ticketsRemaining": 3849703,
+        "remainingPrizeValue": 89645010,
+        "evPerTicket": 23.2862,
+        "roi": 0.7762,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 15000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "480",
+      "name": "$1,000 A WEEK FOR LIFE",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000-a-week-for-life-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 209086
+        },
+        {
+          "amount": 10,
+          "originalCount": 1411200,
+          "remaining": 159448
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 10663
+        },
+        {
+          "amount": 20,
+          "originalCount": 201600,
+          "remaining": 20802
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 10326
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 10184
+        },
+        {
+          "amount": 100,
+          "originalCount": 69300,
+          "remaining": 6951
+        },
+        {
+          "amount": 500,
+          "originalCount": 6720,
+          "remaining": 675
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1680,
+          "remaining": 187
+        },
+        {
+          "amount": 2000,
+          "originalCount": 420,
+          "remaining": 47
+        },
+        {
+          "amount": 10000,
+          "originalCount": 202,
+          "remaining": 23
+        },
+        {
+          "amount": 800000,
+          "originalCount": 10,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.31,
+      "computed": {
+        "originalTickets": 15108843,
+        "fractionRemaining": 0.1222,
+        "ticketsRemaining": 1846378,
+        "remainingPrizeValue": 7126845,
+        "evPerTicket": 3.8599,
+        "roi": 0.772,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 800000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "528",
+      "name": "RUBY MINE 50X",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/ruby-mine-50x-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 735528
+        },
+        {
+          "amount": 10,
+          "originalCount": 1612800,
+          "remaining": 792836
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 48289
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 145886
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 48668
+        },
+        {
+          "amount": 100,
+          "originalCount": 119280,
+          "remaining": 59024
+        },
+        {
+          "amount": 500,
+          "originalCount": 8610,
+          "remaining": 4262
+        },
+        {
+          "amount": 1000,
+          "originalCount": 2940,
+          "remaining": 1498
+        },
+        {
+          "amount": 2000,
+          "originalCount": 210,
+          "remaining": 113
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 15114569,
+        "fractionRemaining": 0.4883,
+        "ticketsRemaining": 7381142,
+        "remainingPrizeValue": 28438855,
+        "evPerTicket": 3.8529,
+        "roi": 0.7706,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "513",
+      "name": "$500 MANIA",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/500-mania-2025",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1088640,
+          "remaining": 123614
+        },
+        {
+          "amount": 15,
+          "originalCount": 453600,
+          "remaining": 49514
+        },
+        {
+          "amount": 20,
+          "originalCount": 725760,
+          "remaining": 78346
+        },
+        {
+          "amount": 25,
+          "originalCount": 90720,
+          "remaining": 9624
+        },
+        {
+          "amount": 50,
+          "originalCount": 90720,
+          "remaining": 9386
+        },
+        {
+          "amount": 100,
+          "originalCount": 134820,
+          "remaining": 13715
+        },
+        {
+          "amount": 500,
+          "originalCount": 40509,
+          "remaining": 4054
+        }
+      ],
+      "overallOdds": 3.46,
+      "computed": {
+        "originalTickets": 9081701,
+        "fractionRemaining": 0.1098,
+        "ticketsRemaining": 997355,
+        "remainingPrizeValue": 7654170,
+        "evPerTicket": 7.6745,
+        "roi": 0.7674,
+        "topPrizesRemaining": 4054,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "538",
+      "name": "777 SLOTS",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/777-slots-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 782208,
+          "remaining": 427057
+        },
+        {
+          "amount": 4,
+          "originalCount": 596736,
+          "remaining": 331175
+        },
+        {
+          "amount": 5,
+          "originalCount": 161280,
+          "remaining": 90340
+        },
+        {
+          "amount": 10,
+          "originalCount": 104832,
+          "remaining": 62035
+        },
+        {
+          "amount": 20,
+          "originalCount": 48384,
+          "remaining": 27715
+        },
+        {
+          "amount": 40,
+          "originalCount": 26880,
+          "remaining": 15150
+        },
+        {
+          "amount": 100,
+          "originalCount": 28896,
+          "remaining": 17413
+        },
+        {
+          "amount": 400,
+          "originalCount": 952,
+          "remaining": 631
+        },
+        {
+          "amount": 1000,
+          "originalCount": 168,
+          "remaining": 104
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 5
+        },
+        {
+          "amount": 77777,
+          "originalCount": 5,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.61,
+      "computed": {
+        "originalTickets": 8069109,
+        "fractionRemaining": 0.5551,
+        "ticketsRemaining": 4479210,
+        "remainingPrizeValue": 6869972,
+        "evPerTicket": 1.5337,
+        "roi": 0.7669,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 77777
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "381",
+      "name": "$500,000 CASHWORD CORNERS",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/500000-cashword-corners-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 2177280,
+          "remaining": 1236542
+        },
+        {
+          "amount": 10,
+          "originalCount": 604800,
+          "remaining": 340307
+        },
+        {
+          "amount": 20,
+          "originalCount": 383040,
+          "remaining": 214904
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 56608
+        },
+        {
+          "amount": 40,
+          "originalCount": 60480,
+          "remaining": 33940
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 56531
+        },
+        {
+          "amount": 60,
+          "originalCount": 20160,
+          "remaining": 11439
+        },
+        {
+          "amount": 100,
+          "originalCount": 181440,
+          "remaining": 101728
+        },
+        {
+          "amount": 150,
+          "originalCount": 4200,
+          "remaining": 2388
+        },
+        {
+          "amount": 300,
+          "originalCount": 1155,
+          "remaining": 653
+        },
+        {
+          "amount": 500,
+          "originalCount": 840,
+          "remaining": 476
+        },
+        {
+          "amount": 1000,
+          "originalCount": 105,
+          "remaining": 62
+        },
+        {
+          "amount": 10000,
+          "originalCount": 15,
+          "remaining": 9
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.16,
+      "computed": {
+        "originalTickets": 15122095,
+        "fractionRemaining": 0.5655,
+        "ticketsRemaining": 8551254,
+        "remainingPrizeValue": 32786450,
+        "evPerTicket": 3.8341,
+        "roi": 0.7668,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "520",
+      "name": "$25, $50 and $250 CELEBRATION BLOWOUT",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/25-50-and-250-celebration-blowout-2026",
+      "tiers": [
+        {
+          "amount": 25,
+          "originalCount": 806400,
+          "remaining": 376940
+        },
+        {
+          "amount": 50,
+          "originalCount": 276920,
+          "remaining": 129126
+        },
+        {
+          "amount": 250,
+          "originalCount": 18200,
+          "remaining": 8499
+        }
+      ],
+      "overallOdds": 9.15,
+      "computed": {
+        "originalTickets": 10078908,
+        "fractionRemaining": 0.4671,
+        "ticketsRemaining": 4708270,
+        "remainingPrizeValue": 18004550,
+        "evPerTicket": 3.824,
+        "roi": 0.7648,
+        "topPrizesRemaining": 8499,
+        "topPrizeAmount": 250
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "554",
+      "name": "BIG BLUE BONUS CASHWORD 2026",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/big-blue-bonus-cashword-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 2157120,
+          "remaining": 1415471
+        },
+        {
+          "amount": 10,
+          "originalCount": 604800,
+          "remaining": 394934
+        },
+        {
+          "amount": 20,
+          "originalCount": 383040,
+          "remaining": 249453
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 65709
+        },
+        {
+          "amount": 40,
+          "originalCount": 80640,
+          "remaining": 52552
+        },
+        {
+          "amount": 50,
+          "originalCount": 120960,
+          "remaining": 78602
+        },
+        {
+          "amount": 100,
+          "originalCount": 181440,
+          "remaining": 118104
+        },
+        {
+          "amount": 200,
+          "originalCount": 1995,
+          "remaining": 1301
+        },
+        {
+          "amount": 500,
+          "originalCount": 945,
+          "remaining": 613
+        },
+        {
+          "amount": 1000,
+          "originalCount": 130,
+          "remaining": 89
+        },
+        {
+          "amount": 10000,
+          "originalCount": 15,
+          "remaining": 11
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.16,
+      "computed": {
+        "originalTickets": 15108658,
+        "fractionRemaining": 0.6544,
+        "ticketsRemaining": 9887663,
+        "remainingPrizeValue": 37766760,
+        "evPerTicket": 3.8196,
+        "roi": 0.7639,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "540",
+      "name": "$250,000 JACKPOT",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/250000-jackpot-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 806400,
+          "remaining": 515152
+        },
+        {
+          "amount": 10,
+          "originalCount": 860160,
+          "remaining": 542615
+        },
+        {
+          "amount": 15,
+          "originalCount": 53760,
+          "remaining": 33666
+        },
+        {
+          "amount": 20,
+          "originalCount": 161280,
+          "remaining": 100921
+        },
+        {
+          "amount": 50,
+          "originalCount": 53760,
+          "remaining": 33769
+        },
+        {
+          "amount": 100,
+          "originalCount": 67368,
+          "remaining": 42170
+        },
+        {
+          "amount": 500,
+          "originalCount": 4872,
+          "remaining": 3037
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1008,
+          "remaining": 631
+        },
+        {
+          "amount": 5000,
+          "originalCount": 112,
+          "remaining": 70
+        },
+        {
+          "amount": 250000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.01,
+      "computed": {
+        "originalTickets": 8054979,
+        "fractionRemaining": 0.6333,
+        "ticketsRemaining": 5100852,
+        "remainingPrizeValue": 19430270,
+        "evPerTicket": 3.8092,
+        "roi": 0.7618,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "555",
+      "name": "$500,000 COLOR BLAST BINGO",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/500000-color-blast-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1128960,
+          "remaining": 804354
+        },
+        {
+          "amount": 10,
+          "originalCount": 344064,
+          "remaining": 244963
+        },
+        {
+          "amount": 15,
+          "originalCount": 86016,
+          "remaining": 61185
+        },
+        {
+          "amount": 20,
+          "originalCount": 107520,
+          "remaining": 76268
+        },
+        {
+          "amount": 25,
+          "originalCount": 64512,
+          "remaining": 45840
+        },
+        {
+          "amount": 40,
+          "originalCount": 43008,
+          "remaining": 30741
+        },
+        {
+          "amount": 50,
+          "originalCount": 64512,
+          "remaining": 45862
+        },
+        {
+          "amount": 100,
+          "originalCount": 96768,
+          "remaining": 68842
+        },
+        {
+          "amount": 200,
+          "originalCount": 448,
+          "remaining": 325
+        },
+        {
+          "amount": 500,
+          "originalCount": 448,
+          "remaining": 327
+        },
+        {
+          "amount": 1000,
+          "originalCount": 15,
+          "remaining": 10
+        },
+        {
+          "amount": 5000,
+          "originalCount": 10,
+          "remaining": 8
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 7
+        },
+        {
+          "amount": 500000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.16,
+      "computed": {
+        "originalTickets": 8054975,
+        "fractionRemaining": 0.712,
+        "ticketsRemaining": 5735534,
+        "remainingPrizeValue": 21815975,
+        "evPerTicket": 3.8037,
+        "roi": 0.7607,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "486",
+      "name": "20X",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/20x-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 957600,
+          "remaining": 59725
+        },
+        {
+          "amount": 4,
+          "originalCount": 756000,
+          "remaining": 33948
+        },
+        {
+          "amount": 5,
+          "originalCount": 161280,
+          "remaining": 6793
+        },
+        {
+          "amount": 10,
+          "originalCount": 171360,
+          "remaining": 6477
+        },
+        {
+          "amount": 20,
+          "originalCount": 70560,
+          "remaining": 3647
+        },
+        {
+          "amount": 25,
+          "originalCount": 28350,
+          "remaining": 789
+        },
+        {
+          "amount": 40,
+          "originalCount": 20370,
+          "remaining": 1123
+        },
+        {
+          "amount": 100,
+          "originalCount": 25900,
+          "remaining": 1281
+        },
+        {
+          "amount": 200,
+          "originalCount": 2170,
+          "remaining": 114
+        },
+        {
+          "amount": 1000,
+          "originalCount": 630,
+          "remaining": 52
+        },
+        {
+          "amount": 50000,
+          "originalCount": 7,
+          "remaining": 0
+        },
+        {
+          "amount": 100000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.59,
+      "computed": {
+        "originalTickets": 10071516,
+        "fractionRemaining": 0.0519,
+        "ticketsRemaining": 523031,
+        "remainingPrizeValue": 794462,
+        "evPerTicket": 1.519,
+        "roi": 0.7595,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "568",
+      "name": "Candy Cane Cash Blowout",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/candy-cane-cash-blowout-2026-5",
+      "tiers": [
+        {
+          "amount": 25,
+          "originalCount": 403200,
+          "remaining": 74534
+        },
+        {
+          "amount": 50,
+          "originalCount": 138460,
+          "remaining": 24580
+        },
+        {
+          "amount": 250,
+          "originalCount": 9100,
+          "remaining": 1562
+        }
+      ],
+      "overallOdds": 9.15,
+      "computed": {
+        "originalTickets": 5039454,
+        "fractionRemaining": 0.1828,
+        "ticketsRemaining": 921185,
+        "remainingPrizeValue": 3482850,
+        "evPerTicket": 3.7808,
+        "roi": 0.7562,
+        "topPrizesRemaining": 1562,
+        "topPrizeAmount": 250
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "539",
+      "name": "EXTREME GREEN",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/extreme-green-2026",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 907200,
+          "remaining": 470983
+        },
+        {
+          "amount": 10,
+          "originalCount": 967680,
+          "remaining": 484429
+        },
+        {
+          "amount": 15,
+          "originalCount": 60480,
+          "remaining": 30556
+        },
+        {
+          "amount": 20,
+          "originalCount": 181440,
+          "remaining": 89914
+        },
+        {
+          "amount": 50,
+          "originalCount": 60480,
+          "remaining": 29812
+        },
+        {
+          "amount": 100,
+          "originalCount": 71883,
+          "remaining": 35209
+        },
+        {
+          "amount": 500,
+          "originalCount": 3906,
+          "remaining": 1915
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1575,
+          "remaining": 791
+        },
+        {
+          "amount": 2000,
+          "originalCount": 126,
+          "remaining": 66
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 9064187,
+        "fractionRemaining": 0.5072,
+        "ticketsRemaining": 4597577,
+        "remainingPrizeValue": 17347825,
+        "evPerTicket": 3.7733,
+        "roi": 0.7547,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "474",
+      "name": "TRIPLE 777",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/triple-777-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 567578
+        },
+        {
+          "amount": 10,
+          "originalCount": 1612800,
+          "remaining": 570580
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 35137
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 104559
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 34471
+        },
+        {
+          "amount": 100,
+          "originalCount": 119805,
+          "remaining": 40494
+        },
+        {
+          "amount": 500,
+          "originalCount": 6510,
+          "remaining": 2208
+        },
+        {
+          "amount": 1000,
+          "originalCount": 2625,
+          "remaining": 921
+        },
+        {
+          "amount": 2000,
+          "originalCount": 210,
+          "remaining": 73
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 5,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 15106979,
+        "fractionRemaining": 0.3608,
+        "ticketsRemaining": 5451208,
+        "remainingPrizeValue": 20105875,
+        "evPerTicket": 3.6883,
+        "roi": 0.7377,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "524",
+      "name": "Power Play™ Cashword",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/power-play-cashword-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 1512000,
+          "remaining": 796768
+        },
+        {
+          "amount": 4,
+          "originalCount": 1108800,
+          "remaining": 582755
+        },
+        {
+          "amount": 5,
+          "originalCount": 362880,
+          "remaining": 189196
+        },
+        {
+          "amount": 10,
+          "originalCount": 302400,
+          "remaining": 157547
+        },
+        {
+          "amount": 20,
+          "originalCount": 241920,
+          "remaining": 125968
+        },
+        {
+          "amount": 25,
+          "originalCount": 15960,
+          "remaining": 8348
+        },
+        {
+          "amount": 100,
+          "originalCount": 21000,
+          "remaining": 11016
+        },
+        {
+          "amount": 200,
+          "originalCount": 4200,
+          "remaining": 2212
+        },
+        {
+          "amount": 1000,
+          "originalCount": 840,
+          "remaining": 475
+        },
+        {
+          "amount": 50000,
+          "originalCount": 15,
+          "remaining": 10
+        }
+      ],
+      "overallOdds": 4.24,
+      "computed": {
+        "originalTickets": 15136864,
+        "fractionRemaining": 0.525,
+        "ticketsRemaining": 7947011,
+        "remainingPrizeValue": 11693066,
+        "evPerTicket": 1.4714,
+        "roi": 0.7357,
+        "topPrizesRemaining": 10,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "532",
+      "name": "WIN IT ALL BONUS",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/win-it-all-bonus-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 1053360,
+          "remaining": 573362
+        },
+        {
+          "amount": 4,
+          "originalCount": 831600,
+          "remaining": 445565
+        },
+        {
+          "amount": 5,
+          "originalCount": 177408,
+          "remaining": 94845
+        },
+        {
+          "amount": 10,
+          "originalCount": 188496,
+          "remaining": 102561
+        },
+        {
+          "amount": 20,
+          "originalCount": 77616,
+          "remaining": 42232
+        },
+        {
+          "amount": 25,
+          "originalCount": 31724,
+          "remaining": 17430
+        },
+        {
+          "amount": 40,
+          "originalCount": 22330,
+          "remaining": 12005
+        },
+        {
+          "amount": 100,
+          "originalCount": 29029,
+          "remaining": 16036
+        },
+        {
+          "amount": 200,
+          "originalCount": 2387,
+          "remaining": 1308
+        },
+        {
+          "amount": 1000,
+          "originalCount": 693,
+          "remaining": 392
+        },
+        {
+          "amount": 50000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 100000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.59,
+      "computed": {
+        "originalTickets": 11083262,
+        "fractionRemaining": 0.5408,
+        "ticketsRemaining": 5993351,
+        "remainingPrizeValue": 8796609,
+        "evPerTicket": 1.4677,
+        "roi": 0.7339,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "452",
+      "name": "$10,000,000 BONANZA",
+      "price": 20,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000000-bonanza-2024",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 1693440,
+          "remaining": 275580
+        },
+        {
+          "amount": 25,
+          "originalCount": 967680,
+          "remaining": 159639
+        },
+        {
+          "amount": 30,
+          "originalCount": 483840,
+          "remaining": 79396
+        },
+        {
+          "amount": 40,
+          "originalCount": 241920,
+          "remaining": 38489
+        },
+        {
+          "amount": 50,
+          "originalCount": 241920,
+          "remaining": 38227
+        },
+        {
+          "amount": 100,
+          "originalCount": 429744,
+          "remaining": 67376
+        },
+        {
+          "amount": 200,
+          "originalCount": 24192,
+          "remaining": 3787
+        },
+        {
+          "amount": 500,
+          "originalCount": 15120,
+          "remaining": 2369
+        },
+        {
+          "amount": 1000,
+          "originalCount": 8820,
+          "remaining": 1484
+        },
+        {
+          "amount": 2000,
+          "originalCount": 1596,
+          "remaining": 259
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1848,
+          "remaining": 315
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 1
+        },
+        {
+          "amount": 6500000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 2.94,
+      "computed": {
+        "originalTickets": 12083779,
+        "fractionRemaining": 0.1623,
+        "ticketsRemaining": 1960751,
+        "remainingPrizeValue": 28591865,
+        "evPerTicket": 14.5821,
+        "roi": 0.7291,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 6500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "507",
+      "name": "$100,000 TWO FOR THE MONEY",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-two-for-the-money-2025",
+      "tiers": [
+        {
+          "amount": 4,
+          "originalCount": 1330560,
+          "remaining": 577735
+        },
+        {
+          "amount": 5,
+          "originalCount": 155232,
+          "remaining": 66804
+        },
+        {
+          "amount": 10,
+          "originalCount": 210672,
+          "remaining": 89878
+        },
+        {
+          "amount": 20,
+          "originalCount": 77616,
+          "remaining": 32922
+        },
+        {
+          "amount": 50,
+          "originalCount": 41580,
+          "remaining": 17535
+        },
+        {
+          "amount": 100,
+          "originalCount": 28105,
+          "remaining": 11798
+        },
+        {
+          "amount": 500,
+          "originalCount": 924,
+          "remaining": 380
+        },
+        {
+          "amount": 1000,
+          "originalCount": 462,
+          "remaining": 209
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 6.01,
+      "computed": {
+        "originalTickets": 11089394,
+        "fractionRemaining": 0.4321,
+        "ticketsRemaining": 4791557,
+        "remainingPrizeValue": 6957730,
+        "evPerTicket": 1.4521,
+        "roi": 0.726,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "525",
+      "name": "$50,000 Star Cashword",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50k-star-cashword-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 1512000,
+          "remaining": 895323
+        },
+        {
+          "amount": 4,
+          "originalCount": 1108800,
+          "remaining": 656319
+        },
+        {
+          "amount": 5,
+          "originalCount": 362880,
+          "remaining": 213315
+        },
+        {
+          "amount": 10,
+          "originalCount": 302400,
+          "remaining": 177269
+        },
+        {
+          "amount": 20,
+          "originalCount": 241920,
+          "remaining": 141660
+        },
+        {
+          "amount": 50,
+          "originalCount": 29400,
+          "remaining": 17225
+        },
+        {
+          "amount": 100,
+          "originalCount": 10290,
+          "remaining": 6089
+        },
+        {
+          "amount": 200,
+          "originalCount": 4200,
+          "remaining": 2508
+        },
+        {
+          "amount": 500,
+          "originalCount": 1050,
+          "remaining": 613
+        },
+        {
+          "amount": 1000,
+          "originalCount": 315,
+          "remaining": 197
+        },
+        {
+          "amount": 50000,
+          "originalCount": 15,
+          "remaining": 8
+        }
+      ],
+      "overallOdds": 4.23,
+      "computed": {
+        "originalTickets": 15114932,
+        "fractionRemaining": 0.5906,
+        "ticketsRemaining": 8927525,
+        "remainingPrizeValue": 12963637,
+        "evPerTicket": 1.4521,
+        "roi": 0.726,
+        "topPrizesRemaining": 8,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "567",
+      "name": "JINGLE JUMBO BUCKS 20X",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/jingle-jumbo-bucks-20x-2026",
+      "tiers": [
+        {
+          "amount": 4,
+          "originalCount": 604800,
+          "remaining": 292833
+        },
+        {
+          "amount": 5,
+          "originalCount": 80640,
+          "remaining": 38644
+        },
+        {
+          "amount": 10,
+          "originalCount": 85680,
+          "remaining": 40098
+        },
+        {
+          "amount": 20,
+          "originalCount": 35280,
+          "remaining": 16111
+        },
+        {
+          "amount": 25,
+          "originalCount": 14875,
+          "remaining": 6838
+        },
+        {
+          "amount": 40,
+          "originalCount": 10850,
+          "remaining": 4792
+        },
+        {
+          "amount": 100,
+          "originalCount": 11690,
+          "remaining": 5096
+        },
+        {
+          "amount": 200,
+          "originalCount": 1050,
+          "remaining": 447
+        },
+        {
+          "amount": 1000,
+          "originalCount": 280,
+          "remaining": 152
+        },
+        {
+          "amount": 50000,
+          "originalCount": 4,
+          "remaining": 2
+        },
+        {
+          "amount": 100000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 5.96,
+      "computed": {
+        "originalTickets": 5037106,
+        "fractionRemaining": 0.4792,
+        "ticketsRemaining": 2413889,
+        "remainingPrizeValue": 3501382,
+        "evPerTicket": 1.4505,
+        "roi": 0.7253,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "543",
+      "name": "$100,000 DOUBLE DEUCES",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-double-deuces",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 997920,
+          "remaining": 674680
+        },
+        {
+          "amount": 4,
+          "originalCount": 831600,
+          "remaining": 558251
+        },
+        {
+          "amount": 5,
+          "originalCount": 221760,
+          "remaining": 147988
+        },
+        {
+          "amount": 10,
+          "originalCount": 166320,
+          "remaining": 110713
+        },
+        {
+          "amount": 20,
+          "originalCount": 110880,
+          "remaining": 73563
+        },
+        {
+          "amount": 40,
+          "originalCount": 52591,
+          "remaining": 34884
+        },
+        {
+          "amount": 100,
+          "originalCount": 29260,
+          "remaining": 19359
+        },
+        {
+          "amount": 1000,
+          "originalCount": 154,
+          "remaining": 107
+        },
+        {
+          "amount": 10000,
+          "originalCount": 7,
+          "remaining": 5
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.6,
+      "computed": {
+        "originalTickets": 11088291,
+        "fractionRemaining": 0.6719,
+        "ticketsRemaining": 7449949,
+        "remainingPrizeValue": 10788954,
+        "evPerTicket": 1.4482,
+        "roi": 0.7241,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "550",
+      "name": "20X",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/20x-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 907200,
+          "remaining": 453622
+        },
+        {
+          "amount": 4,
+          "originalCount": 680400,
+          "remaining": 334405
+        },
+        {
+          "amount": 5,
+          "originalCount": 181440,
+          "remaining": 88630
+        },
+        {
+          "amount": 10,
+          "originalCount": 117936,
+          "remaining": 57174
+        },
+        {
+          "amount": 20,
+          "originalCount": 63504,
+          "remaining": 30763
+        },
+        {
+          "amount": 30,
+          "originalCount": 28035,
+          "remaining": 13442
+        },
+        {
+          "amount": 40,
+          "originalCount": 25893,
+          "remaining": 12610
+        },
+        {
+          "amount": 100,
+          "originalCount": 22680,
+          "remaining": 10976
+        },
+        {
+          "amount": 400,
+          "originalCount": 1197,
+          "remaining": 558
+        },
+        {
+          "amount": 10000,
+          "originalCount": 9,
+          "remaining": 4
+        },
+        {
+          "amount": 20000,
+          "originalCount": 6,
+          "remaining": 2
+        },
+        {
+          "amount": 100000,
+          "originalCount": 5,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.47,
+      "computed": {
+        "originalTickets": 9066523,
+        "fractionRemaining": 0.4941,
+        "ticketsRemaining": 4479785,
+        "remainingPrizeValue": 6483474,
+        "evPerTicket": 1.4473,
+        "roi": 0.7236,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "472",
+      "name": "BIG BLUE BONUS CASHWORD 2025",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/big-blue-bonus-cashword-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 2157120,
+          "remaining": 453734
+        },
+        {
+          "amount": 10,
+          "originalCount": 604800,
+          "remaining": 123216
+        },
+        {
+          "amount": 20,
+          "originalCount": 383040,
+          "remaining": 76807
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 20204
+        },
+        {
+          "amount": 40,
+          "originalCount": 80640,
+          "remaining": 16425
+        },
+        {
+          "amount": 50,
+          "originalCount": 120960,
+          "remaining": 24006
+        },
+        {
+          "amount": 100,
+          "originalCount": 181440,
+          "remaining": 36382
+        },
+        {
+          "amount": 200,
+          "originalCount": 1995,
+          "remaining": 405
+        },
+        {
+          "amount": 500,
+          "originalCount": 945,
+          "remaining": 191
+        },
+        {
+          "amount": 1000,
+          "originalCount": 130,
+          "remaining": 32
+        },
+        {
+          "amount": 10000,
+          "originalCount": 15,
+          "remaining": 5
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.16,
+      "computed": {
+        "originalTickets": 15108658,
+        "fractionRemaining": 0.2069,
+        "ticketsRemaining": 3125853,
+        "remainingPrizeValue": 11296070,
+        "evPerTicket": 3.6138,
+        "roi": 0.7228,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "368",
+      "name": "$4,000,000 PLATINUM JACKPOT",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-platinum-jackpot-2023",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 2257920,
+          "remaining": 212183
+        },
+        {
+          "amount": 25,
+          "originalCount": 645120,
+          "remaining": 58118
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 14799
+        },
+        {
+          "amount": 100,
+          "originalCount": 272384,
+          "remaining": 24850
+        },
+        {
+          "amount": 500,
+          "originalCount": 21392,
+          "remaining": 1817
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7728,
+          "remaining": 733
+        },
+        {
+          "amount": 10000,
+          "originalCount": 224,
+          "remaining": 24
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.79,
+      "computed": {
+        "originalTickets": 16123413,
+        "fractionRemaining": 0.0928,
+        "ticketsRemaining": 1496990,
+        "remainingPrizeValue": 10803060,
+        "evPerTicket": 7.2165,
+        "roi": 0.7217,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "487",
+      "name": "50X",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50x-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1512000,
+          "remaining": 450298
+        },
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 414165
+        },
+        {
+          "amount": 15,
+          "originalCount": 100800,
+          "remaining": 27282
+        },
+        {
+          "amount": 20,
+          "originalCount": 302400,
+          "remaining": 81206
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 26790
+        },
+        {
+          "amount": 100,
+          "originalCount": 103845,
+          "remaining": 28758
+        },
+        {
+          "amount": 150,
+          "originalCount": 12075,
+          "remaining": 3144
+        },
+        {
+          "amount": 500,
+          "originalCount": 6300,
+          "remaining": 1660
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3150,
+          "remaining": 887
+        },
+        {
+          "amount": 10000,
+          "originalCount": 210,
+          "remaining": 62
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.14,
+      "computed": {
+        "originalTickets": 15125834,
+        "fractionRemaining": 0.2831,
+        "ticketsRemaining": 4281803,
+        "remainingPrizeValue": 15450390,
+        "evPerTicket": 3.6084,
+        "roi": 0.7217,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "469",
+      "name": "$4,000,000 GOLD 50X",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-gold-50x",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 2257920,
+          "remaining": 118664
+        },
+        {
+          "amount": 25,
+          "originalCount": 645120,
+          "remaining": 32716
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 8145
+        },
+        {
+          "amount": 100,
+          "originalCount": 273840,
+          "remaining": 14241
+        },
+        {
+          "amount": 500,
+          "originalCount": 20720,
+          "remaining": 983
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7616,
+          "remaining": 419
+        },
+        {
+          "amount": 10000,
+          "originalCount": 224,
+          "remaining": 12
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 7,
+          "remaining": 0
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.79,
+      "computed": {
+        "originalTickets": 16126637,
+        "fractionRemaining": 0.052,
+        "ticketsRemaining": 839112,
+        "remainingPrizeValue": 6053030,
+        "evPerTicket": 7.2136,
+        "roi": 0.7214,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "546",
+      "name": "WINNER WINNER CHICKEN DINNER",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/winner-winner-chicken-dinner-2025-2",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 428400,
+          "remaining": 257833
+        },
+        {
+          "amount": 3,
+          "originalCount": 378000,
+          "remaining": 226090
+        },
+        {
+          "amount": 5,
+          "originalCount": 90720,
+          "remaining": 53524
+        },
+        {
+          "amount": 10,
+          "originalCount": 75600,
+          "remaining": 44487
+        },
+        {
+          "amount": 20,
+          "originalCount": 85680,
+          "remaining": 50780
+        },
+        {
+          "amount": 30,
+          "originalCount": 23660,
+          "remaining": 13779
+        },
+        {
+          "amount": 100,
+          "originalCount": 13650,
+          "remaining": 7895
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 26
+        },
+        {
+          "amount": 10000,
+          "originalCount": 7,
+          "remaining": 4
+        },
+        {
+          "amount": 50000,
+          "originalCount": 5,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.6,
+      "computed": {
+        "originalTickets": 5040505,
+        "fractionRemaining": 0.5972,
+        "ticketsRemaining": 3010336,
+        "remainingPrizeValue": 4340896,
+        "evPerTicket": 1.442,
+        "roi": 0.721,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "566",
+      "name": "Jolly Peng-Win Cashword",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/jolly-peng-win-cashword-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 403200,
+          "remaining": 169352
+        },
+        {
+          "amount": 5,
+          "originalCount": 349440,
+          "remaining": 141671
+        },
+        {
+          "amount": 10,
+          "originalCount": 80640,
+          "remaining": 32142
+        },
+        {
+          "amount": 20,
+          "originalCount": 53760,
+          "remaining": 21304
+        },
+        {
+          "amount": 30,
+          "originalCount": 26880,
+          "remaining": 10966
+        },
+        {
+          "amount": 100,
+          "originalCount": 4312,
+          "remaining": 1700
+        },
+        {
+          "amount": 400,
+          "originalCount": 56,
+          "remaining": 26
+        },
+        {
+          "amount": 2000,
+          "originalCount": 16,
+          "remaining": 8
+        },
+        {
+          "amount": 50000,
+          "originalCount": 3,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.39,
+      "computed": {
+        "originalTickets": 4031368,
+        "fractionRemaining": 0.4107,
+        "ticketsRemaining": 1655776,
+        "remainingPrizeValue": 2369939,
+        "evPerTicket": 1.4313,
+        "roi": 0.7157,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "557",
+      "name": "$100,000 DOUBLE PLAY",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-double-play-2026",
+      "tiers": [
+        {
+          "amount": 4,
+          "originalCount": 811440,
+          "remaining": 514086
+        },
+        {
+          "amount": 5,
+          "originalCount": 176400,
+          "remaining": 109609
+        },
+        {
+          "amount": 10,
+          "originalCount": 98784,
+          "remaining": 59823
+        },
+        {
+          "amount": 20,
+          "originalCount": 42336,
+          "remaining": 25563
+        },
+        {
+          "amount": 30,
+          "originalCount": 23765,
+          "remaining": 14599
+        },
+        {
+          "amount": 40,
+          "originalCount": 22099,
+          "remaining": 13296
+        },
+        {
+          "amount": 100,
+          "originalCount": 18620,
+          "remaining": 11367
+        },
+        {
+          "amount": 200,
+          "originalCount": 1960,
+          "remaining": 1199
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7,
+          "remaining": 5
+        },
+        {
+          "amount": 10000,
+          "originalCount": 7,
+          "remaining": 4
+        },
+        {
+          "amount": 100000,
+          "originalCount": 4,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 5.9,
+      "computed": {
+        "originalTickets": 7052990,
+        "fractionRemaining": 0.627,
+        "ticketsRemaining": 4422363,
+        "remainingPrizeValue": 6305189,
+        "evPerTicket": 1.4258,
+        "roi": 0.7129,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "511",
+      "name": "$100,000 BONUS SCRATCH",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-bonus-scratch-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 725760,
+          "remaining": 170612
+        },
+        {
+          "amount": 4,
+          "originalCount": 564480,
+          "remaining": 127442
+        },
+        {
+          "amount": 5,
+          "originalCount": 201600,
+          "remaining": 45201
+        },
+        {
+          "amount": 10,
+          "originalCount": 112896,
+          "remaining": 24717
+        },
+        {
+          "amount": 20,
+          "originalCount": 48384,
+          "remaining": 10317
+        },
+        {
+          "amount": 25,
+          "originalCount": 30576,
+          "remaining": 6527
+        },
+        {
+          "amount": 40,
+          "originalCount": 26880,
+          "remaining": 5640
+        },
+        {
+          "amount": 100,
+          "originalCount": 21672,
+          "remaining": 4531
+        },
+        {
+          "amount": 400,
+          "originalCount": 1120,
+          "remaining": 228
+        },
+        {
+          "amount": 1000,
+          "originalCount": 8,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 100000,
+          "originalCount": 4,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.65,
+      "computed": {
+        "originalTickets": 8060254,
+        "fractionRemaining": 0.228,
+        "ticketsRemaining": 1837778,
+        "remainingPrizeValue": 2595582,
+        "evPerTicket": 1.4123,
+        "roi": 0.7062,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "462",
+      "name": "$2,500,000 MERRY & BRIGHT",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2500000-merry-and-bright-2024",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1108800,
+          "remaining": 128653
+        },
+        {
+          "amount": 15,
+          "originalCount": 604800,
+          "remaining": 67328
+        },
+        {
+          "amount": 20,
+          "originalCount": 806400,
+          "remaining": 88975
+        },
+        {
+          "amount": 25,
+          "originalCount": 100800,
+          "remaining": 10976
+        },
+        {
+          "amount": 50,
+          "originalCount": 100800,
+          "remaining": 10805
+        },
+        {
+          "amount": 100,
+          "originalCount": 150920,
+          "remaining": 16275
+        },
+        {
+          "amount": 200,
+          "originalCount": 10850,
+          "remaining": 1163
+        },
+        {
+          "amount": 500,
+          "originalCount": 10430,
+          "remaining": 1066
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3290,
+          "remaining": 350
+        },
+        {
+          "amount": 10000,
+          "originalCount": 240,
+          "remaining": 29
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 2500000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 10082740,
+        "fractionRemaining": 0.1124,
+        "ticketsRemaining": 1133158,
+        "remainingPrizeValue": 7923700,
+        "evPerTicket": 6.9926,
+        "roi": 0.6993,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 2500000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "495",
+      "name": "$100 STACKED",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100-stacked-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 907200,
+          "remaining": 139601
+        },
+        {
+          "amount": 4,
+          "originalCount": 756000,
+          "remaining": 109926
+        },
+        {
+          "amount": 5,
+          "originalCount": 201600,
+          "remaining": 28495
+        },
+        {
+          "amount": 10,
+          "originalCount": 161280,
+          "remaining": 22009
+        },
+        {
+          "amount": 20,
+          "originalCount": 90720,
+          "remaining": 12105
+        },
+        {
+          "amount": 40,
+          "originalCount": 45920,
+          "remaining": 5983
+        },
+        {
+          "amount": 100,
+          "originalCount": 28700,
+          "remaining": 3713
+        },
+        {
+          "amount": 1000,
+          "originalCount": 140,
+          "remaining": 20
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 1
+        },
+        {
+          "amount": 100000,
+          "originalCount": 5,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.6,
+      "computed": {
+        "originalTickets": 10081236,
+        "fractionRemaining": 0.1469,
+        "ticketsRemaining": 1480528,
+        "remainingPrizeValue": 2064191,
+        "evPerTicket": 1.3942,
+        "roi": 0.6971,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "556",
+      "name": "$5,000 WIN IT ALL",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/5000-win-it-all-2026",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 658560,
+          "remaining": 420645
+        },
+        {
+          "amount": 2,
+          "originalCount": 489216,
+          "remaining": 305013
+        },
+        {
+          "amount": 3,
+          "originalCount": 75264,
+          "remaining": 46876
+        },
+        {
+          "amount": 4,
+          "originalCount": 75264,
+          "remaining": 46280
+        },
+        {
+          "amount": 5,
+          "originalCount": 47040,
+          "remaining": 28885
+        },
+        {
+          "amount": 10,
+          "originalCount": 103488,
+          "remaining": 64511
+        },
+        {
+          "amount": 20,
+          "originalCount": 9408,
+          "remaining": 5781
+        },
+        {
+          "amount": 25,
+          "originalCount": 7595,
+          "remaining": 4723
+        },
+        {
+          "amount": 50,
+          "originalCount": 7938,
+          "remaining": 4849
+        },
+        {
+          "amount": 100,
+          "originalCount": 6860,
+          "remaining": 4227
+        },
+        {
+          "amount": 500,
+          "originalCount": 14,
+          "remaining": 7
+        },
+        {
+          "amount": 5000,
+          "originalCount": 7,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.77,
+      "computed": {
+        "originalTickets": 7062720,
+        "fractionRemaining": 0.6293,
+        "ticketsRemaining": 4444691,
+        "remainingPrizeValue": 3068299,
+        "evPerTicket": 0.6903,
+        "roi": 0.6903,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 5000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "497",
+      "name": "$1,000,000 BONUS WINS",
+      "price": 5,
+      "url": "https://www.masslottery.com/games/scratch-tickets/1000000-bonus-wins-2025",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 1008000,
+          "remaining": 262383
+        },
+        {
+          "amount": 10,
+          "originalCount": 1075200,
+          "remaining": 244787
+        },
+        {
+          "amount": 20,
+          "originalCount": 201600,
+          "remaining": 44308
+        },
+        {
+          "amount": 25,
+          "originalCount": 67200,
+          "remaining": 14874
+        },
+        {
+          "amount": 50,
+          "originalCount": 67200,
+          "remaining": 14708
+        },
+        {
+          "amount": 100,
+          "originalCount": 69160,
+          "remaining": 14974
+        },
+        {
+          "amount": 150,
+          "originalCount": 4620,
+          "remaining": 1007
+        },
+        {
+          "amount": 500,
+          "originalCount": 3780,
+          "remaining": 809
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1540,
+          "remaining": 349
+        },
+        {
+          "amount": 5000,
+          "originalCount": 140,
+          "remaining": 33
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.03,
+      "computed": {
+        "originalTickets": 10068725,
+        "fractionRemaining": 0.2394,
+        "ticketsRemaining": 2410875,
+        "remainingPrizeValue": 8320145,
+        "evPerTicket": 3.4511,
+        "roi": 0.6902,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 1000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "522",
+      "name": "$50 in a Flash",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50-in-a-flash-2026",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 873600,
+          "remaining": 533744
+        },
+        {
+          "amount": 2,
+          "originalCount": 739200,
+          "remaining": 443587
+        },
+        {
+          "amount": 4,
+          "originalCount": 201600,
+          "remaining": 120171
+        },
+        {
+          "amount": 5,
+          "originalCount": 161280,
+          "remaining": 95551
+        },
+        {
+          "amount": 10,
+          "originalCount": 80640,
+          "remaining": 47564
+        },
+        {
+          "amount": 20,
+          "originalCount": 26880,
+          "remaining": 15867
+        },
+        {
+          "amount": 50,
+          "originalCount": 32480,
+          "remaining": 18998
+        },
+        {
+          "amount": 10000,
+          "originalCount": 12,
+          "remaining": 6
+        }
+      ],
+      "overallOdds": 4.76,
+      "computed": {
+        "originalTickets": 10070694,
+        "fractionRemaining": 0.6029,
+        "ticketsRemaining": 6071323,
+        "remainingPrizeValue": 4182237,
+        "evPerTicket": 0.6889,
+        "roi": 0.6889,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "431",
+      "name": "$4,000,000 Monopoly Doubler",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-monopoly-doubler-2024",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1512000,
+          "remaining": 144886
+        },
+        {
+          "amount": 15,
+          "originalCount": 1058400,
+          "remaining": 98280
+        },
+        {
+          "amount": 20,
+          "originalCount": 1209600,
+          "remaining": 116548
+        },
+        {
+          "amount": 30,
+          "originalCount": 151200,
+          "remaining": 14692
+        },
+        {
+          "amount": 50,
+          "originalCount": 151200,
+          "remaining": 13661
+        },
+        {
+          "amount": 100,
+          "originalCount": 230370,
+          "remaining": 21429
+        },
+        {
+          "amount": 150,
+          "originalCount": 4305,
+          "remaining": 386
+        },
+        {
+          "amount": 200,
+          "originalCount": 3990,
+          "remaining": 375
+        },
+        {
+          "amount": 500,
+          "originalCount": 13125,
+          "remaining": 1151
+        },
+        {
+          "amount": 1000,
+          "originalCount": 4095,
+          "remaining": 432
+        },
+        {
+          "amount": 5000,
+          "originalCount": 315,
+          "remaining": 32
+        },
+        {
+          "amount": 10000,
+          "originalCount": 20,
+          "remaining": 2
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 10,
+          "remaining": 0
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 15098446,
+        "fractionRemaining": 0.0949,
+        "ticketsRemaining": 1433321,
+        "remainingPrizeValue": 9841130,
+        "evPerTicket": 6.866,
+        "roi": 0.6866,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "549",
+      "name": "10X",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10x-2026",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 752640,
+          "remaining": 383450
+        },
+        {
+          "amount": 2,
+          "originalCount": 602112,
+          "remaining": 299558
+        },
+        {
+          "amount": 3,
+          "originalCount": 86016,
+          "remaining": 42272
+        },
+        {
+          "amount": 4,
+          "originalCount": 64512,
+          "remaining": 31501
+        },
+        {
+          "amount": 5,
+          "originalCount": 53760,
+          "remaining": 26216
+        },
+        {
+          "amount": 10,
+          "originalCount": 75264,
+          "remaining": 36266
+        },
+        {
+          "amount": 20,
+          "originalCount": 32256,
+          "remaining": 15575
+        },
+        {
+          "amount": 30,
+          "originalCount": 10976,
+          "remaining": 5200
+        },
+        {
+          "amount": 40,
+          "originalCount": 8008,
+          "remaining": 3791
+        },
+        {
+          "amount": 100,
+          "originalCount": 4368,
+          "remaining": 2043
+        },
+        {
+          "amount": 400,
+          "originalCount": 840,
+          "remaining": 395
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 6
+        }
+      ],
+      "overallOdds": 4.77,
+      "computed": {
+        "originalTickets": 8064925,
+        "fractionRemaining": 0.5005,
+        "ticketsRemaining": 4036722,
+        "remainingPrizeValue": 2770566,
+        "evPerTicket": 0.6863,
+        "roi": 0.6863,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "527",
+      "name": "$100,000 MULTIPLIER MANIA",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-multiplier-mania-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 725760,
+          "remaining": 170157
+        },
+        {
+          "amount": 4,
+          "originalCount": 604800,
+          "remaining": 134437
+        },
+        {
+          "amount": 5,
+          "originalCount": 129024,
+          "remaining": 28422
+        },
+        {
+          "amount": 10,
+          "originalCount": 137088,
+          "remaining": 30291
+        },
+        {
+          "amount": 20,
+          "originalCount": 56448,
+          "remaining": 12131
+        },
+        {
+          "amount": 25,
+          "originalCount": 29008,
+          "remaining": 6092
+        },
+        {
+          "amount": 40,
+          "originalCount": 25480,
+          "remaining": 5410
+        },
+        {
+          "amount": 100,
+          "originalCount": 21168,
+          "remaining": 4455
+        },
+        {
+          "amount": 400,
+          "originalCount": 952,
+          "remaining": 188
+        },
+        {
+          "amount": 10000,
+          "originalCount": 10,
+          "remaining": 2
+        },
+        {
+          "amount": 100000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.66,
+      "computed": {
+        "originalTickets": 8060598,
+        "fractionRemaining": 0.2264,
+        "ticketsRemaining": 1824786,
+        "remainingPrizeValue": 2475102,
+        "evPerTicket": 1.3564,
+        "roi": 0.6782,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "537",
+      "name": "$10,000 SILVER STRIKE",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000-silver-strike-2026",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 658560,
+          "remaining": 273922
+        },
+        {
+          "amount": 2,
+          "originalCount": 489216,
+          "remaining": 197716
+        },
+        {
+          "amount": 3,
+          "originalCount": 75264,
+          "remaining": 30175
+        },
+        {
+          "amount": 4,
+          "originalCount": 75264,
+          "remaining": 29712
+        },
+        {
+          "amount": 5,
+          "originalCount": 131712,
+          "remaining": 51668
+        },
+        {
+          "amount": 10,
+          "originalCount": 65856,
+          "remaining": 25582
+        },
+        {
+          "amount": 20,
+          "originalCount": 9408,
+          "remaining": 3687
+        },
+        {
+          "amount": 25,
+          "originalCount": 7350,
+          "remaining": 2811
+        },
+        {
+          "amount": 50,
+          "originalCount": 6811,
+          "remaining": 2583
+        },
+        {
+          "amount": 100,
+          "originalCount": 6664,
+          "remaining": 2511
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "originalCount": 7,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.62,
+      "computed": {
+        "originalTickets": 7050670,
+        "fractionRemaining": 0.4065,
+        "ticketsRemaining": 2866114,
+        "remainingPrizeValue": 1939152,
+        "evPerTicket": 0.6766,
+        "roi": 0.6766,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "392",
+      "name": "$4,000,000 DIAMONDS",
+      "price": 10,
+      "url": "https://www.masslottery.com/games/scratch-tickets/4000000-diamonds-2023",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 1935360,
+          "remaining": 115723
+        },
+        {
+          "amount": 15,
+          "originalCount": 806400,
+          "remaining": 43211
+        },
+        {
+          "amount": 20,
+          "originalCount": 1290240,
+          "remaining": 63664
+        },
+        {
+          "amount": 25,
+          "originalCount": 161280,
+          "remaining": 8219
+        },
+        {
+          "amount": 50,
+          "originalCount": 161280,
+          "remaining": 7945
+        },
+        {
+          "amount": 100,
+          "originalCount": 238224,
+          "remaining": 11415
+        },
+        {
+          "amount": 150,
+          "originalCount": 14784,
+          "remaining": 645
+        },
+        {
+          "amount": 200,
+          "originalCount": 10880,
+          "remaining": 506
+        },
+        {
+          "amount": 500,
+          "originalCount": 11760,
+          "remaining": 510
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7616,
+          "remaining": 430
+        },
+        {
+          "amount": 10000,
+          "originalCount": 192,
+          "remaining": 20
+        },
+        {
+          "amount": 1000000,
+          "originalCount": 9,
+          "remaining": 0
+        },
+        {
+          "amount": 4000000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 16140341,
+        "fractionRemaining": 0.0544,
+        "ticketsRemaining": 877962,
+        "remainingPrizeValue": 5905850,
+        "evPerTicket": 6.7268,
+        "roi": 0.6727,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 4000000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "479",
+      "name": "$200 A WEEK FOR LIFE",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/200-a-week-for-life-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 1209600,
+          "remaining": 170920
+        },
+        {
+          "amount": 4,
+          "originalCount": 967680,
+          "remaining": 124545
+        },
+        {
+          "amount": 5,
+          "originalCount": 181440,
+          "remaining": 23245
+        },
+        {
+          "amount": 10,
+          "originalCount": 241920,
+          "remaining": 28814
+        },
+        {
+          "amount": 20,
+          "originalCount": 60480,
+          "remaining": 6920
+        },
+        {
+          "amount": 25,
+          "originalCount": 40320,
+          "remaining": 4506
+        },
+        {
+          "amount": 30,
+          "originalCount": 6804,
+          "remaining": 810
+        },
+        {
+          "amount": 40,
+          "originalCount": 23100,
+          "remaining": 2662
+        },
+        {
+          "amount": 100,
+          "originalCount": 15372,
+          "remaining": 1793
+        },
+        {
+          "amount": 200,
+          "originalCount": 3192,
+          "remaining": 364
+        },
+        {
+          "amount": 1000,
+          "originalCount": 672,
+          "remaining": 85
+        },
+        {
+          "amount": 5000,
+          "originalCount": 12,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 12,
+          "remaining": 2
+        },
+        {
+          "amount": 160000,
+          "originalCount": 10,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.4,
+      "computed": {
+        "originalTickets": 12102702,
+        "fractionRemaining": 0.1326,
+        "ticketsRemaining": 1604548,
+        "remainingPrizeValue": 2158315,
+        "evPerTicket": 1.3451,
+        "roi": 0.6726,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 160000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "531",
+      "name": "2 FOR $1",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/2-for-1-2026",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 658560,
+          "remaining": 242328
+        },
+        {
+          "amount": 2,
+          "originalCount": 489216,
+          "remaining": 171758
+        },
+        {
+          "amount": 3,
+          "originalCount": 75264,
+          "remaining": 26295
+        },
+        {
+          "amount": 4,
+          "originalCount": 75264,
+          "remaining": 25623
+        },
+        {
+          "amount": 5,
+          "originalCount": 56448,
+          "remaining": 19038
+        },
+        {
+          "amount": 10,
+          "originalCount": 94080,
+          "remaining": 30788
+        },
+        {
+          "amount": 20,
+          "originalCount": 9408,
+          "remaining": 3184
+        },
+        {
+          "amount": 25,
+          "originalCount": 7595,
+          "remaining": 2457
+        },
+        {
+          "amount": 50,
+          "originalCount": 8379,
+          "remaining": 2712
+        },
+        {
+          "amount": 100,
+          "originalCount": 6860,
+          "remaining": 2180
+        },
+        {
+          "amount": 1000,
+          "originalCount": 7,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 6,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.76,
+      "computed": {
+        "originalTickets": 7049974,
+        "fractionRemaining": 0.3554,
+        "ticketsRemaining": 2505516,
+        "remainingPrizeValue": 1681996,
+        "evPerTicket": 0.6713,
+        "roi": 0.6713,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "565",
+      "name": "JINGLE JUMBO BUCKS 10X",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/jingle-jumbo-bucks-10x-2026",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 473088,
+          "remaining": 232785
+        },
+        {
+          "amount": 3,
+          "originalCount": 43008,
+          "remaining": 20680
+        },
+        {
+          "amount": 4,
+          "originalCount": 53760,
+          "remaining": 25562
+        },
+        {
+          "amount": 5,
+          "originalCount": 21504,
+          "remaining": 10164
+        },
+        {
+          "amount": 10,
+          "originalCount": 37632,
+          "remaining": 17218
+        },
+        {
+          "amount": 20,
+          "originalCount": 16128,
+          "remaining": 7187
+        },
+        {
+          "amount": 25,
+          "originalCount": 4536,
+          "remaining": 1980
+        },
+        {
+          "amount": 40,
+          "originalCount": 3836,
+          "remaining": 1617
+        },
+        {
+          "amount": 100,
+          "originalCount": 3976,
+          "remaining": 1650
+        },
+        {
+          "amount": 1000,
+          "originalCount": 20,
+          "remaining": 10
+        },
+        {
+          "amount": 10000,
+          "originalCount": 4,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 6.13,
+      "computed": {
+        "originalTickets": 4030426,
+        "fractionRemaining": 0.485,
+        "ticketsRemaining": 1954575,
+        "remainingPrizeValue": 1295778,
+        "evPerTicket": 0.6629,
+        "roi": 0.6629,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "493",
+      "name": "$10,000 DOUBLE WIN",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000-double-win-2025",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 752640,
+          "remaining": 220993
+        },
+        {
+          "amount": 2,
+          "originalCount": 537600,
+          "remaining": 152295
+        },
+        {
+          "amount": 3,
+          "originalCount": 86016,
+          "remaining": 23037
+        },
+        {
+          "amount": 4,
+          "originalCount": 86016,
+          "remaining": 22664
+        },
+        {
+          "amount": 5,
+          "originalCount": 86016,
+          "remaining": 22329
+        },
+        {
+          "amount": 9,
+          "originalCount": 64512,
+          "remaining": 16613
+        },
+        {
+          "amount": 10,
+          "originalCount": 53760,
+          "remaining": 13704
+        },
+        {
+          "amount": 20,
+          "originalCount": 21112,
+          "remaining": 5275
+        },
+        {
+          "amount": 30,
+          "originalCount": 9240,
+          "remaining": 2302
+        },
+        {
+          "amount": 100,
+          "originalCount": 8400,
+          "remaining": 2076
+        },
+        {
+          "amount": 500,
+          "originalCount": 88,
+          "remaining": 19
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 3
+        }
+      ],
+      "overallOdds": 4.79,
+      "computed": {
+        "originalTickets": 8168904,
+        "fractionRemaining": 0.2822,
+        "ticketsRemaining": 2305475,
+        "remainingPrizeValue": 1505212,
+        "evPerTicket": 0.6529,
+        "roi": 0.6529,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "481",
+      "name": "$100,000 DOUBLE MATCH",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-double-match-2025",
+      "tiers": [
+        {
+          "amount": 4,
+          "originalCount": 927360,
+          "remaining": 180665
+        },
+        {
+          "amount": 5,
+          "originalCount": 201600,
+          "remaining": 34098
+        },
+        {
+          "amount": 10,
+          "originalCount": 112896,
+          "remaining": 16528
+        },
+        {
+          "amount": 20,
+          "originalCount": 48384,
+          "remaining": 7043
+        },
+        {
+          "amount": 30,
+          "originalCount": 27104,
+          "remaining": 4438
+        },
+        {
+          "amount": 40,
+          "originalCount": 25760,
+          "remaining": 3697
+        },
+        {
+          "amount": 100,
+          "originalCount": 21672,
+          "remaining": 3260
+        },
+        {
+          "amount": 200,
+          "originalCount": 2240,
+          "remaining": 335
+        },
+        {
+          "amount": 1000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 100000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 5.9,
+      "computed": {
+        "originalTickets": 8065512,
+        "fractionRemaining": 0.1829,
+        "ticketsRemaining": 1475413,
+        "remainingPrizeValue": 1906310,
+        "evPerTicket": 1.2921,
+        "roi": 0.646,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "494",
+      "name": "$10,000 BONUS PLAY",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000-bonus-play-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 913920,
+          "remaining": 120200
+        },
+        {
+          "amount": 3,
+          "originalCount": 118272,
+          "remaining": 14491
+        },
+        {
+          "amount": 4,
+          "originalCount": 86016,
+          "remaining": 9897
+        },
+        {
+          "amount": 5,
+          "originalCount": 86016,
+          "remaining": 9391
+        },
+        {
+          "amount": 10,
+          "originalCount": 86016,
+          "remaining": 9992
+        },
+        {
+          "amount": 20,
+          "originalCount": 53760,
+          "remaining": 5246
+        },
+        {
+          "amount": 25,
+          "originalCount": 8176,
+          "remaining": 740
+        },
+        {
+          "amount": 40,
+          "originalCount": 4480,
+          "remaining": 387
+        },
+        {
+          "amount": 100,
+          "originalCount": 2856,
+          "remaining": 233
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 5.93,
+      "computed": {
+        "originalTickets": 8061954,
+        "fractionRemaining": 0.1255,
+        "ticketsRemaining": 1011528,
+        "remainingPrizeValue": 642536,
+        "evPerTicket": 0.6352,
+        "roi": 0.6352,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "515",
+      "name": "$100,000 WINTER WINNINGS",
+      "price": 2,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100000-winter-winnings-2025",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 483840,
+          "remaining": 69537
+        },
+        {
+          "amount": 4,
+          "originalCount": 453600,
+          "remaining": 56151
+        },
+        {
+          "amount": 5,
+          "originalCount": 120960,
+          "remaining": 14013
+        },
+        {
+          "amount": 10,
+          "originalCount": 151200,
+          "remaining": 19012
+        },
+        {
+          "amount": 20,
+          "originalCount": 60480,
+          "remaining": 7163
+        },
+        {
+          "amount": 25,
+          "originalCount": 21966,
+          "remaining": 1920
+        },
+        {
+          "amount": 40,
+          "originalCount": 15792,
+          "remaining": 1286
+        },
+        {
+          "amount": 100,
+          "originalCount": 10080,
+          "remaining": 763
+        },
+        {
+          "amount": 400,
+          "originalCount": 252,
+          "remaining": 14
+        },
+        {
+          "amount": 10000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 20000,
+          "originalCount": 3,
+          "remaining": 0
+        },
+        {
+          "amount": 100000,
+          "originalCount": 3,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.59,
+      "computed": {
+        "originalTickets": 6050455,
+        "fractionRemaining": 0.1289,
+        "ticketsRemaining": 779653,
+        "remainingPrizeValue": 948463,
+        "evPerTicket": 1.2165,
+        "roi": 0.6083,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "514",
+      "name": "$10,000 WINTER WINNINGS",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/10000-winter-winnings-2025",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 322560,
+          "remaining": 51675
+        },
+        {
+          "amount": 2,
+          "originalCount": 295680,
+          "remaining": 37132
+        },
+        {
+          "amount": 3,
+          "originalCount": 59136,
+          "remaining": 6769
+        },
+        {
+          "amount": 4,
+          "originalCount": 43008,
+          "remaining": 4495
+        },
+        {
+          "amount": 5,
+          "originalCount": 43008,
+          "remaining": 4170
+        },
+        {
+          "amount": 10,
+          "originalCount": 43008,
+          "remaining": 3993
+        },
+        {
+          "amount": 20,
+          "originalCount": 26880,
+          "remaining": 1812
+        },
+        {
+          "amount": 25,
+          "originalCount": 4088,
+          "remaining": 242
+        },
+        {
+          "amount": 40,
+          "originalCount": 2240,
+          "remaining": 109
+        },
+        {
+          "amount": 100,
+          "originalCount": 1428,
+          "remaining": 60
+        },
+        {
+          "amount": 10000,
+          "originalCount": 4,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.79,
+      "computed": {
+        "originalTickets": 4028582,
+        "fractionRemaining": 0.1313,
+        "ticketsRemaining": 529094,
+        "remainingPrizeValue": 287656,
+        "evPerTicket": 0.5437,
+        "roi": 0.5437,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "453",
+      "name": "$50 in a Flash",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/50-in-a-flash-2025",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 873600,
+          "remaining": 76939
+        },
+        {
+          "amount": 2,
+          "originalCount": 739200,
+          "remaining": 47671
+        },
+        {
+          "amount": 4,
+          "originalCount": 201600,
+          "remaining": 11045
+        },
+        {
+          "amount": 5,
+          "originalCount": 161280,
+          "remaining": 7582
+        },
+        {
+          "amount": 10,
+          "originalCount": 80640,
+          "remaining": 3589
+        },
+        {
+          "amount": 20,
+          "originalCount": 26880,
+          "remaining": 1260
+        },
+        {
+          "amount": 50,
+          "originalCount": 32480,
+          "remaining": 1169
+        },
+        {
+          "amount": 10000,
+          "originalCount": 12,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.76,
+      "computed": {
+        "originalTickets": 10070694,
+        "fractionRemaining": 0.0705,
+        "ticketsRemaining": 710454,
+        "remainingPrizeValue": 373911,
+        "evPerTicket": 0.5263,
+        "roi": 0.5263,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "478",
+      "name": "$100 A WEEK FOR LIFE",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/100-a-week-for-life",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 940800,
+          "remaining": 101142
+        },
+        {
+          "amount": 2,
+          "originalCount": 672000,
+          "remaining": 58787
+        },
+        {
+          "amount": 4,
+          "originalCount": 201600,
+          "remaining": 14989
+        },
+        {
+          "amount": 5,
+          "originalCount": 188160,
+          "remaining": 11999
+        },
+        {
+          "amount": 10,
+          "originalCount": 80640,
+          "remaining": 4829
+        },
+        {
+          "amount": 20,
+          "originalCount": 16800,
+          "remaining": 888
+        },
+        {
+          "amount": 40,
+          "originalCount": 6300,
+          "remaining": 308
+        },
+        {
+          "amount": 100,
+          "originalCount": 7630,
+          "remaining": 356
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 8
+        },
+        {
+          "amount": 80000,
+          "originalCount": 10,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.77,
+      "computed": {
+        "originalTickets": 10083685,
+        "fractionRemaining": 0.0914,
+        "ticketsRemaining": 922070,
+        "remainingPrizeValue": 460637,
+        "evPerTicket": 0.4996,
+        "roi": 0.4996,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 80000
+      }
+    },
+    {
+      "state": "ma",
+      "gameId": "442",
+      "name": "BONUS 10X",
+      "price": 1,
+      "url": "https://www.masslottery.com/games/scratch-tickets/bonus-10x-2024",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 752640,
+          "remaining": 57208
+        },
+        {
+          "amount": 2,
+          "originalCount": 569856,
+          "remaining": 32818
+        },
+        {
+          "amount": 3,
+          "originalCount": 86016,
+          "remaining": 4085
+        },
+        {
+          "amount": 4,
+          "originalCount": 107520,
+          "remaining": 4733
+        },
+        {
+          "amount": 5,
+          "originalCount": 43008,
+          "remaining": 1819
+        },
+        {
+          "amount": 10,
+          "originalCount": 75264,
+          "remaining": 2446
+        },
+        {
+          "amount": 20,
+          "originalCount": 32256,
+          "remaining": 908
+        },
+        {
+          "amount": 25,
+          "originalCount": 9072,
+          "remaining": 228
+        },
+        {
+          "amount": 40,
+          "originalCount": 7672,
+          "remaining": 141
+        },
+        {
+          "amount": 100,
+          "originalCount": 8064,
+          "remaining": 142
+        },
+        {
+          "amount": 1000,
+          "originalCount": 48,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "originalCount": 6,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 4.77,
+      "computed": {
+        "originalTickets": 8068083,
+        "fractionRemaining": 0.0618,
+        "ticketsRemaining": 498613,
+        "remainingPrizeValue": 243286,
+        "evPerTicket": 0.4879,
+        "roi": 0.4879,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000
+      }
+    }
+  ]
+}
