@@ -1,0 +1,5320 @@
+{
+  "generatedAt": "2026-12-31T11:08:56.292Z",
+  "resultsAsOf": "2026-12-30",
+  "dateBasis": "assumed-previous-day",
+  "timeZone": "America/New_York",
+  "excluded": [
+    {
+      "gameId": "1030",
+      "name": "Joker's Wild",
+      "reason": "Duplicate prize tiers need reconciliation"
+    },
+    {
+      "gameId": "1054",
+      "name": "Cash Explosion Cashword",
+      "reason": "Prize value unavailable or non-cash tier unsupported; Unclaimed count exceeds original count; reprint/source correction needs review"
+    },
+    {
+      "gameId": "1068",
+      "name": "Cash Explosion 10X",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    },
+    {
+      "gameId": "1093",
+      "name": "Cash Explosion 25X",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    },
+    {
+      "gameId": "1107",
+      "name": "Sweet Riches",
+      "reason": "Duplicate prize tiers need reconciliation"
+    },
+    {
+      "gameId": "762",
+      "name": "Billion",
+      "reason": "Duplicate prize tiers need reconciliation"
+    },
+    {
+      "gameId": "891",
+      "name": "Cash Explosion 25X",
+      "reason": "Prize value unavailable or non-cash tier unsupported"
+    }
+  ],
+  "coverage": {
+    "sourceRecordCount": 83,
+    "validatedCount": 76,
+    "excludedCount": 7,
+    "validation": "partial"
+  },
+  "observation": {
+    "contentHash": "4e9e956891e76ac439ed557659c7974b6552704e651f8671ea2157d1bccb4b73",
+    "unchangedRuns": 0,
+    "contentObservedSince": "2026-12-31T11:08:56.292Z"
+  },
+  "validationVersion": "2026-10-05.1",
+  "state": "oh",
+  "source": "https://api-solutions.ohiolottery.com/1.0/Games/ScratchOffs/ScratchOffGame/GetFullPrizesRemainingList",
+  "gameCount": 76,
+  "games": [
+    {
+      "state": "oh",
+      "gameId": "1017",
+      "name": "Feeling Lucky",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 250,
+          "originalCount": 5434,
+          "remaining": 162
+        },
+        {
+          "amount": 25,
+          "originalCount": 102794,
+          "remaining": 3744
+        },
+        {
+          "amount": 2500,
+          "originalCount": 68,
+          "remaining": 1
+        },
+        {
+          "amount": 1000,
+          "originalCount": 120,
+          "remaining": 5
+        },
+        {
+          "amount": 300000,
+          "originalCount": 10,
+          "remaining": 2
+        },
+        {
+          "amount": 10,
+          "originalCount": 513970,
+          "remaining": 22131
+        },
+        {
+          "amount": 20,
+          "originalCount": 205588,
+          "remaining": 7638
+        },
+        {
+          "amount": 100,
+          "originalCount": 102794,
+          "remaining": 3405
+        },
+        {
+          "amount": 50,
+          "originalCount": 102794,
+          "remaining": 3552
+        },
+        {
+          "amount": 15,
+          "originalCount": 308382,
+          "remaining": 12598
+        },
+        {
+          "amount": 10000,
+          "originalCount": 40,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "originalCount": 1073,
+          "remaining": 30
+        }
+      ],
+      "overallOdds": 3.83,
+      "computed": {
+        "originalTickets": 5143947,
+        "fractionRemaining": 0.0397,
+        "ticketsRemaining": 204024,
+        "remainingPrizeValue": 1857740,
+        "evPerTicket": 9.1055,
+        "roi": 0.9105,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "827",
+      "name": "50th Anniversary",
+      "price": 50,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 250,
+          "originalCount": 447403,
+          "remaining": 48452
+        },
+        {
+          "amount": 5000,
+          "originalCount": 2016,
+          "remaining": 235
+        },
+        {
+          "amount": 40000,
+          "originalCount": 12,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "originalCount": 17220,
+          "remaining": 1940
+        },
+        {
+          "amount": 50000,
+          "originalCount": 40,
+          "remaining": 3
+        },
+        {
+          "amount": 600000,
+          "originalCount": 3,
+          "remaining": 1
+        },
+        {
+          "amount": 100,
+          "originalCount": 2044140,
+          "remaining": 226643
+        },
+        {
+          "amount": 10000,
+          "originalCount": 1008,
+          "remaining": 108
+        },
+        {
+          "amount": 500,
+          "originalCount": 65637,
+          "remaining": 7111
+        }
+      ],
+      "overallOdds": 3.97,
+      "computed": {
+        "originalTickets": 10232592,
+        "fractionRemaining": 0.1104,
+        "ticketsRemaining": 1129445,
+        "remainingPrizeValue": 43357800,
+        "evPerTicket": 38.3886,
+        "roi": 0.7678,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 600000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1141",
+      "name": "$2,000,000 Cashword",
+      "price": 30,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5000,
+          "originalCount": 40,
+          "remaining": 39
+        },
+        {
+          "amount": 500,
+          "originalCount": 1992,
+          "remaining": 1981
+        },
+        {
+          "amount": 100000,
+          "originalCount": 14,
+          "remaining": 14
+        },
+        {
+          "amount": 30,
+          "originalCount": 477549,
+          "remaining": 474150
+        },
+        {
+          "amount": 250,
+          "originalCount": 40022,
+          "remaining": 39680
+        },
+        {
+          "amount": 100,
+          "originalCount": 87802,
+          "remaining": 87126
+        },
+        {
+          "amount": 150,
+          "originalCount": 79376,
+          "remaining": 78777
+        },
+        {
+          "amount": 300,
+          "originalCount": 13905,
+          "remaining": 13793
+        },
+        {
+          "amount": 50,
+          "originalCount": 278558,
+          "remaining": 276452
+        },
+        {
+          "amount": 80,
+          "originalCount": 151188,
+          "remaining": 150051
+        },
+        {
+          "amount": 750,
+          "originalCount": 795,
+          "remaining": 793
+        },
+        {
+          "amount": 80000,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
+          "amount": 10000,
+          "originalCount": 18,
+          "remaining": 18
+        },
+        {
+          "amount": 50000,
+          "originalCount": 14,
+          "remaining": 14
+        },
+        {
+          "amount": 400,
+          "originalCount": 4927,
+          "remaining": 4895
+        },
+        {
+          "amount": 200,
+          "originalCount": 45761,
+          "remaining": 45411
+        },
+        {
+          "amount": 1000,
+          "originalCount": 280,
+          "remaining": 280
+        }
+      ],
+      "overallOdds": 3.37,
+      "computed": {
+        "originalTickets": 3984166,
+        "fractionRemaining": 0.9926,
+        "ticketsRemaining": 3954621,
+        "remainingPrizeValue": 90338680,
+        "evPerTicket": 22.8438,
+        "roi": 0.7615,
+        "topPrizesRemaining": 14,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1111",
+      "name": "Merry Money Match",
+      "price": 30,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 282270,
+          "remaining": 101119
+        },
+        {
+          "amount": 500,
+          "originalCount": 26887,
+          "remaining": 9332
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 4
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 1
+        },
+        {
+          "amount": 100,
+          "originalCount": 56454,
+          "remaining": 19755
+        },
+        {
+          "amount": 80000,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 50,
+          "originalCount": 70625,
+          "remaining": 24894
+        },
+        {
+          "amount": 1000,
+          "originalCount": 350,
+          "remaining": 137
+        }
+      ],
+      "overallOdds": 3.23,
+      "computed": {
+        "originalTickets": 1410224,
+        "fractionRemaining": 0.3556,
+        "ticketsRemaining": 501438,
+        "remainingPrizeValue": 11426770,
+        "evPerTicket": 22.788,
+        "roi": 0.7596,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 80000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1083",
+      "name": "Money, Money, Money",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10000,
+          "originalCount": 24,
+          "remaining": 12
+        },
+        {
+          "amount": 250,
+          "originalCount": 15471,
+          "remaining": 7121
+        },
+        {
+          "amount": 10,
+          "originalCount": 739692,
+          "remaining": 349943
+        },
+        {
+          "amount": 20,
+          "originalCount": 616410,
+          "remaining": 288252
+        },
+        {
+          "amount": 100,
+          "originalCount": 87231,
+          "remaining": 40487
+        },
+        {
+          "amount": 500000,
+          "originalCount": 5,
+          "remaining": 4
+        },
+        {
+          "amount": 2500,
+          "originalCount": 164,
+          "remaining": 76
+        },
+        {
+          "amount": 20000,
+          "originalCount": 22,
+          "remaining": 10
+        },
+        {
+          "amount": 500,
+          "originalCount": 6205,
+          "remaining": 2854
+        },
+        {
+          "amount": 50,
+          "originalCount": 123282,
+          "remaining": 57085
+        }
+      ],
+      "overallOdds": 3.88,
+      "computed": {
+        "originalTickets": 6163403,
+        "fractionRemaining": 0.4695,
+        "ticketsRemaining": 2893875,
+        "remainingPrizeValue": 21884670,
+        "evPerTicket": 7.5624,
+        "roi": 0.7562,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1109",
+      "name": "Holiday 50X the Money",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 113019,
+          "remaining": 30624
+        },
+        {
+          "amount": 20000,
+          "originalCount": 14,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 1340,
+          "remaining": 348
+        },
+        {
+          "amount": 100,
+          "originalCount": 102748,
+          "remaining": 27071
+        },
+        {
+          "amount": 10,
+          "originalCount": 924636,
+          "remaining": 279936
+        },
+        {
+          "amount": 2500,
+          "originalCount": 74,
+          "remaining": 22
+        },
+        {
+          "amount": 250,
+          "originalCount": 6921,
+          "remaining": 1796
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 24,
+          "remaining": 6
+        },
+        {
+          "amount": 20,
+          "originalCount": 359666,
+          "remaining": 102559
+        }
+      ],
+      "overallOdds": 3.41,
+      "computed": {
+        "originalTickets": 5143801,
+        "fractionRemaining": 0.2933,
+        "ticketsRemaining": 1508475,
+        "remainingPrizeValue": 11386840,
+        "evPerTicket": 7.5486,
+        "roi": 0.7549,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1067",
+      "name": "Ultimate $5,000,000",
+      "price": 50,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5000,
+          "originalCount": 2520,
+          "remaining": 1442
+        },
+        {
+          "amount": 200000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 500,
+          "remaining": 286
+        },
+        {
+          "amount": 500,
+          "originalCount": 35437,
+          "remaining": 19929
+        },
+        {
+          "amount": 1000,
+          "originalCount": 14700,
+          "remaining": 8318
+        },
+        {
+          "amount": 100,
+          "originalCount": 1375456,
+          "remaining": 773721
+        },
+        {
+          "amount": 50000,
+          "originalCount": 100,
+          "remaining": 60
+        }
+      ],
+      "overallOdds": 3.61,
+      "computed": {
+        "originalTickets": 5157676,
+        "fractionRemaining": 0.5626,
+        "ticketsRemaining": 2901570,
+        "remainingPrizeValue": 109324600,
+        "evPerTicket": 37.6777,
+        "roi": 0.7536,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 200000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1007",
+      "name": "Cash Plus",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 46,
+          "remaining": 10
+        },
+        {
+          "amount": 300000,
+          "originalCount": 4,
+          "remaining": 2
+        },
+        {
+          "amount": 50,
+          "originalCount": 154115,
+          "remaining": 35976
+        },
+        {
+          "amount": 100,
+          "originalCount": 67853,
+          "remaining": 15798
+        },
+        {
+          "amount": 20,
+          "originalCount": 1109187,
+          "remaining": 261050
+        },
+        {
+          "amount": 10000,
+          "originalCount": 10,
+          "remaining": 0
+        },
+        {
+          "amount": 25,
+          "originalCount": 197113,
+          "remaining": 46179
+        },
+        {
+          "amount": 500,
+          "originalCount": 3066,
+          "remaining": 697
+        },
+        {
+          "amount": 50000,
+          "originalCount": 10,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 6156244,
+        "fractionRemaining": 0.2349,
+        "ticketsRemaining": 1446050,
+        "remainingPrizeValue": 10812575,
+        "evPerTicket": 7.4773,
+        "roi": 0.7477,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1078",
+      "name": "Cross Match Bingo",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1500,
+          "originalCount": 15,
+          "remaining": 4
+        },
+        {
+          "amount": 20,
+          "originalCount": 148042,
+          "remaining": 61850
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 30,
+          "originalCount": 74021,
+          "remaining": 30404
+        },
+        {
+          "amount": 10,
+          "originalCount": 370105,
+          "remaining": 158694
+        },
+        {
+          "amount": 75,
+          "originalCount": 9331,
+          "remaining": 3867
+        },
+        {
+          "amount": 100,
+          "originalCount": 6509,
+          "remaining": 2658
+        },
+        {
+          "amount": 40,
+          "originalCount": 28671,
+          "remaining": 11726
+        },
+        {
+          "amount": 500000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 1084,
+          "remaining": 440
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 5000,
+          "originalCount": 14,
+          "remaining": 5
+        },
+        {
+          "amount": 50,
+          "originalCount": 9637,
+          "remaining": 3980
+        },
+        {
+          "amount": 200,
+          "originalCount": 1307,
+          "remaining": 534
+        }
+      ],
+      "overallOdds": 3.42,
+      "computed": {
+        "originalTickets": 2218746,
+        "fractionRemaining": 0.4226,
+        "ticketsRemaining": 937665,
+        "remainingPrizeValue": 6997725,
+        "evPerTicket": 7.4629,
+        "roi": 0.7463,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1101",
+      "name": "Casino Cash",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 85,
+          "remaining": 50
+        },
+        {
+          "amount": 20000,
+          "originalCount": 36,
+          "remaining": 19
+        },
+        {
+          "amount": 250,
+          "originalCount": 8411,
+          "remaining": 4542
+        },
+        {
+          "amount": 10,
+          "originalCount": 438558,
+          "remaining": 241510
+        },
+        {
+          "amount": 25,
+          "originalCount": 56611,
+          "remaining": 30983
+        },
+        {
+          "amount": 2500,
+          "originalCount": 50,
+          "remaining": 26
+        },
+        {
+          "amount": 15,
+          "originalCount": 219279,
+          "remaining": 120452
+        },
+        {
+          "amount": 50,
+          "originalCount": 73093,
+          "remaining": 39693
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 3679,
+          "remaining": 1972
+        },
+        {
+          "amount": 100,
+          "originalCount": 36602,
+          "remaining": 19970
+        },
+        {
+          "amount": 20,
+          "originalCount": 146186,
+          "remaining": 79932
+        },
+        {
+          "amount": 10000,
+          "originalCount": 45,
+          "remaining": 23
+        }
+      ],
+      "overallOdds": 3.72,
+      "computed": {
+        "originalTickets": 3655417,
+        "fractionRemaining": 0.5487,
+        "ticketsRemaining": 2005731,
+        "remainingPrizeValue": 14923245,
+        "evPerTicket": 7.4403,
+        "roi": 0.744,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1118",
+      "name": "$500,000 Cashword",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 500,
+          "originalCount": 2043,
+          "remaining": 331
+        },
+        {
+          "amount": 50,
+          "originalCount": 81350,
+          "remaining": 13470
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 1
+        },
+        {
+          "amount": 10000,
+          "originalCount": 60,
+          "remaining": 12
+        },
+        {
+          "amount": 10,
+          "originalCount": 488006,
+          "remaining": 86247
+        },
+        {
+          "amount": 30,
+          "originalCount": 81350,
+          "remaining": 14019
+        },
+        {
+          "amount": 200,
+          "originalCount": 10183,
+          "remaining": 1743
+        },
+        {
+          "amount": 100,
+          "originalCount": 30548,
+          "remaining": 5217
+        },
+        {
+          "amount": 20,
+          "originalCount": 406797,
+          "remaining": 74167
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1525,
+          "remaining": 247
+        }
+      ],
+      "overallOdds": 3.69,
+      "computed": {
+        "originalTickets": 4065886,
+        "fractionRemaining": 0.1774,
+        "ticketsRemaining": 721225,
+        "remainingPrizeValue": 5342680,
+        "evPerTicket": 7.4078,
+        "roi": 0.7408,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1090",
+      "name": "Instant Jackpot",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 680190,
+          "remaining": 322437
+        },
+        {
+          "amount": 5000,
+          "originalCount": 100,
+          "remaining": 44
+        },
+        {
+          "amount": 20,
+          "originalCount": 485850,
+          "remaining": 228721
+        },
+        {
+          "amount": 150,
+          "originalCount": 18290,
+          "remaining": 8526
+        },
+        {
+          "amount": 500000,
+          "originalCount": 5,
+          "remaining": 2
+        },
+        {
+          "amount": 50,
+          "originalCount": 48596,
+          "remaining": 22761
+        },
+        {
+          "amount": 250,
+          "originalCount": 7319,
+          "remaining": 3442
+        },
+        {
+          "amount": 50000,
+          "originalCount": 40,
+          "remaining": 18
+        },
+        {
+          "amount": 500,
+          "originalCount": 15808,
+          "remaining": 7374
+        }
+      ],
+      "overallOdds": 3.87,
+      "computed": {
+        "originalTickets": 4861486,
+        "fractionRemaining": 0.4723,
+        "ticketsRemaining": 2296168,
+        "remainingPrizeValue": 16883240,
+        "evPerTicket": 7.3528,
+        "roi": 0.7353,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1024",
+      "name": "Royal Riches",
+      "price": 30,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10000,
+          "originalCount": 140,
+          "remaining": 57
+        },
+        {
+          "amount": 80000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 300,
+          "originalCount": 42278,
+          "remaining": 17350
+        },
+        {
+          "amount": 60,
+          "originalCount": 819015,
+          "remaining": 335668
+        },
+        {
+          "amount": 50000,
+          "originalCount": 16,
+          "remaining": 7
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6800,
+          "remaining": 2789
+        },
+        {
+          "amount": 5000,
+          "originalCount": 320,
+          "remaining": 127
+        },
+        {
+          "amount": 100,
+          "originalCount": 167901,
+          "remaining": 68787
+        }
+      ],
+      "overallOdds": 3.95,
+      "computed": {
+        "originalTickets": 4094088,
+        "fractionRemaining": 0.4098,
+        "ticketsRemaining": 1677913,
+        "remainingPrizeValue": 36807780,
+        "evPerTicket": 21.9366,
+        "roi": 0.7312,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 80000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1140",
+      "name": "$25, $50 or $250",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 25,
+          "originalCount": 612420,
+          "remaining": 532131
+        },
+        {
+          "amount": 50,
+          "originalCount": 122484,
+          "remaining": 106124
+        },
+        {
+          "amount": 250,
+          "originalCount": 3675,
+          "remaining": 3207
+        }
+      ],
+      "overallOdds": 8.29,
+      "computed": {
+        "originalTickets": 6122820,
+        "fractionRemaining": 0.8685,
+        "ticketsRemaining": 5317720,
+        "remainingPrizeValue": 19411225,
+        "evPerTicket": 3.6503,
+        "roi": 0.7301,
+        "topPrizesRemaining": 3207,
+        "topPrizeAmount": 250
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1055",
+      "name": "$50, $100 or $500",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 162870,
+          "remaining": 35969
+        },
+        {
+          "amount": 500,
+          "originalCount": 4870,
+          "remaining": 1079
+        },
+        {
+          "amount": 50,
+          "originalCount": 814350,
+          "remaining": 181750
+        }
+      ],
+      "overallOdds": 8.29,
+      "computed": {
+        "originalTickets": 8141526,
+        "fractionRemaining": 0.2228,
+        "ticketsRemaining": 1813835,
+        "remainingPrizeValue": 13223900,
+        "evPerTicket": 7.2906,
+        "roi": 0.7291,
+        "topPrizesRemaining": 1079,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1116",
+      "name": "100X The Win",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 60,
+          "originalCount": 94037,
+          "remaining": 58041
+        },
+        {
+          "amount": 10000,
+          "originalCount": 27,
+          "remaining": 15
+        },
+        {
+          "amount": 200,
+          "originalCount": 20538,
+          "remaining": 12630
+        },
+        {
+          "amount": 500,
+          "originalCount": 4356,
+          "remaining": 2716
+        },
+        {
+          "amount": 40000,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 1000,
+          "originalCount": 200,
+          "remaining": 125
+        },
+        {
+          "amount": 40,
+          "originalCount": 410840,
+          "remaining": 253985
+        },
+        {
+          "amount": 100000,
+          "originalCount": 8,
+          "remaining": 6
+        }
+      ],
+      "overallOdds": 3.88,
+      "computed": {
+        "originalTickets": 2056431,
+        "fractionRemaining": 0.618,
+        "ticketsRemaining": 1270778,
+        "remainingPrizeValue": 18480860,
+        "evPerTicket": 14.5429,
+        "roi": 0.7271,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1092",
+      "name": "Bingo X50",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 40,
+          "originalCount": 129200,
+          "remaining": 93873
+        },
+        {
+          "amount": 100,
+          "originalCount": 9860,
+          "remaining": 7143
+        },
+        {
+          "amount": 10,
+          "originalCount": 861378,
+          "remaining": 629785
+        },
+        {
+          "amount": 20,
+          "originalCount": 615117,
+          "remaining": 449541
+        },
+        {
+          "amount": 100000,
+          "originalCount": 14,
+          "remaining": 10
+        },
+        {
+          "amount": 1500,
+          "originalCount": 60,
+          "remaining": 44
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 3
+        },
+        {
+          "amount": 200,
+          "originalCount": 2846,
+          "remaining": 2042
+        },
+        {
+          "amount": 10000,
+          "originalCount": 32,
+          "remaining": 23
+        },
+        {
+          "amount": 50,
+          "originalCount": 126747,
+          "remaining": 92074
+        },
+        {
+          "amount": 500,
+          "originalCount": 874,
+          "remaining": 633
+        },
+        {
+          "amount": 50000,
+          "originalCount": 18,
+          "remaining": 11
+        },
+        {
+          "amount": 75,
+          "originalCount": 12069,
+          "remaining": 8795
+        },
+        {
+          "amount": 30,
+          "originalCount": 160020,
+          "remaining": 116271
+        }
+      ],
+      "overallOdds": 3.21,
+      "computed": {
+        "originalTickets": 6157547,
+        "fractionRemaining": 0.73,
+        "ticketsRemaining": 4494796,
+        "remainingPrizeValue": 32580245,
+        "evPerTicket": 7.2484,
+        "roi": 0.7248,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1028",
+      "name": "$300 Million Diamond Dazzler",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10000,
+          "originalCount": 400,
+          "remaining": 203
+        },
+        {
+          "amount": 25,
+          "originalCount": 1637040,
+          "remaining": 831498
+        },
+        {
+          "amount": 100,
+          "originalCount": 818520,
+          "remaining": 409360
+        },
+        {
+          "amount": 80000,
+          "originalCount": 10,
+          "remaining": 5
+        },
+        {
+          "amount": 20,
+          "originalCount": 2455560,
+          "remaining": 1235803
+        },
+        {
+          "amount": 50,
+          "originalCount": 818520,
+          "remaining": 410137
+        },
+        {
+          "amount": 1000,
+          "originalCount": 14000,
+          "remaining": 7041
+        },
+        {
+          "amount": 40,
+          "originalCount": 297064,
+          "remaining": 149029
+        },
+        {
+          "amount": 500,
+          "originalCount": 102325,
+          "remaining": 51104
+        },
+        {
+          "amount": 20000,
+          "originalCount": 80,
+          "remaining": 42
+        }
+      ],
+      "overallOdds": 3.33,
+      "computed": {
+        "originalTickets": 20457918,
+        "fractionRemaining": 0.5037,
+        "ticketsRemaining": 10303759,
+        "remainingPrizeValue": 148770520,
+        "evPerTicket": 14.4385,
+        "roi": 0.7219,
+        "topPrizesRemaining": 5,
+        "topPrizeAmount": 80000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1031",
+      "name": "$500,000 Bankroll",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 157668,
+          "remaining": 6424
+        },
+        {
+          "amount": 100,
+          "originalCount": 24125,
+          "remaining": 923
+        },
+        {
+          "amount": 10000,
+          "originalCount": 36,
+          "remaining": 0
+        },
+        {
+          "amount": 50000,
+          "originalCount": 22,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 2034,
+          "remaining": 77
+        },
+        {
+          "amount": 50,
+          "originalCount": 101636,
+          "remaining": 4021
+        },
+        {
+          "amount": 1000,
+          "originalCount": 76,
+          "remaining": 1
+        },
+        {
+          "amount": 20,
+          "originalCount": 1016360,
+          "remaining": 43397
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 3.9,
+      "computed": {
+        "originalTickets": 5077648,
+        "fractionRemaining": 0.0421,
+        "ticketsRemaining": 213899,
+        "remainingPrizeValue": 1543510,
+        "evPerTicket": 7.2161,
+        "roi": 0.7216,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1143",
+      "name": "$1,000,000 Cashword",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 488289,
+          "remaining": 486377
+        },
+        {
+          "amount": 250,
+          "originalCount": 20401,
+          "remaining": 20306
+        },
+        {
+          "amount": 50,
+          "originalCount": 89450,
+          "remaining": 89078
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 6
+        },
+        {
+          "amount": 25,
+          "originalCount": 488289,
+          "remaining": 486364
+        },
+        {
+          "amount": 40000,
+          "originalCount": 4,
+          "remaining": 4
+        },
+        {
+          "amount": 5000,
+          "originalCount": 20,
+          "remaining": 20
+        },
+        {
+          "amount": 500,
+          "originalCount": 6655,
+          "remaining": 6630
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 8
+        },
+        {
+          "amount": 100,
+          "originalCount": 41180,
+          "remaining": 41004
+        },
+        {
+          "amount": 300,
+          "originalCount": 19350,
+          "remaining": 19261
+        },
+        {
+          "amount": 750,
+          "originalCount": 1022,
+          "remaining": 1017
+        },
+        {
+          "amount": 400,
+          "originalCount": 11165,
+          "remaining": 11113
+        },
+        {
+          "amount": 1000,
+          "originalCount": 120,
+          "remaining": 120
+        },
+        {
+          "amount": 150,
+          "originalCount": 30592,
+          "remaining": 30468
+        },
+        {
+          "amount": 40,
+          "originalCount": 81460,
+          "remaining": 81136
+        }
+      ],
+      "overallOdds": 3.18,
+      "computed": {
+        "originalTickets": 4064075,
+        "fractionRemaining": 0.996,
+        "ticketsRemaining": 4047860,
+        "remainingPrizeValue": 58394330,
+        "evPerTicket": 14.426,
+        "roi": 0.7213,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1032",
+      "name": "$1,000,000 Cash Payout",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 161370,
+          "remaining": 40582
+        },
+        {
+          "amount": 20,
+          "originalCount": 645480,
+          "remaining": 166027
+        },
+        {
+          "amount": 1000,
+          "originalCount": 52,
+          "remaining": 16
+        },
+        {
+          "amount": 500,
+          "originalCount": 14330,
+          "remaining": 3582
+        },
+        {
+          "amount": 50,
+          "originalCount": 161370,
+          "remaining": 40836
+        },
+        {
+          "amount": 40000,
+          "originalCount": 4,
+          "remaining": 2
+        },
+        {
+          "amount": 10000,
+          "originalCount": 18,
+          "remaining": 3
+        },
+        {
+          "amount": 30,
+          "originalCount": 322740,
+          "remaining": 82443
+        },
+        {
+          "amount": 250,
+          "originalCount": 16187,
+          "remaining": 4087
+        }
+      ],
+      "overallOdds": 3.05,
+      "computed": {
+        "originalTickets": 4030731,
+        "fractionRemaining": 0.2554,
+        "ticketsRemaining": 1029613,
+        "remainingPrizeValue": 14832580,
+        "evPerTicket": 14.406,
+        "roi": 0.7203,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1102",
+      "name": "Ultimate Triple 777",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 85,
+          "remaining": 41
+        },
+        {
+          "amount": 50,
+          "originalCount": 133735,
+          "remaining": 62808
+        },
+        {
+          "amount": 40000,
+          "originalCount": 3,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "originalCount": 5362,
+          "remaining": 2520
+        },
+        {
+          "amount": 30,
+          "originalCount": 534775,
+          "remaining": 252053
+        },
+        {
+          "amount": 10000,
+          "originalCount": 45,
+          "remaining": 24
+        },
+        {
+          "amount": 100,
+          "originalCount": 122977,
+          "remaining": 57724
+        }
+      ],
+      "overallOdds": 3.36,
+      "computed": {
+        "originalTickets": 2677860,
+        "fractionRemaining": 0.4707,
+        "ticketsRemaining": 1260578,
+        "remainingPrizeValue": 18095390,
+        "evPerTicket": 14.3548,
+        "roi": 0.7177,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1106",
+      "name": "Holiday Cash",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 1389166,
+          "remaining": 758558
+        },
+        {
+          "amount": 20,
+          "originalCount": 73114,
+          "remaining": 35840
+        },
+        {
+          "amount": 500,
+          "originalCount": 742,
+          "remaining": 299
+        },
+        {
+          "amount": 50,
+          "originalCount": 7314,
+          "remaining": 3441
+        },
+        {
+          "amount": 5,
+          "originalCount": 584912,
+          "remaining": 307363
+        },
+        {
+          "amount": 10,
+          "originalCount": 146228,
+          "remaining": 74246
+        },
+        {
+          "amount": 1,
+          "originalCount": 1462280,
+          "remaining": 816965
+        },
+        {
+          "amount": 100,
+          "originalCount": 1470,
+          "remaining": 622
+        }
+      ],
+      "overallOdds": 3.99,
+      "computed": {
+        "originalTickets": 14624252,
+        "fractionRemaining": 0.5449,
+        "ticketsRemaining": 7969363,
+        "remainingPrizeValue": 5713906,
+        "evPerTicket": 0.717,
+        "roi": 0.717,
+        "topPrizesRemaining": 299,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1110",
+      "name": "$1,000,000 Merry Multiplier",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 250,
+          "originalCount": 15368,
+          "remaining": 5256
+        },
+        {
+          "amount": 1000,
+          "originalCount": 3640,
+          "remaining": 1336
+        },
+        {
+          "amount": 100,
+          "originalCount": 91228,
+          "remaining": 31292
+        },
+        {
+          "amount": 500,
+          "originalCount": 6263,
+          "remaining": 2171
+        },
+        {
+          "amount": 50,
+          "originalCount": 106596,
+          "remaining": 37103
+        },
+        {
+          "amount": 25,
+          "originalCount": 257351,
+          "remaining": 91045
+        },
+        {
+          "amount": 10000,
+          "originalCount": 18,
+          "remaining": 6
+        },
+        {
+          "amount": 20,
+          "originalCount": 319788,
+          "remaining": 113702
+        },
+        {
+          "amount": 40000,
+          "originalCount": 3,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.33,
+      "computed": {
+        "originalTickets": 2664849,
+        "fractionRemaining": 0.3523,
+        "ticketsRemaining": 938770,
+        "remainingPrizeValue": 13410015,
+        "evPerTicket": 14.2847,
+        "roi": 0.7142,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1051",
+      "name": "$2,000,000 Cashword",
+      "price": 30,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 30,
+          "originalCount": 493266,
+          "remaining": 43684
+        },
+        {
+          "amount": 100,
+          "originalCount": 90531,
+          "remaining": 6013
+        },
+        {
+          "amount": 5000,
+          "originalCount": 40,
+          "remaining": 5
+        },
+        {
+          "amount": 250,
+          "originalCount": 41096,
+          "remaining": 2665
+        },
+        {
+          "amount": 500,
+          "originalCount": 2097,
+          "remaining": 146
+        },
+        {
+          "amount": 100000,
+          "originalCount": 14,
+          "remaining": 2
+        },
+        {
+          "amount": 150,
+          "originalCount": 82130,
+          "remaining": 5277
+        },
+        {
+          "amount": 50,
+          "originalCount": 287598,
+          "remaining": 19700
+        },
+        {
+          "amount": 300,
+          "originalCount": 14436,
+          "remaining": 949
+        },
+        {
+          "amount": 750,
+          "originalCount": 827,
+          "remaining": 63
+        },
+        {
+          "amount": 10000,
+          "originalCount": 18,
+          "remaining": 1
+        },
+        {
+          "amount": 80,
+          "originalCount": 156183,
+          "remaining": 10439
+        },
+        {
+          "amount": 80000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 400,
+          "originalCount": 5128,
+          "remaining": 372
+        },
+        {
+          "amount": 200,
+          "originalCount": 47408,
+          "remaining": 3057
+        },
+        {
+          "amount": 1000,
+          "originalCount": 280,
+          "remaining": 19
+        },
+        {
+          "amount": 50000,
+          "originalCount": 14,
+          "remaining": 1
+        }
+      ],
+      "overallOdds": 3.37,
+      "computed": {
+        "originalTickets": 4115006,
+        "fractionRemaining": 0.0757,
+        "ticketsRemaining": 311364,
+        "remainingPrizeValue": 6658890,
+        "evPerTicket": 21.3862,
+        "roi": 0.7129,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1087",
+      "name": "$25, $50 or $250",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 250,
+          "originalCount": 3719,
+          "remaining": 135
+        },
+        {
+          "amount": 25,
+          "originalCount": 614575,
+          "remaining": 28893
+        },
+        {
+          "amount": 50,
+          "originalCount": 122915,
+          "remaining": 4907
+        }
+      ],
+      "overallOdds": 8.29,
+      "computed": {
+        "originalTickets": 6144623,
+        "fractionRemaining": 0.0458,
+        "ticketsRemaining": 281321,
+        "remainingPrizeValue": 1001425,
+        "evPerTicket": 3.5597,
+        "roi": 0.7119,
+        "topPrizesRemaining": 135,
+        "topPrizeAmount": 250
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1115",
+      "name": "$500,000 Winter Jackpot (Gigantix)",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 17333,
+          "remaining": 12211
+        },
+        {
+          "amount": 10,
+          "originalCount": 197264,
+          "remaining": 143536
+        },
+        {
+          "amount": 1000,
+          "originalCount": 16,
+          "remaining": 12
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 10000,
+          "originalCount": 6,
+          "remaining": 5
+        },
+        {
+          "amount": 500,
+          "originalCount": 4960,
+          "remaining": 3432
+        },
+        {
+          "amount": 25,
+          "originalCount": 49316,
+          "remaining": 35328
+        },
+        {
+          "amount": 500000,
+          "originalCount": 3,
+          "remaining": 2
+        },
+        {
+          "amount": 5000,
+          "originalCount": 10,
+          "remaining": 7
+        },
+        {
+          "amount": 20,
+          "originalCount": 98632,
+          "remaining": 70782
+        },
+        {
+          "amount": 100,
+          "originalCount": 3712,
+          "remaining": 2637
+        }
+      ],
+      "overallOdds": 3.99,
+      "computed": {
+        "originalTickets": 1481319,
+        "fractionRemaining": 0.7217,
+        "ticketsRemaining": 1069140,
+        "remainingPrizeValue": 7571450,
+        "evPerTicket": 7.0818,
+        "roi": 0.7082,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "696",
+      "name": "Monopoly 200X",
+      "price": 30,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 2879958,
+          "remaining": 414871
+        },
+        {
+          "amount": 100,
+          "originalCount": 629993,
+          "remaining": 89716
+        },
+        {
+          "amount": 500,
+          "originalCount": 50400,
+          "remaining": 7150
+        },
+        {
+          "amount": 1000,
+          "originalCount": 16800,
+          "remaining": 2359
+        },
+        {
+          "amount": 10000,
+          "originalCount": 168,
+          "remaining": 22
+        },
+        {
+          "amount": 50000,
+          "originalCount": 36,
+          "remaining": 6
+        },
+        {
+          "amount": 200000,
+          "originalCount": 10,
+          "remaining": 2
+        }
+      ],
+      "overallOdds": 3.35,
+      "computed": {
+        "originalTickets": 11984173,
+        "fractionRemaining": 0.1437,
+        "ticketsRemaining": 1722322,
+        "remainingPrizeValue": 36569150,
+        "evPerTicket": 21.2325,
+        "roi": 0.7077,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 200000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1072",
+      "name": "Set For Life",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10000,
+          "originalCount": 14,
+          "remaining": 1
+        },
+        {
+          "amount": 1000,
+          "originalCount": 120,
+          "remaining": 10
+        },
+        {
+          "amount": 50,
+          "originalCount": 61343,
+          "remaining": 6687
+        },
+        {
+          "amount": 50000,
+          "originalCount": 8,
+          "remaining": 2
+        },
+        {
+          "amount": 120000,
+          "originalCount": 2,
+          "remaining": 1
+        },
+        {
+          "amount": 25,
+          "originalCount": 245212,
+          "remaining": 27388
+        },
+        {
+          "amount": 100,
+          "originalCount": 30751,
+          "remaining": 3250
+        },
+        {
+          "amount": 500,
+          "originalCount": 4577,
+          "remaining": 502
+        },
+        {
+          "amount": 20,
+          "originalCount": 1348666,
+          "remaining": 152538
+        }
+      ],
+      "overallOdds": 3.63,
+      "computed": {
+        "originalTickets": 6137216,
+        "fractionRemaining": 0.1126,
+        "ticketsRemaining": 691076,
+        "remainingPrizeValue": 4885810,
+        "evPerTicket": 7.0699,
+        "roi": 0.707,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 120000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1096",
+      "name": "5 Times Lucky",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 250000,
+          "originalCount": 4,
+          "remaining": 2
+        },
+        {
+          "amount": 500,
+          "originalCount": 171,
+          "remaining": 57
+        },
+        {
+          "amount": 100,
+          "originalCount": 2527,
+          "remaining": 822
+        },
+        {
+          "amount": 5000,
+          "originalCount": 16,
+          "remaining": 5
+        },
+        {
+          "amount": 5,
+          "originalCount": 609558,
+          "remaining": 205452
+        },
+        {
+          "amount": 10000,
+          "originalCount": 5,
+          "remaining": 1
+        },
+        {
+          "amount": 25,
+          "originalCount": 203186,
+          "remaining": 65629
+        },
+        {
+          "amount": 50,
+          "originalCount": 101593,
+          "remaining": 32555
+        },
+        {
+          "amount": 1000,
+          "originalCount": 30,
+          "remaining": 9
+        },
+        {
+          "amount": 10,
+          "originalCount": 304779,
+          "remaining": 100457
+        }
+      ],
+      "overallOdds": 4.16,
+      "computed": {
+        "originalTickets": 5082975,
+        "fractionRemaining": 0.3315,
+        "ticketsRemaining": 1684754,
+        "remainingPrizeValue": 5955005,
+        "evPerTicket": 3.5346,
+        "roi": 0.7069,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1089",
+      "name": "Bonus Cash Wheel",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 617475,
+          "remaining": 342409
+        },
+        {
+          "amount": 150000,
+          "originalCount": 4,
+          "remaining": 3
+        },
+        {
+          "amount": 20,
+          "originalCount": 123495,
+          "remaining": 67627
+        },
+        {
+          "amount": 100,
+          "originalCount": 8980,
+          "remaining": 4851
+        },
+        {
+          "amount": 5000,
+          "originalCount": 14,
+          "remaining": 9
+        },
+        {
+          "amount": 15,
+          "originalCount": 246990,
+          "remaining": 135198
+        },
+        {
+          "amount": 500,
+          "originalCount": 1247,
+          "remaining": 671
+        },
+        {
+          "amount": 50,
+          "originalCount": 129705,
+          "remaining": 70466
+        },
+        {
+          "amount": 1000,
+          "originalCount": 28,
+          "remaining": 17
+        },
+        {
+          "amount": 10,
+          "originalCount": 370485,
+          "remaining": 204312
+        }
+      ],
+      "overallOdds": 4.12,
+      "computed": {
+        "originalTickets": 6173503,
+        "fractionRemaining": 0.551,
+        "ticketsRemaining": 3401320,
+        "remainingPrizeValue": 11991575,
+        "evPerTicket": 3.5256,
+        "roi": 0.7051,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 150000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1036",
+      "name": "White Diamonds",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 300000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 2000,
+          "originalCount": 60,
+          "remaining": 6
+        },
+        {
+          "amount": 50000,
+          "originalCount": 8,
+          "remaining": 1
+        },
+        {
+          "amount": 10000,
+          "originalCount": 12,
+          "remaining": 1
+        },
+        {
+          "amount": 100,
+          "originalCount": 56688,
+          "remaining": 5627
+        },
+        {
+          "amount": 50,
+          "originalCount": 118814,
+          "remaining": 11936
+        },
+        {
+          "amount": 500,
+          "originalCount": 2572,
+          "remaining": 251
+        },
+        {
+          "amount": 25,
+          "originalCount": 181427,
+          "remaining": 18418
+        },
+        {
+          "amount": 20,
+          "originalCount": 932463,
+          "remaining": 96193
+        }
+      ],
+      "overallOdds": 4.01,
+      "computed": {
+        "originalTickets": 5181112,
+        "fractionRemaining": 0.1025,
+        "ticketsRemaining": 531056,
+        "remainingPrizeValue": 3741310,
+        "evPerTicket": 7.045,
+        "roi": 0.7045,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1050",
+      "name": "$25, $50 or $250",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 119759,
+          "remaining": 3190
+        },
+        {
+          "amount": 250,
+          "originalCount": 3586,
+          "remaining": 78
+        },
+        {
+          "amount": 25,
+          "originalCount": 598795,
+          "remaining": 20203
+        }
+      ],
+      "overallOdds": 8.29,
+      "computed": {
+        "originalTickets": 5986541,
+        "fractionRemaining": 0.0325,
+        "ticketsRemaining": 194575,
+        "remainingPrizeValue": 684075,
+        "evPerTicket": 3.5157,
+        "roi": 0.7031,
+        "topPrizesRemaining": 78,
+        "topPrizeAmount": 250
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1008",
+      "name": "VIP Millions",
+      "price": 50,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 12600,
+          "remaining": 967
+        },
+        {
+          "amount": 20000,
+          "originalCount": 504,
+          "remaining": 29
+        },
+        {
+          "amount": 500,
+          "originalCount": 64671,
+          "remaining": 4587
+        },
+        {
+          "amount": 40000,
+          "originalCount": 50,
+          "remaining": 4
+        },
+        {
+          "amount": 100,
+          "originalCount": 1198680,
+          "remaining": 86699
+        },
+        {
+          "amount": 5000,
+          "originalCount": 1008,
+          "remaining": 64
+        },
+        {
+          "amount": 50000,
+          "originalCount": 30,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 4.02,
+      "computed": {
+        "originalTickets": 5135723,
+        "fractionRemaining": 0.0723,
+        "ticketsRemaining": 371247,
+        "remainingPrizeValue": 12990400,
+        "evPerTicket": 34.9913,
+        "roi": 0.6998,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "847",
+      "name": "Bingo 50X",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 200,
+          "originalCount": 2822,
+          "remaining": 221
+        },
+        {
+          "amount": 20,
+          "originalCount": 615345,
+          "remaining": 54490
+        },
+        {
+          "amount": 50,
+          "originalCount": 126774,
+          "remaining": 9778
+        },
+        {
+          "amount": 30,
+          "originalCount": 160079,
+          "remaining": 12130
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 10000,
+          "originalCount": 32,
+          "remaining": 4
+        },
+        {
+          "amount": 50000,
+          "originalCount": 18,
+          "remaining": 2
+        },
+        {
+          "amount": 75,
+          "originalCount": 12126,
+          "remaining": 922
+        },
+        {
+          "amount": 500,
+          "originalCount": 869,
+          "remaining": 59
+        },
+        {
+          "amount": 1500,
+          "originalCount": 60,
+          "remaining": 9
+        },
+        {
+          "amount": 100,
+          "originalCount": 9833,
+          "remaining": 796
+        },
+        {
+          "amount": 100000,
+          "originalCount": 14,
+          "remaining": 2
+        },
+        {
+          "amount": 40,
+          "originalCount": 129243,
+          "remaining": 9838
+        },
+        {
+          "amount": 10,
+          "originalCount": 861636,
+          "remaining": 76268
+        }
+      ],
+      "overallOdds": 3.21,
+      "computed": {
+        "originalTickets": 6159525,
+        "fractionRemaining": 0.0857,
+        "ticketsRemaining": 528106,
+        "remainingPrizeValue": 3674750,
+        "evPerTicket": 6.9584,
+        "roi": 0.6958,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1038",
+      "name": "Bingo Times 25",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 50,
+          "originalCount": 31041,
+          "remaining": 22293
+        },
+        {
+          "amount": 250,
+          "originalCount": 718,
+          "remaining": 502
+        },
+        {
+          "amount": 20,
+          "originalCount": 243600,
+          "remaining": 176383
+        },
+        {
+          "amount": 5,
+          "originalCount": 852600,
+          "remaining": 626960
+        },
+        {
+          "amount": 30,
+          "originalCount": 60784,
+          "remaining": 42395
+        },
+        {
+          "amount": 10000,
+          "originalCount": 12,
+          "remaining": 8
+        },
+        {
+          "amount": 500,
+          "originalCount": 488,
+          "remaining": 345
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 5
+        },
+        {
+          "amount": 75,
+          "originalCount": 6061,
+          "remaining": 4281
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 4
+        },
+        {
+          "amount": 1500,
+          "originalCount": 12,
+          "remaining": 10
+        },
+        {
+          "amount": 40,
+          "originalCount": 44426,
+          "remaining": 30871
+        },
+        {
+          "amount": 100,
+          "originalCount": 2742,
+          "remaining": 1971
+        },
+        {
+          "amount": 10,
+          "originalCount": 487200,
+          "remaining": 354841
+        }
+      ],
+      "overallOdds": 3.52,
+      "computed": {
+        "originalTickets": 6088530,
+        "fractionRemaining": 0.729,
+        "ticketsRemaining": 4438259,
+        "remainingPrizeValue": 15393385,
+        "evPerTicket": 3.4683,
+        "roi": 0.6937,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1114",
+      "name": "The Wizard of Oz",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 12869,
+          "remaining": 8585
+        },
+        {
+          "amount": 20,
+          "originalCount": 205470,
+          "remaining": 139355
+        },
+        {
+          "amount": 1000,
+          "originalCount": 90,
+          "remaining": 55
+        },
+        {
+          "amount": 500,
+          "originalCount": 1529,
+          "remaining": 995
+        },
+        {
+          "amount": 5,
+          "originalCount": 616410,
+          "remaining": 423938
+        },
+        {
+          "amount": 5000,
+          "originalCount": 40,
+          "remaining": 26
+        },
+        {
+          "amount": 10,
+          "originalCount": 308205,
+          "remaining": 210061
+        },
+        {
+          "amount": 50,
+          "originalCount": 32199,
+          "remaining": 21585
+        },
+        {
+          "amount": 250000,
+          "originalCount": 6,
+          "remaining": 5
+        },
+        {
+          "amount": 40,
+          "originalCount": 38542,
+          "remaining": 25788
+        },
+        {
+          "amount": 200,
+          "originalCount": 2056,
+          "remaining": 1316
+        }
+      ],
+      "overallOdds": 4.22,
+      "computed": {
+        "originalTickets": 5137496,
+        "fractionRemaining": 0.6832,
+        "ticketsRemaining": 3509812,
+        "remainingPrizeValue": 12172370,
+        "evPerTicket": 3.4681,
+        "roi": 0.6936,
+        "topPrizesRemaining": 5,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1073",
+      "name": "Set For Life",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 15000,
+          "originalCount": 6,
+          "remaining": 1
+        },
+        {
+          "amount": 40,
+          "originalCount": 182002,
+          "remaining": 22922
+        },
+        {
+          "amount": 500,
+          "originalCount": 3579,
+          "remaining": 436
+        },
+        {
+          "amount": 50,
+          "originalCount": 121258,
+          "remaining": 15139
+        },
+        {
+          "amount": 250000,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 30,
+          "originalCount": 606290,
+          "remaining": 77657
+        },
+        {
+          "amount": 1000,
+          "originalCount": 100,
+          "remaining": 13
+        },
+        {
+          "amount": 100,
+          "originalCount": 30279,
+          "remaining": 3717
+        },
+        {
+          "amount": 250,
+          "originalCount": 6093,
+          "remaining": 769
+        }
+      ],
+      "overallOdds": 3.19,
+      "computed": {
+        "originalTickets": 3029272,
+        "fractionRemaining": 0.1271,
+        "ticketsRemaining": 384893,
+        "remainingPrizeValue": 5313490,
+        "evPerTicket": 13.8051,
+        "roi": 0.6903,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1023",
+      "name": "Casino Nights",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 400324,
+          "remaining": 50878
+        },
+        {
+          "amount": 100,
+          "originalCount": 61012,
+          "remaining": 7421
+        },
+        {
+          "amount": 5000,
+          "originalCount": 225,
+          "remaining": 27
+        },
+        {
+          "amount": 50,
+          "originalCount": 172610,
+          "remaining": 21261
+        },
+        {
+          "amount": 40000,
+          "originalCount": 3,
+          "remaining": 1
+        },
+        {
+          "amount": 20000,
+          "originalCount": 8,
+          "remaining": 1
+        },
+        {
+          "amount": 1000,
+          "originalCount": 300,
+          "remaining": 38
+        },
+        {
+          "amount": 10000,
+          "originalCount": 27,
+          "remaining": 5
+        },
+        {
+          "amount": 10,
+          "originalCount": 500405,
+          "remaining": 65925
+        },
+        {
+          "amount": 500,
+          "originalCount": 2009,
+          "remaining": 241
+        },
+        {
+          "amount": 25,
+          "originalCount": 164948,
+          "remaining": 20931
+        }
+      ],
+      "overallOdds": 3.84,
+      "computed": {
+        "originalTickets": 4999185,
+        "fractionRemaining": 0.1281,
+        "ticketsRemaining": 640239,
+        "remainingPrizeValue": 4408735,
+        "evPerTicket": 6.8861,
+        "roi": 0.6886,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1124",
+      "name": "Spectacular Riches",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 500,
+          "originalCount": 1059,
+          "remaining": 197
+        },
+        {
+          "amount": 80000,
+          "originalCount": 2,
+          "remaining": 2
+        },
+        {
+          "amount": 250,
+          "originalCount": 3516,
+          "remaining": 705
+        },
+        {
+          "amount": 100,
+          "originalCount": 56977,
+          "remaining": 11436
+        },
+        {
+          "amount": 10000,
+          "originalCount": 6,
+          "remaining": 2
+        },
+        {
+          "amount": 30,
+          "originalCount": 284885,
+          "remaining": 58072
+        },
+        {
+          "amount": 1000,
+          "originalCount": 16,
+          "remaining": 4
+        },
+        {
+          "amount": 50,
+          "originalCount": 63373,
+          "remaining": 12903
+        }
+      ],
+      "overallOdds": 3.48,
+      "computed": {
+        "originalTickets": 1426222,
+        "fractionRemaining": 0.2033,
+        "ticketsRemaining": 289957,
+        "remainingPrizeValue": 3989660,
+        "evPerTicket": 13.7595,
+        "roi": 0.688,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 80000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1091",
+      "name": "Millionaire Blowout",
+      "price": 50,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 200,
+          "originalCount": 57983,
+          "remaining": 45389
+        },
+        {
+          "amount": 5000,
+          "originalCount": 126,
+          "remaining": 98
+        },
+        {
+          "amount": 100,
+          "originalCount": 431933,
+          "remaining": 338303
+        },
+        {
+          "amount": 500,
+          "originalCount": 17314,
+          "remaining": 13562
+        },
+        {
+          "amount": 75,
+          "originalCount": 1381632,
+          "remaining": 1082387
+        },
+        {
+          "amount": 25000,
+          "originalCount": 50,
+          "remaining": 41
+        },
+        {
+          "amount": 40000,
+          "originalCount": 60,
+          "remaining": 48
+        },
+        {
+          "amount": 1000,
+          "originalCount": 6300,
+          "remaining": 4948
+        }
+      ],
+      "overallOdds": 2.73,
+      "computed": {
+        "originalTickets": 5174437,
+        "fractionRemaining": 0.7834,
+        "ticketsRemaining": 4053439,
+        "remainingPrizeValue": 139251125,
+        "evPerTicket": 34.3538,
+        "roi": 0.6871,
+        "topPrizesRemaining": 48,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1108",
+      "name": "Holiday Lucky Times 10",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 15999,
+          "remaining": 5888
+        },
+        {
+          "amount": 20,
+          "originalCount": 301008,
+          "remaining": 119081
+        },
+        {
+          "amount": 1000,
+          "originalCount": 370,
+          "remaining": 131
+        },
+        {
+          "amount": 10000,
+          "originalCount": 28,
+          "remaining": 9
+        },
+        {
+          "amount": 10,
+          "originalCount": 526767,
+          "remaining": 214489
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 2
+        },
+        {
+          "amount": 50,
+          "originalCount": 54673,
+          "remaining": 20877
+        },
+        {
+          "amount": 500,
+          "originalCount": 1703,
+          "remaining": 614
+        },
+        {
+          "amount": 25,
+          "originalCount": 150504,
+          "remaining": 58644
+        },
+        {
+          "amount": 5,
+          "originalCount": 1053522,
+          "remaining": 439456
+        }
+      ],
+      "overallOdds": 3.58,
+      "computed": {
+        "originalTickets": 7534396,
+        "fractionRemaining": 0.4082,
+        "ticketsRemaining": 3075904,
+        "remainingPrizeValue": 10550540,
+        "evPerTicket": 3.4301,
+        "roi": 0.686,
+        "topPrizesRemaining": 2,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1043",
+      "name": "Ohio Millionaire's Club",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 40000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 40,
+          "originalCount": 640992,
+          "remaining": 110765
+        },
+        {
+          "amount": 50,
+          "originalCount": 106832,
+          "remaining": 18276
+        },
+        {
+          "amount": 10000,
+          "originalCount": 10,
+          "remaining": 1
+        },
+        {
+          "amount": 100,
+          "originalCount": 45382,
+          "remaining": 7678
+        },
+        {
+          "amount": 1000,
+          "originalCount": 14,
+          "remaining": 5
+        },
+        {
+          "amount": 500,
+          "originalCount": 1348,
+          "remaining": 235
+        }
+      ],
+      "overallOdds": 3.36,
+      "computed": {
+        "originalTickets": 2669802,
+        "fractionRemaining": 0.1724,
+        "ticketsRemaining": 460186,
+        "remainingPrizeValue": 6244700,
+        "evPerTicket": 13.5699,
+        "roi": 0.6785,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1086",
+      "name": "Special Edition Cashword",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5000,
+          "originalCount": 10,
+          "remaining": 6
+        },
+        {
+          "amount": 100,
+          "originalCount": 14184,
+          "remaining": 10869
+        },
+        {
+          "amount": 10,
+          "originalCount": 813979,
+          "remaining": 639047
+        },
+        {
+          "amount": 30,
+          "originalCount": 71292,
+          "remaining": 54475
+        },
+        {
+          "amount": 5,
+          "originalCount": 1017216,
+          "remaining": 836745
+        },
+        {
+          "amount": 25,
+          "originalCount": 203457,
+          "remaining": 156478
+        },
+        {
+          "amount": 1000,
+          "originalCount": 50,
+          "remaining": 37
+        },
+        {
+          "amount": 50,
+          "originalCount": 45753,
+          "remaining": 34897
+        },
+        {
+          "amount": 40,
+          "originalCount": 50908,
+          "remaining": 38643
+        },
+        {
+          "amount": 20,
+          "originalCount": 254263,
+          "remaining": 194998
+        },
+        {
+          "amount": 300000,
+          "originalCount": 6,
+          "remaining": 4
+        },
+        {
+          "amount": 500,
+          "originalCount": 4087,
+          "remaining": 3114
+        }
+      ],
+      "overallOdds": 4.11,
+      "computed": {
+        "originalTickets": 10173093,
+        "fractionRemaining": 0.7956,
+        "ticketsRemaining": 8093877,
+        "remainingPrizeValue": 27221825,
+        "evPerTicket": 3.3633,
+        "roi": 0.6727,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1066",
+      "name": "Lucky No. 7",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 21030,
+          "remaining": 1019
+        },
+        {
+          "amount": 1000,
+          "originalCount": 325,
+          "remaining": 17
+        },
+        {
+          "amount": 200,
+          "originalCount": 4947,
+          "remaining": 231
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 20,
+          "originalCount": 394700,
+          "remaining": 20009
+        },
+        {
+          "amount": 40,
+          "originalCount": 197350,
+          "remaining": 9519
+        },
+        {
+          "amount": 700,
+          "originalCount": 1237,
+          "remaining": 59
+        },
+        {
+          "amount": 30,
+          "originalCount": 281805,
+          "remaining": 13716
+        },
+        {
+          "amount": 10,
+          "originalCount": 493375,
+          "remaining": 26943
+        },
+        {
+          "amount": 2000,
+          "originalCount": 250,
+          "remaining": 14
+        }
+      ],
+      "overallOdds": 3.54,
+      "computed": {
+        "originalTickets": 4938381,
+        "fractionRemaining": 0.0513,
+        "ticketsRemaining": 253206,
+        "remainingPrizeValue": 1696250,
+        "evPerTicket": 6.6991,
+        "roi": 0.6699,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1142",
+      "name": "Bingo Multiplier",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 500,
+          "originalCount": 341,
+          "remaining": 336
+        },
+        {
+          "amount": 10000,
+          "originalCount": 20,
+          "remaining": 20
+        },
+        {
+          "amount": 50,
+          "originalCount": 12323,
+          "remaining": 12083
+        },
+        {
+          "amount": 10,
+          "originalCount": 61657,
+          "remaining": 60358
+        },
+        {
+          "amount": 4,
+          "originalCount": 246759,
+          "remaining": 241763
+        },
+        {
+          "amount": 100,
+          "originalCount": 6775,
+          "remaining": 6608
+        },
+        {
+          "amount": 5,
+          "originalCount": 123350,
+          "remaining": 120783
+        },
+        {
+          "amount": 20,
+          "originalCount": 30817,
+          "remaining": 30151
+        },
+        {
+          "amount": 2,
+          "originalCount": 555075,
+          "remaining": 544137
+        },
+        {
+          "amount": 3,
+          "originalCount": 308493,
+          "remaining": 302474
+        },
+        {
+          "amount": 9,
+          "originalCount": 61675,
+          "remaining": 60423
+        },
+        {
+          "amount": 1000,
+          "originalCount": 72,
+          "remaining": 69
+        },
+        {
+          "amount": 5000,
+          "originalCount": 24,
+          "remaining": 23
+        },
+        {
+          "amount": 25,
+          "originalCount": 30890,
+          "remaining": 30235
+        },
+        {
+          "amount": 200,
+          "originalCount": 1051,
+          "remaining": 1023
+        }
+      ],
+      "overallOdds": 4.29,
+      "computed": {
+        "originalTickets": 6174691,
+        "fractionRemaining": 0.98,
+        "ticketsRemaining": 6050985,
+        "remainingPrizeValue": 8094495,
+        "evPerTicket": 1.3377,
+        "roi": 0.6689,
+        "topPrizesRemaining": 20,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1103",
+      "name": "$5, $20 or $100",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 5504,
+          "remaining": 3904
+        },
+        {
+          "amount": 5,
+          "originalCount": 1037289,
+          "remaining": 746367
+        },
+        {
+          "amount": 20,
+          "originalCount": 122034,
+          "remaining": 87200
+        }
+      ],
+      "overallOdds": 5.24,
+      "computed": {
+        "originalTickets": 6103693,
+        "fractionRemaining": 0.719,
+        "ticketsRemaining": 4388348,
+        "remainingPrizeValue": 5866235,
+        "evPerTicket": 1.3368,
+        "roi": 0.6684,
+        "topPrizesRemaining": 3904,
+        "topPrizeAmount": 100
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1125",
+      "name": "$1,000,000 Black Titanium",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 2500,
+          "originalCount": 24,
+          "remaining": 15
+        },
+        {
+          "amount": 40000,
+          "originalCount": 5,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 1946,
+          "remaining": 1034
+        },
+        {
+          "amount": 50,
+          "originalCount": 122494,
+          "remaining": 65726
+        },
+        {
+          "amount": 10000,
+          "originalCount": 22,
+          "remaining": 10
+        },
+        {
+          "amount": 250,
+          "originalCount": 13829,
+          "remaining": 7404
+        },
+        {
+          "amount": 100,
+          "originalCount": 61348,
+          "remaining": 32757
+        },
+        {
+          "amount": 15,
+          "originalCount": 490050,
+          "remaining": 265628
+        },
+        {
+          "amount": 10,
+          "originalCount": 612367,
+          "remaining": 333844
+        },
+        {
+          "amount": 25,
+          "originalCount": 122494,
+          "remaining": 66157
+        },
+        {
+          "amount": 20,
+          "originalCount": 306231,
+          "remaining": 165655
+        },
+        {
+          "amount": 1000,
+          "originalCount": 600,
+          "remaining": 325
+        },
+        {
+          "amount": 20000,
+          "originalCount": 38,
+          "remaining": 20
+        }
+      ],
+      "overallOdds": 3.54,
+      "computed": {
+        "originalTickets": 6129326,
+        "fractionRemaining": 0.5421,
+        "ticketsRemaining": 3322566,
+        "remainingPrizeValue": 22202385,
+        "evPerTicket": 6.6823,
+        "roi": 0.6682,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 40000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1065",
+      "name": "Jackpot Party",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 336163,
+          "remaining": 56001
+        },
+        {
+          "amount": 500,
+          "originalCount": 1354,
+          "remaining": 212
+        },
+        {
+          "amount": 5,
+          "originalCount": 672150,
+          "remaining": 119444
+        },
+        {
+          "amount": 5000,
+          "originalCount": 40,
+          "remaining": 6
+        },
+        {
+          "amount": 15000,
+          "originalCount": 18,
+          "remaining": 3
+        },
+        {
+          "amount": 50,
+          "originalCount": 33601,
+          "remaining": 5153
+        },
+        {
+          "amount": 1000,
+          "originalCount": 370,
+          "remaining": 61
+        },
+        {
+          "amount": 100,
+          "originalCount": 26887,
+          "remaining": 4228
+        },
+        {
+          "amount": 2000,
+          "originalCount": 110,
+          "remaining": 18
+        },
+        {
+          "amount": 250000,
+          "originalCount": 8,
+          "remaining": 1
+        },
+        {
+          "amount": 10,
+          "originalCount": 537544,
+          "remaining": 88856
+        }
+      ],
+      "overallOdds": 4.18,
+      "computed": {
+        "originalTickets": 6722464,
+        "fractionRemaining": 0.1704,
+        "ticketsRemaining": 1145249,
+        "remainingPrizeValue": 3814250,
+        "evPerTicket": 3.3305,
+        "roi": 0.6661,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 250000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1097",
+      "name": "Gold Rush",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20000,
+          "originalCount": 20,
+          "remaining": 1
+        },
+        {
+          "amount": 15,
+          "originalCount": 246688,
+          "remaining": 17927
+        },
+        {
+          "amount": 25,
+          "originalCount": 100130,
+          "remaining": 6896
+        },
+        {
+          "amount": 500,
+          "originalCount": 5110,
+          "remaining": 327
+        },
+        {
+          "amount": 10,
+          "originalCount": 246688,
+          "remaining": 18423
+        },
+        {
+          "amount": 20,
+          "originalCount": 123344,
+          "remaining": 8742
+        },
+        {
+          "amount": 10000,
+          "originalCount": 54,
+          "remaining": 6
+        },
+        {
+          "amount": 500000,
+          "originalCount": 3,
+          "remaining": 0
+        },
+        {
+          "amount": 50,
+          "originalCount": 61672,
+          "remaining": 4082
+        },
+        {
+          "amount": 100,
+          "originalCount": 30888,
+          "remaining": 2006
+        },
+        {
+          "amount": 1000,
+          "originalCount": 225,
+          "remaining": 17
+        }
+      ],
+      "overallOdds": 3.78,
+      "computed": {
+        "originalTickets": 3080027,
+        "fractionRemaining": 0.0717,
+        "ticketsRemaining": 220854,
+        "remainingPrizeValue": 1465575,
+        "evPerTicket": 6.6359,
+        "roi": 0.6636,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1099",
+      "name": "Lucky Streak",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 130,
+          "remaining": 59
+        },
+        {
+          "amount": 20,
+          "originalCount": 119829,
+          "remaining": 52494
+        },
+        {
+          "amount": 100,
+          "originalCount": 14069,
+          "remaining": 5888
+        },
+        {
+          "amount": 250,
+          "originalCount": 1458,
+          "remaining": 628
+        },
+        {
+          "amount": 25,
+          "originalCount": 119961,
+          "remaining": 51653
+        },
+        {
+          "amount": 10000,
+          "originalCount": 30,
+          "remaining": 13
+        },
+        {
+          "amount": 10,
+          "originalCount": 300212,
+          "remaining": 132612
+        },
+        {
+          "amount": 15,
+          "originalCount": 119961,
+          "remaining": 52332
+        },
+        {
+          "amount": 50,
+          "originalCount": 62539,
+          "remaining": 26479
+        },
+        {
+          "amount": 100000,
+          "originalCount": 6,
+          "remaining": 3
+        },
+        {
+          "amount": 500,
+          "originalCount": 1521,
+          "remaining": 656
+        },
+        {
+          "amount": 5,
+          "originalCount": 839636,
+          "remaining": 374855
+        }
+      ],
+      "overallOdds": 3.99,
+      "computed": {
+        "originalTickets": 6301614,
+        "fractionRemaining": 0.4417,
+        "ticketsRemaining": 2783711,
+        "remainingPrizeValue": 9213330,
+        "evPerTicket": 3.3097,
+        "roi": 0.6619,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 100000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1056",
+      "name": "$1,000,000 Cashword",
+      "price": 20,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 40,
+          "originalCount": 80095,
+          "remaining": 5269
+        },
+        {
+          "amount": 400,
+          "originalCount": 11079,
+          "remaining": 660
+        },
+        {
+          "amount": 20,
+          "originalCount": 480519,
+          "remaining": 40676
+        },
+        {
+          "amount": 50,
+          "originalCount": 88148,
+          "remaining": 6184
+        },
+        {
+          "amount": 5000,
+          "originalCount": 20,
+          "remaining": 2
+        },
+        {
+          "amount": 250,
+          "originalCount": 20109,
+          "remaining": 1234
+        },
+        {
+          "amount": 500,
+          "originalCount": 6471,
+          "remaining": 403
+        },
+        {
+          "amount": 40000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 25,
+          "originalCount": 480519,
+          "remaining": 31585
+        },
+        {
+          "amount": 300,
+          "originalCount": 18998,
+          "remaining": 1175
+        },
+        {
+          "amount": 750,
+          "originalCount": 1007,
+          "remaining": 69
+        },
+        {
+          "amount": 100,
+          "originalCount": 40523,
+          "remaining": 2511
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 0
+        },
+        {
+          "amount": 150,
+          "originalCount": 30005,
+          "remaining": 1874
+        },
+        {
+          "amount": 1000,
+          "originalCount": 120,
+          "remaining": 7
+        },
+        {
+          "amount": 50000,
+          "originalCount": 6,
+          "remaining": 0
+        }
+      ],
+      "overallOdds": 3.18,
+      "computed": {
+        "originalTickets": 3999267,
+        "fractionRemaining": 0.0729,
+        "ticketsRemaining": 291444,
+        "remainingPrizeValue": 3850555,
+        "evPerTicket": 13.212,
+        "roi": 0.6606,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 50000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1042",
+      "name": "Mystery Multiplier",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 30000,
+          "originalCount": 20,
+          "remaining": 4
+        },
+        {
+          "amount": 3000,
+          "originalCount": 66,
+          "remaining": 7
+        },
+        {
+          "amount": 300000,
+          "originalCount": 12,
+          "remaining": 0
+        },
+        {
+          "amount": 100,
+          "originalCount": 7493,
+          "remaining": 853
+        },
+        {
+          "amount": 20,
+          "originalCount": 299700,
+          "remaining": 36452
+        },
+        {
+          "amount": 1000,
+          "originalCount": 100,
+          "remaining": 10
+        },
+        {
+          "amount": 10,
+          "originalCount": 999000,
+          "remaining": 123675
+        },
+        {
+          "amount": 50,
+          "originalCount": 199800,
+          "remaining": 23228
+        },
+        {
+          "amount": 500,
+          "originalCount": 3728,
+          "remaining": 440
+        },
+        {
+          "amount": 25,
+          "originalCount": 124937,
+          "remaining": 14823
+        },
+        {
+          "amount": 15000,
+          "originalCount": 30,
+          "remaining": 5
+        }
+      ],
+      "overallOdds": 3.06,
+      "computed": {
+        "originalTickets": 5002751,
+        "fractionRemaining": 0.122,
+        "ticketsRemaining": 610461,
+        "remainingPrizeValue": 4029065,
+        "evPerTicket": 6.6,
+        "roi": 0.66,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 300000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1012",
+      "name": "Monopoly Bonus Spectacular 50X",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 1000,
+          "remaining": 58
+        },
+        {
+          "amount": 50,
+          "originalCount": 107910,
+          "remaining": 6853
+        },
+        {
+          "amount": 20,
+          "originalCount": 410972,
+          "remaining": 27924
+        },
+        {
+          "amount": 500,
+          "originalCount": 5179,
+          "remaining": 283
+        },
+        {
+          "amount": 150000,
+          "originalCount": 20,
+          "remaining": 2
+        },
+        {
+          "amount": 100,
+          "originalCount": 56615,
+          "remaining": 3517
+        },
+        {
+          "amount": 10000,
+          "originalCount": 28,
+          "remaining": 2
+        },
+        {
+          "amount": 500000,
+          "originalCount": 6,
+          "remaining": 0
+        },
+        {
+          "amount": 10,
+          "originalCount": 821944,
+          "remaining": 60669
+        }
+      ],
+      "overallOdds": 3.66,
+      "computed": {
+        "originalTickets": 5137447,
+        "fractionRemaining": 0.0707,
+        "ticketsRemaining": 363467,
+        "remainingPrizeValue": 2379020,
+        "evPerTicket": 6.5454,
+        "roi": 0.6545,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1029",
+      "name": "Lucky Gems Multiplier",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 20,
+          "remaining": 10
+        },
+        {
+          "amount": 150,
+          "originalCount": 1029,
+          "remaining": 591
+        },
+        {
+          "amount": 4,
+          "originalCount": 365535,
+          "remaining": 222187
+        },
+        {
+          "amount": 2,
+          "originalCount": 731226,
+          "remaining": 447031
+        },
+        {
+          "amount": 10,
+          "originalCount": 60929,
+          "remaining": 36336
+        },
+        {
+          "amount": 50,
+          "originalCount": 9666,
+          "remaining": 5741
+        },
+        {
+          "amount": 5,
+          "originalCount": 121858,
+          "remaining": 73194
+        },
+        {
+          "amount": 30,
+          "originalCount": 25412,
+          "remaining": 14773
+        },
+        {
+          "amount": 500,
+          "originalCount": 616,
+          "remaining": 358
+        },
+        {
+          "amount": 100,
+          "originalCount": 6069,
+          "remaining": 3592
+        },
+        {
+          "amount": 300,
+          "originalCount": 811,
+          "remaining": 478
+        },
+        {
+          "amount": 75,
+          "originalCount": 759,
+          "remaining": 454
+        },
+        {
+          "amount": 20,
+          "originalCount": 60929,
+          "remaining": 36292
+        },
+        {
+          "amount": 5000,
+          "originalCount": 10,
+          "remaining": 6
+        }
+      ],
+      "overallOdds": 4.4,
+      "computed": {
+        "originalTickets": 6093424,
+        "fractionRemaining": 0.6073,
+        "ticketsRemaining": 3700589,
+        "remainingPrizeValue": 4812520,
+        "evPerTicket": 1.3005,
+        "roi": 0.6502,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 5000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1053",
+      "name": "$500,000 Cashword",
+      "price": 10,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 30783,
+          "remaining": 1872
+        },
+        {
+          "amount": 1000,
+          "originalCount": 1535,
+          "remaining": 83
+        },
+        {
+          "amount": 30,
+          "originalCount": 81876,
+          "remaining": 5242
+        },
+        {
+          "amount": 200,
+          "originalCount": 10260,
+          "remaining": 611
+        },
+        {
+          "amount": 10000,
+          "originalCount": 60,
+          "remaining": 6
+        },
+        {
+          "amount": 50,
+          "originalCount": 81876,
+          "remaining": 4694
+        },
+        {
+          "amount": 500,
+          "originalCount": 2045,
+          "remaining": 107
+        },
+        {
+          "amount": 10,
+          "originalCount": 491232,
+          "remaining": 33797
+        },
+        {
+          "amount": 500000,
+          "originalCount": 4,
+          "remaining": 0
+        },
+        {
+          "amount": 20,
+          "originalCount": 409392,
+          "remaining": 31581
+        }
+      ],
+      "overallOdds": 3.69,
+      "computed": {
+        "originalTickets": 4092442,
+        "fractionRemaining": 0.0703,
+        "ticketsRemaining": 287794,
+        "remainingPrizeValue": 1867450,
+        "evPerTicket": 6.4888,
+        "roi": 0.6489,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 500000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1113",
+      "name": "2027 Multiplier",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 80,
+          "remaining": 57
+        },
+        {
+          "amount": 4,
+          "originalCount": 262793,
+          "remaining": 189060
+        },
+        {
+          "amount": 20,
+          "originalCount": 100114,
+          "remaining": 69412
+        },
+        {
+          "amount": 100,
+          "originalCount": 4262,
+          "remaining": 2860
+        },
+        {
+          "amount": 10,
+          "originalCount": 100114,
+          "remaining": 70307
+        },
+        {
+          "amount": 5,
+          "originalCount": 100114,
+          "remaining": 71311
+        },
+        {
+          "amount": 50,
+          "originalCount": 8119,
+          "remaining": 5577
+        },
+        {
+          "amount": 2,
+          "originalCount": 525611,
+          "remaining": 384414
+        },
+        {
+          "amount": 10000,
+          "originalCount": 9,
+          "remaining": 7
+        }
+      ],
+      "overallOdds": 4.55,
+      "computed": {
+        "originalTickets": 5010533,
+        "fractionRemaining": 0.7201,
+        "ticketsRemaining": 3608173,
+        "remainingPrizeValue": 4664783,
+        "evPerTicket": 1.2928,
+        "roi": 0.6464,
+        "topPrizesRemaining": 7,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1095",
+      "name": "Magic 8 Ball",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1000,
+          "originalCount": 12,
+          "remaining": 7
+        },
+        {
+          "amount": 50,
+          "originalCount": 5443,
+          "remaining": 2258
+        },
+        {
+          "amount": 5,
+          "originalCount": 145452,
+          "remaining": 62486
+        },
+        {
+          "amount": 500,
+          "originalCount": 316,
+          "remaining": 121
+        },
+        {
+          "amount": 4,
+          "originalCount": 291042,
+          "remaining": 124730
+        },
+        {
+          "amount": 20,
+          "originalCount": 97014,
+          "remaining": 40761
+        },
+        {
+          "amount": 100,
+          "originalCount": 640,
+          "remaining": 274
+        },
+        {
+          "amount": 2,
+          "originalCount": 388056,
+          "remaining": 175289
+        },
+        {
+          "amount": 10000,
+          "originalCount": 8,
+          "remaining": 3
+        },
+        {
+          "amount": 10,
+          "originalCount": 121302,
+          "remaining": 51698
+        }
+      ],
+      "overallOdds": 4.62,
+      "computed": {
+        "originalTickets": 4847697,
+        "fractionRemaining": 0.4361,
+        "ticketsRemaining": 2114237,
+        "remainingPrizeValue": 2731928,
+        "evPerTicket": 1.2922,
+        "roi": 0.6461,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1100",
+      "name": "$100 In A Flash",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 49616,
+          "remaining": 25339
+        },
+        {
+          "amount": 500,
+          "originalCount": 490,
+          "remaining": 243
+        },
+        {
+          "amount": 10000,
+          "originalCount": 10,
+          "remaining": 4
+        },
+        {
+          "amount": 2,
+          "originalCount": 645008,
+          "remaining": 346889
+        },
+        {
+          "amount": 3,
+          "originalCount": 198464,
+          "remaining": 105491
+        },
+        {
+          "amount": 100,
+          "originalCount": 19852,
+          "remaining": 10002
+        },
+        {
+          "amount": 10,
+          "originalCount": 49616,
+          "remaining": 25588
+        },
+        {
+          "amount": 50,
+          "originalCount": 6452,
+          "remaining": 3271
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 21
+        },
+        {
+          "amount": 5,
+          "originalCount": 99232,
+          "remaining": 51969
+        }
+      ],
+      "overallOdds": 4.64,
+      "computed": {
+        "originalTickets": 4959139,
+        "fractionRemaining": 0.5322,
+        "ticketsRemaining": 2639311,
+        "remainingPrizeValue": 3379006,
+        "evPerTicket": 1.2803,
+        "roi": 0.6401,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1040",
+      "name": "$5, $20 or $100",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 5485,
+          "remaining": 308
+        },
+        {
+          "amount": 5,
+          "originalCount": 1029996,
+          "remaining": 87255
+        },
+        {
+          "amount": 20,
+          "originalCount": 121176,
+          "remaining": 8468
+        }
+      ],
+      "overallOdds": 5.24,
+      "computed": {
+        "originalTickets": 6060883,
+        "fractionRemaining": 0.083,
+        "ticketsRemaining": 503202,
+        "remainingPrizeValue": 636435,
+        "evPerTicket": 1.2648,
+        "roi": 0.6324,
+        "topPrizesRemaining": 308,
+        "topPrizeAmount": 100
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1064",
+      "name": "Gnomebody is Luckier",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10000,
+          "originalCount": 5,
+          "remaining": 1
+        },
+        {
+          "amount": 5,
+          "originalCount": 183435,
+          "remaining": 42519
+        },
+        {
+          "amount": 500,
+          "originalCount": 203,
+          "remaining": 44
+        },
+        {
+          "amount": 4,
+          "originalCount": 305725,
+          "remaining": 72864
+        },
+        {
+          "amount": 20,
+          "originalCount": 61145,
+          "remaining": 13583
+        },
+        {
+          "amount": 5000,
+          "originalCount": 5,
+          "remaining": 3
+        },
+        {
+          "amount": 10,
+          "originalCount": 183435,
+          "remaining": 41395
+        },
+        {
+          "amount": 2,
+          "originalCount": 733740,
+          "remaining": 185491
+        },
+        {
+          "amount": 100,
+          "originalCount": 4089,
+          "remaining": 806
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 11
+        },
+        {
+          "amount": 50,
+          "originalCount": 16528,
+          "remaining": 3437
+        }
+      ],
+      "overallOdds": 4.11,
+      "computed": {
+        "originalTickets": 6117119,
+        "fractionRemaining": 0.242,
+        "ticketsRemaining": 1480233,
+        "remainingPrizeValue": 1871093,
+        "evPerTicket": 1.2641,
+        "roi": 0.632,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1080",
+      "name": "Bingo Multiplier",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 60251,
+          "remaining": 8773
+        },
+        {
+          "amount": 10000,
+          "originalCount": 20,
+          "remaining": 3
+        },
+        {
+          "amount": 5,
+          "originalCount": 120582,
+          "remaining": 18193
+        },
+        {
+          "amount": 100,
+          "originalCount": 6657,
+          "remaining": 929
+        },
+        {
+          "amount": 4,
+          "originalCount": 241207,
+          "remaining": 40470
+        },
+        {
+          "amount": 50,
+          "originalCount": 12094,
+          "remaining": 1966
+        },
+        {
+          "amount": 3,
+          "originalCount": 301541,
+          "remaining": 55158
+        },
+        {
+          "amount": 2,
+          "originalCount": 542619,
+          "remaining": 96907
+        },
+        {
+          "amount": 1000,
+          "originalCount": 72,
+          "remaining": 16
+        },
+        {
+          "amount": 9,
+          "originalCount": 60291,
+          "remaining": 9227
+        },
+        {
+          "amount": 5000,
+          "originalCount": 24,
+          "remaining": 3
+        },
+        {
+          "amount": 25,
+          "originalCount": 30170,
+          "remaining": 5118
+        },
+        {
+          "amount": 200,
+          "originalCount": 1018,
+          "remaining": 124
+        },
+        {
+          "amount": 500,
+          "originalCount": 334,
+          "remaining": 52
+        },
+        {
+          "amount": 20,
+          "originalCount": 30144,
+          "remaining": 3715
+        }
+      ],
+      "overallOdds": 4.29,
+      "computed": {
+        "originalTickets": 6036133,
+        "fractionRemaining": 0.171,
+        "ticketsRemaining": 1032406,
+        "remainingPrizeValue": 1288156,
+        "evPerTicket": 1.2477,
+        "roi": 0.6239,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1134",
+      "name": "Crazy Cash",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 10,
+          "originalCount": 92664,
+          "remaining": 73641
+        },
+        {
+          "amount": 1,
+          "originalCount": 679570,
+          "remaining": 552679
+        },
+        {
+          "amount": 100,
+          "originalCount": 1542,
+          "remaining": 1197
+        },
+        {
+          "amount": 50,
+          "originalCount": 3116,
+          "remaining": 2430
+        },
+        {
+          "amount": 5,
+          "originalCount": 92664,
+          "remaining": 74327
+        },
+        {
+          "amount": 2,
+          "originalCount": 401527,
+          "remaining": 325464
+        },
+        {
+          "amount": 20,
+          "originalCount": 30888,
+          "remaining": 24363
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 32
+        }
+      ],
+      "overallOdds": 4.74,
+      "computed": {
+        "originalTickets": 6171532,
+        "fractionRemaining": 0.8096,
+        "ticketsRemaining": 4996590,
+        "remainingPrizeValue": 3072112,
+        "evPerTicket": 0.6148,
+        "roi": 0.6148,
+        "topPrizesRemaining": 32,
+        "topPrizeAmount": 1000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1034",
+      "name": "Pink Diamond",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 241980,
+          "remaining": 61743
+        },
+        {
+          "amount": 2,
+          "originalCount": 846930,
+          "remaining": 247311
+        },
+        {
+          "amount": 20,
+          "originalCount": 120990,
+          "remaining": 29591
+        },
+        {
+          "amount": 500,
+          "originalCount": 187,
+          "remaining": 41
+        },
+        {
+          "amount": 50,
+          "originalCount": 12135,
+          "remaining": 2826
+        },
+        {
+          "amount": 10,
+          "originalCount": 181485,
+          "remaining": 46087
+        },
+        {
+          "amount": 1000,
+          "originalCount": 16,
+          "remaining": 4
+        },
+        {
+          "amount": 10000,
+          "originalCount": 10,
+          "remaining": 0
+        },
+        {
+          "amount": 100,
+          "originalCount": 481,
+          "remaining": 100
+        }
+      ],
+      "overallOdds": 4.31,
+      "computed": {
+        "originalTickets": 6052162,
+        "fractionRemaining": 0.2761,
+        "ticketsRemaining": 1671000,
+        "remainingPrizeValue": 2031827,
+        "evPerTicket": 1.2159,
+        "roi": 0.608,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 10000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1127",
+      "name": "Triple Tripler",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 9,
+          "originalCount": 41070,
+          "remaining": 30483
+        },
+        {
+          "amount": 60,
+          "originalCount": 4963,
+          "remaining": 3519
+        },
+        {
+          "amount": 2,
+          "originalCount": 287702,
+          "remaining": 216944
+        },
+        {
+          "amount": 1,
+          "originalCount": 431729,
+          "remaining": 328444
+        },
+        {
+          "amount": 6,
+          "originalCount": 30855,
+          "remaining": 22901
+        },
+        {
+          "amount": 30,
+          "originalCount": 6181,
+          "remaining": 4467
+        },
+        {
+          "amount": 1800,
+          "originalCount": 20,
+          "remaining": 18
+        },
+        {
+          "amount": 180,
+          "originalCount": 102,
+          "remaining": 70
+        },
+        {
+          "amount": 90,
+          "originalCount": 823,
+          "remaining": 590
+        },
+        {
+          "amount": 18,
+          "originalCount": 10303,
+          "remaining": 7597
+        },
+        {
+          "amount": 900,
+          "originalCount": 35,
+          "remaining": 24
+        },
+        {
+          "amount": 300,
+          "originalCount": 52,
+          "remaining": 39
+        },
+        {
+          "amount": 3,
+          "originalCount": 41174,
+          "remaining": 30969
+        }
+      ],
+      "overallOdds": 4.81,
+      "computed": {
+        "originalTickets": 4112593,
+        "fractionRemaining": 0.7556,
+        "ticketsRemaining": 3107572,
+        "remainingPrizeValue": 1880288,
+        "evPerTicket": 0.6051,
+        "roi": 0.6051,
+        "topPrizesRemaining": 18,
+        "topPrizeAmount": 1800
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1077",
+      "name": "Aces And 8s",
+      "price": 5,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 241650,
+          "remaining": 11483
+        },
+        {
+          "amount": 25,
+          "originalCount": 120825,
+          "remaining": 5594
+        },
+        {
+          "amount": 500,
+          "originalCount": 1753,
+          "remaining": 76
+        },
+        {
+          "amount": 150000,
+          "originalCount": 8,
+          "remaining": 0
+        },
+        {
+          "amount": 10000,
+          "originalCount": 20,
+          "remaining": 2
+        },
+        {
+          "amount": 100,
+          "originalCount": 6035,
+          "remaining": 247
+        },
+        {
+          "amount": 1000,
+          "originalCount": 160,
+          "remaining": 4
+        },
+        {
+          "amount": 10,
+          "originalCount": 362475,
+          "remaining": 19302
+        },
+        {
+          "amount": 50,
+          "originalCount": 60494,
+          "remaining": 2627
+        },
+        {
+          "amount": 5,
+          "originalCount": 724950,
+          "remaining": 44681
+        }
+      ],
+      "overallOdds": 3.98,
+      "computed": {
+        "originalTickets": 6043113,
+        "fractionRemaining": 0.0553,
+        "ticketsRemaining": 334384,
+        "remainingPrizeValue": 1003985,
+        "evPerTicket": 3.0025,
+        "roi": 0.6005,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 150000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1112",
+      "name": "Winter $50s",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 20,
+          "originalCount": 27067,
+          "remaining": 14454
+        },
+        {
+          "amount": 4,
+          "originalCount": 54134,
+          "remaining": 32185
+        },
+        {
+          "amount": 500,
+          "originalCount": 50,
+          "remaining": 18
+        },
+        {
+          "amount": 2,
+          "originalCount": 487151,
+          "remaining": 297895
+        },
+        {
+          "amount": 10,
+          "originalCount": 54134,
+          "remaining": 30295
+        },
+        {
+          "amount": 100,
+          "originalCount": 213,
+          "remaining": 102
+        },
+        {
+          "amount": 5,
+          "originalCount": 54134,
+          "remaining": 31681
+        },
+        {
+          "amount": 50,
+          "originalCount": 6399,
+          "remaining": 3243
+        },
+        {
+          "amount": 1,
+          "originalCount": 460249,
+          "remaining": 288098
+        }
+      ],
+      "overallOdds": 4.73,
+      "computed": {
+        "originalTickets": 5408902,
+        "fractionRemaining": 0.6104,
+        "ticketsRemaining": 3301403,
+        "remainingPrizeValue": 1944413,
+        "evPerTicket": 0.589,
+        "roi": 0.589,
+        "topPrizesRemaining": 18,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1076",
+      "name": "Electric 8s",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1,
+          "originalCount": 752682,
+          "remaining": 173600
+        },
+        {
+          "amount": 10,
+          "originalCount": 53732,
+          "remaining": 9369
+        },
+        {
+          "amount": 100,
+          "originalCount": 1447,
+          "remaining": 232
+        },
+        {
+          "amount": 50,
+          "originalCount": 17042,
+          "remaining": 2689
+        },
+        {
+          "amount": 5,
+          "originalCount": 143430,
+          "remaining": 27531
+        },
+        {
+          "amount": 20,
+          "originalCount": 35842,
+          "remaining": 5878
+        },
+        {
+          "amount": 2,
+          "originalCount": 501788,
+          "remaining": 104120
+        },
+        {
+          "amount": 500,
+          "originalCount": 31,
+          "remaining": 6
+        }
+      ],
+      "overallOdds": 4.76,
+      "computed": {
+        "originalTickets": 7168531,
+        "fractionRemaining": 0.2148,
+        "ticketsRemaining": 1539503,
+        "remainingPrizeValue": 891395,
+        "evPerTicket": 0.579,
+        "roi": 0.579,
+        "topPrizesRemaining": 6,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1063",
+      "name": "Luck of the Irish Tripler",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 61105,
+          "remaining": 8041
+        },
+        {
+          "amount": 1,
+          "originalCount": 550224,
+          "remaining": 89707
+        },
+        {
+          "amount": 25,
+          "originalCount": 15291,
+          "remaining": 1823
+        },
+        {
+          "amount": 150,
+          "originalCount": 305,
+          "remaining": 54
+        },
+        {
+          "amount": 2,
+          "originalCount": 244575,
+          "remaining": 35649
+        },
+        {
+          "amount": 9,
+          "originalCount": 30568,
+          "remaining": 3934
+        },
+        {
+          "amount": 1000,
+          "originalCount": 25,
+          "remaining": 3
+        },
+        {
+          "amount": 50,
+          "originalCount": 1524,
+          "remaining": 190
+        },
+        {
+          "amount": 75,
+          "originalCount": 2448,
+          "remaining": 289
+        },
+        {
+          "amount": 3,
+          "originalCount": 336279,
+          "remaining": 47856
+        },
+        {
+          "amount": 15,
+          "originalCount": 30568,
+          "remaining": 3712
+        }
+      ],
+      "overallOdds": 4.8,
+      "computed": {
+        "originalTickets": 6109978,
+        "fractionRemaining": 0.1503,
+        "ticketsRemaining": 918038,
+        "remainingPrizeValue": 523714,
+        "evPerTicket": 0.5705,
+        "roi": 0.5705,
+        "topPrizesRemaining": 3,
+        "topPrizeAmount": 1000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1088",
+      "name": "Sapphire Blue 7",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 5,
+          "originalCount": 92550,
+          "remaining": 19428
+        },
+        {
+          "amount": 40,
+          "originalCount": 9547,
+          "remaining": 1730
+        },
+        {
+          "amount": 2,
+          "originalCount": 431728,
+          "remaining": 90361
+        },
+        {
+          "amount": 20,
+          "originalCount": 54006,
+          "remaining": 8463
+        },
+        {
+          "amount": 777,
+          "originalCount": 62,
+          "remaining": 10
+        },
+        {
+          "amount": 100,
+          "originalCount": 468,
+          "remaining": 82
+        },
+        {
+          "amount": 10,
+          "originalCount": 30856,
+          "remaining": 6696
+        },
+        {
+          "amount": 1,
+          "originalCount": 678614,
+          "remaining": 160505
+        }
+      ],
+      "overallOdds": 4.75,
+      "computed": {
+        "originalTickets": 6164697,
+        "fractionRemaining": 0.2214,
+        "ticketsRemaining": 1364556,
+        "remainingPrizeValue": 759757,
+        "evPerTicket": 0.5568,
+        "roi": 0.5568,
+        "topPrizesRemaining": 10,
+        "topPrizeAmount": 777
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1094",
+      "name": "Crazy Cash",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 1545,
+          "remaining": 269
+        },
+        {
+          "amount": 1000,
+          "originalCount": 40,
+          "remaining": 4
+        },
+        {
+          "amount": 20,
+          "originalCount": 30859,
+          "remaining": 4569
+        },
+        {
+          "amount": 2,
+          "originalCount": 401179,
+          "remaining": 77341
+        },
+        {
+          "amount": 5,
+          "originalCount": 92577,
+          "remaining": 15683
+        },
+        {
+          "amount": 50,
+          "originalCount": 3099,
+          "remaining": 462
+        },
+        {
+          "amount": 1,
+          "originalCount": 678886,
+          "remaining": 137640
+        },
+        {
+          "amount": 10,
+          "originalCount": 92577,
+          "remaining": 14408
+        }
+      ],
+      "overallOdds": 4.74,
+      "computed": {
+        "originalTickets": 6165612,
+        "fractionRemaining": 0.1925,
+        "ticketsRemaining": 1186782,
+        "remainingPrizeValue": 660197,
+        "evPerTicket": 0.5563,
+        "roi": 0.5563,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 1000
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1070",
+      "name": "Set For Life",
+      "price": 2,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 2,
+          "originalCount": 740520,
+          "remaining": 223882
+        },
+        {
+          "amount": 20,
+          "originalCount": 61710,
+          "remaining": 16291
+        },
+        {
+          "amount": 10,
+          "originalCount": 123420,
+          "remaining": 33649
+        },
+        {
+          "amount": 1000,
+          "originalCount": 80,
+          "remaining": 19
+        },
+        {
+          "amount": 4,
+          "originalCount": 185130,
+          "remaining": 53001
+        },
+        {
+          "amount": 5,
+          "originalCount": 185130,
+          "remaining": 52950
+        },
+        {
+          "amount": 50,
+          "originalCount": 20379,
+          "remaining": 5266
+        },
+        {
+          "amount": 36500,
+          "originalCount": 2,
+          "remaining": 1
+        },
+        {
+          "amount": 100,
+          "originalCount": 3105,
+          "remaining": 794
+        }
+      ],
+      "overallOdds": 4.68,
+      "computed": {
+        "originalTickets": 6175148,
+        "fractionRemaining": 0.2924,
+        "ticketsRemaining": 1805792,
+        "remainingPrizeValue": 1985028,
+        "evPerTicket": 1.0993,
+        "roi": 0.5496,
+        "topPrizesRemaining": 1,
+        "topPrizeAmount": 36500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1052",
+      "name": "Triple Tripler",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 1800,
+          "originalCount": 40,
+          "remaining": 12
+        },
+        {
+          "amount": 30,
+          "originalCount": 12178,
+          "remaining": 2429
+        },
+        {
+          "amount": 180,
+          "originalCount": 202,
+          "remaining": 32
+        },
+        {
+          "amount": 9,
+          "originalCount": 80929,
+          "remaining": 18358
+        },
+        {
+          "amount": 2,
+          "originalCount": 566811,
+          "remaining": 148283
+        },
+        {
+          "amount": 60,
+          "originalCount": 9721,
+          "remaining": 1918
+        },
+        {
+          "amount": 300,
+          "originalCount": 98,
+          "remaining": 21
+        },
+        {
+          "amount": 3,
+          "originalCount": 80991,
+          "remaining": 20393
+        },
+        {
+          "amount": 90,
+          "originalCount": 1627,
+          "remaining": 348
+        },
+        {
+          "amount": 18,
+          "originalCount": 20234,
+          "remaining": 4055
+        },
+        {
+          "amount": 900,
+          "originalCount": 69,
+          "remaining": 17
+        },
+        {
+          "amount": 1,
+          "originalCount": 850013,
+          "remaining": 248596
+        },
+        {
+          "amount": 6,
+          "originalCount": 60765,
+          "remaining": 13715
+        }
+      ],
+      "overallOdds": 4.81,
+      "computed": {
+        "originalTickets": 8098491,
+        "fractionRemaining": 0.2721,
+        "ticketsRemaining": 2203831,
+        "remainingPrizeValue": 1195073,
+        "evPerTicket": 0.5423,
+        "roi": 0.5423,
+        "topPrizesRemaining": 12,
+        "topPrizeAmount": 1800
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1033",
+      "name": "Winner Winner Chicken Dinner",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 2436,
+          "remaining": 312
+        },
+        {
+          "amount": 50,
+          "originalCount": 3271,
+          "remaining": 464
+        },
+        {
+          "amount": 3,
+          "originalCount": 81414,
+          "remaining": 14302
+        },
+        {
+          "amount": 500,
+          "originalCount": 491,
+          "remaining": 64
+        },
+        {
+          "amount": 20,
+          "originalCount": 40707,
+          "remaining": 6048
+        },
+        {
+          "amount": 2,
+          "originalCount": 732730,
+          "remaining": 144212
+        },
+        {
+          "amount": 1,
+          "originalCount": 651304,
+          "remaining": 144306
+        },
+        {
+          "amount": 5,
+          "originalCount": 162828,
+          "remaining": 25727
+        },
+        {
+          "amount": 10,
+          "originalCount": 40707,
+          "remaining": 6385
+        }
+      ],
+      "overallOdds": 4.74,
+      "computed": {
+        "originalTickets": 8133309,
+        "fractionRemaining": 0.1992,
+        "ticketsRemaining": 1620227,
+        "remainingPrizeValue": 875481,
+        "evPerTicket": 0.5403,
+        "roi": 0.5403,
+        "topPrizesRemaining": 64,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1020",
+      "name": "Hot 7s",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 100,
+          "originalCount": 196,
+          "remaining": 9
+        },
+        {
+          "amount": 1,
+          "originalCount": 1027095,
+          "remaining": 165545
+        },
+        {
+          "amount": 10,
+          "originalCount": 97914,
+          "remaining": 8892
+        },
+        {
+          "amount": 50,
+          "originalCount": 2697,
+          "remaining": 187
+        },
+        {
+          "amount": 5,
+          "originalCount": 342149,
+          "remaining": 35368
+        },
+        {
+          "amount": 2,
+          "originalCount": 586860,
+          "remaining": 74309
+        },
+        {
+          "amount": 20,
+          "originalCount": 48907,
+          "remaining": 3960
+        },
+        {
+          "amount": 500,
+          "originalCount": 98,
+          "remaining": 4
+        }
+      ],
+      "overallOdds": 4.64,
+      "computed": {
+        "originalTickets": 9771450,
+        "fractionRemaining": 0.1369,
+        "ticketsRemaining": 1337591,
+        "remainingPrizeValue": 671373,
+        "evPerTicket": 0.5019,
+        "roi": 0.5019,
+        "topPrizesRemaining": 4,
+        "topPrizeAmount": 500
+      }
+    },
+    {
+      "state": "oh",
+      "gameId": "1069",
+      "name": "Set For Life",
+      "price": 1,
+      "url": "https://www.ohiolottery.com/games/scratch-offs/prizes-remaining",
+      "tiers": [
+        {
+          "amount": 3,
+          "originalCount": 106860,
+          "remaining": 17976
+        },
+        {
+          "amount": 20,
+          "originalCount": 35628,
+          "remaining": 4649
+        },
+        {
+          "amount": 18250,
+          "originalCount": 2,
+          "remaining": 0
+        },
+        {
+          "amount": 50,
+          "originalCount": 4163,
+          "remaining": 602
+        },
+        {
+          "amount": 5,
+          "originalCount": 71280,
+          "remaining": 13258
+        },
+        {
+          "amount": 1,
+          "originalCount": 783888,
+          "remaining": 156096
+        },
+        {
+          "amount": 10,
+          "originalCount": 35628,
+          "remaining": 5732
+        },
+        {
+          "amount": 2,
+          "originalCount": 463104,
+          "remaining": 83140
+        },
+        {
+          "amount": 100,
+          "originalCount": 1840,
+          "remaining": 237
+        }
+      ],
+      "overallOdds": 4.74,
+      "computed": {
+        "originalTickets": 7121343,
+        "fractionRemaining": 0.1875,
+        "ticketsRemaining": 1335211,
+        "remainingPrizeValue": 646694,
+        "evPerTicket": 0.4843,
+        "roi": 0.4843,
+        "topPrizesRemaining": 0,
+        "topPrizeAmount": 18250
+      }
+    }
+  ]
+}
